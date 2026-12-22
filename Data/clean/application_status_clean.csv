@@ -1,0 +1,5003 @@
+application_id,application_status,application_status_source,status_corrected
+APP100001,Withdrawn,Withdrawn,False
+APP100002,Disbursed,Disbursed,False
+APP100003,Withdrawn,Withdrawn,False
+APP100004,Rejected,Rejected,False
+APP100005,Disbursed,Disbursed,False
+APP100006,Sanctioned,Submitted,True
+APP100007,Documents Pending,Documents Pending,False
+APP100008,Rejected,Rejected,False
+APP100009,Rejected,Rejected,False
+APP100010,Rejected,Rejected,False
+APP100011,Rejected,Rejected,False
+APP100012,Rejected,Rejected,False
+APP100013,Disbursed,Disbursed,False
+APP100014,Rejected,Rejected,False
+APP100015,Disbursed,Disbursed,False
+APP100016,Withdrawn,Withdrawn,False
+APP100017,Withdrawn,Withdrawn,False
+APP100018,Documents Pending,Documents Pending,False
+APP100019,Disbursed,Disbursed,False
+APP100020,Rejected,Rejected,False
+APP100021,Rejected,Rejected,False
+APP100022,Withdrawn,Withdrawn,False
+APP100023,Disbursed,Disbursed,False
+APP100024,Disbursed,Disbursed,False
+APP100025,Rejected,Rejected,False
+APP100026,Withdrawn,Withdrawn,False
+APP100027,Rejected,Rejected,False
+APP100028,Disbursed,Disbursed,False
+APP100029,Rejected,Rejected,False
+APP100030,Rejected,Rejected,False
+APP100031,Withdrawn,Withdrawn,False
+APP100032,Rejected,Rejected,False
+APP100033,Withdrawn,Withdrawn,False
+APP100034,Rejected,Rejected,False
+APP100035,Withdrawn,Withdrawn,False
+APP100036,Withdrawn,Withdrawn,False
+APP100037,Withdrawn,Withdrawn,False
+APP100038,Withdrawn,Withdrawn,False
+APP100039,Rejected,Rejected,False
+APP100040,Withdrawn,Withdrawn,False
+APP100041,Rejected,Rejected,False
+APP100042,Bureau Rejected,Bureau Rejected,False
+APP100043,Withdrawn,Withdrawn,False
+APP100044,Withdrawn,Withdrawn,False
+APP100045,Rejected,Rejected,False
+APP100046,Rejected,Rejected,False
+APP100047,Disbursed,Disbursed,False
+APP100048,Withdrawn,Withdrawn,False
+APP100049,Rejected,Rejected,False
+APP100050,Rejected,Rejected,False
+APP100051,Sanctioned,Sanctioned,False
+APP100052,Rejected,Rejected,False
+APP100053,Rejected,Rejected,False
+APP100055,Rejected,Rejected,False
+APP100056,Sanctioned,Sanctioned,False
+APP100057,Disbursed,Disbursed,False
+APP100058,Withdrawn,Withdrawn,False
+APP100059,Withdrawn,Withdrawn,False
+APP100060,Withdrawn,Submitted,True
+APP100061,Documents Pending,Documents Pending,False
+APP100062,Withdrawn,Withdrawn,False
+APP100063,Rejected,Rejected,False
+APP100064,Disbursed,Disbursed,False
+APP100065,Disbursed,Disbursed,False
+APP100066,Rejected,Rejected,False
+APP100067,Withdrawn,Withdrawn,False
+APP100070,Rejected,Rejected,False
+APP100071,Rejected,Rejected,False
+APP100072,Documents Pending,Offer Generated,True
+APP100073,Rejected,Rejected,False
+APP100074,Disbursed,Disbursed,False
+APP100075,Disbursed,Disbursed,False
+APP100076,Disbursed,Disbursed,False
+APP100077,Withdrawn,Withdrawn,False
+APP100078,Disbursed,Disbursed,False
+APP100079,Disbursed,Disbursed,False
+APP100080,Withdrawn,Withdrawn,False
+APP100081,Documents Pending,Documents Pending,False
+APP100082,Bureau Rejected,Bureau Rejected,False
+APP100084,Documents Pending,Documents Pending,False
+APP100085,Documents Pending,Documents Pending,False
+APP100086,Rejected,Rejected,False
+APP100087,Disbursed,Disbursed,False
+APP100088,Withdrawn,Withdrawn,False
+APP100089,Bureau Rejected,Bureau Rejected,False
+APP100090,Rejected,Rejected,False
+APP100091,Documents Pending,Documents Pending,False
+APP100092,Rejected,Rejected,False
+APP100093,Bureau Rejected,Bureau Rejected,False
+APP100094,Withdrawn,Withdrawn,False
+APP100095,Disbursed,Disbursed,False
+APP100096,Disbursed,Disbursed,False
+APP100097,Rejected,Rejected,False
+APP100098,Disbursed,Disbursed,False
+APP100099,Disbursed,Disbursed,False
+APP100101,Disbursed,Disbursed,False
+APP100102,Withdrawn,Withdrawn,False
+APP100103,Documents Pending,Documents Pending,False
+APP100104,Disbursed,Disbursed,False
+APP100105,Documents Pending,Documents Pending,False
+APP100106,Rejected,Rejected,False
+APP100107,Disbursed,Disbursed,False
+APP100108,Rejected,Rejected,False
+APP100109,Rejected,Rejected,False
+APP100110,Rejected,Rejected,False
+APP100112,Disbursed,Disbursed,False
+APP100113,Disbursed,Disbursed,False
+APP100114,Rejected,Rejected,False
+APP100115,Bureau Rejected,Bureau Rejected,False
+APP100116,Disbursed,Disbursed,False
+APP100117,Withdrawn,Withdrawn,False
+APP100118,Withdrawn,Withdrawn,False
+APP100119,Disbursed,Disbursed,False
+APP100120,Withdrawn,Withdrawn,False
+APP100121,Rejected,Rejected,False
+APP100122,Documents Pending,Documents Pending,False
+APP100123,Disbursed,Disbursed,False
+APP100124,Sanctioned,Sanctioned,False
+APP100125,Disbursed,Disbursed,False
+APP100126,Disbursed,Disbursed,False
+APP100127,Withdrawn,Withdrawn,False
+APP100128,Rejected,Rejected,False
+APP100129,Rejected,Rejected,False
+APP100130,Withdrawn,Withdrawn,False
+APP100131,Withdrawn,Withdrawn,False
+APP100132,Disbursed,Disbursed,False
+APP100133,Withdrawn,Withdrawn,False
+APP100134,Disbursed,Disbursed,False
+APP100135,Rejected,Rejected,False
+APP100136,Rejected,Rejected,False
+APP100137,Bureau Rejected,Bureau Rejected,False
+APP100138,Documents Pending,Documents Pending,False
+APP100139,Rejected,Rejected,False
+APP100140,Withdrawn,Withdrawn,False
+APP100141,Disbursed,Disbursed,False
+APP100142,Disbursed,Disbursed,False
+APP100143,Withdrawn,Withdrawn,False
+APP100144,Rejected,Rejected,False
+APP100145,Disbursed,Disbursed,False
+APP100146,Rejected,Rejected,False
+APP100147,Disbursed,Disbursed,False
+APP100148,Withdrawn,Withdrawn,False
+APP100149,Rejected,Rejected,False
+APP100150,Sanctioned,Sanctioned,False
+APP100151,Withdrawn,Withdrawn,False
+APP100152,Documents Pending,Documents Pending,False
+APP100153,Disbursed,Disbursed,False
+APP100154,Rejected,Rejected,False
+APP100155,Disbursed,Disbursed,False
+APP100156,Documents Pending,Documents Pending,False
+APP100157,Rejected,Rejected,False
+APP100158,Disbursed,Disbursed,False
+APP100159,Rejected,Rejected,False
+APP100160,Rejected,Rejected,False
+APP100161,Withdrawn,Withdrawn,False
+APP100162,Rejected,Rejected,False
+APP100163,Withdrawn,Withdrawn,False
+APP100164,Rejected,Rejected,False
+APP100165,Disbursed,Disbursed,False
+APP100166,Withdrawn,Withdrawn,False
+APP100167,Disbursed,Disbursed,False
+APP100168,Rejected,Rejected,False
+APP100169,Disbursed,Disbursed,False
+APP100170,Rejected,Rejected,False
+APP100171,Rejected,Rejected,False
+APP100172,Rejected,Rejected,False
+APP100173,Bureau Rejected,Bureau Rejected,False
+APP100174,Withdrawn,Withdrawn,False
+APP100175,Disbursed,Disbursed,False
+APP100176,Withdrawn,Withdrawn,False
+APP100177,Disbursed,Disbursed,False
+APP100178,Rejected,Rejected,False
+APP100179,Withdrawn,Withdrawn,False
+APP100180,Documents Pending,Documents Pending,False
+APP100181,Rejected,Rejected,False
+APP100182,Withdrawn,Withdrawn,False
+APP100183,Disbursed,Disbursed,False
+APP100184,Disbursed,Disbursed,False
+APP100185,Withdrawn,Withdrawn,False
+APP100186,Disbursed,Disbursed,False
+APP100187,Withdrawn,Withdrawn,False
+APP100188,Withdrawn,Withdrawn,False
+APP100189,Rejected,Rejected,False
+APP100190,Rejected,Rejected,False
+APP100191,Disbursed,Disbursed,False
+APP100192,Rejected,Rejected,False
+APP100193,Sanctioned,Sanctioned,False
+APP100194,Disbursed,Disbursed,False
+APP100195,Disbursed,Disbursed,False
+APP100196,Rejected,Rejected,False
+APP100197,Sanctioned,Sanctioned,False
+APP100198,Disbursed,Disbursed,False
+APP100199,Rejected,Rejected,False
+APP100200,Rejected,Sanctioned,True
+APP100201,Withdrawn,Withdrawn,False
+APP100202,Rejected,Rejected,False
+APP100203,Rejected,Rejected,False
+APP100204,Rejected,Rejected,False
+APP100205,Withdrawn,Withdrawn,False
+APP100206,Disbursed,Disbursed,False
+APP100207,Rejected,Rejected,False
+APP100208,Bureau Rejected,Bureau Rejected,False
+APP100209,Rejected,Rejected,False
+APP100210,Withdrawn,Withdrawn,False
+APP100211,Disbursed,Disbursed,False
+APP100212,Withdrawn,Withdrawn,False
+APP100213,Rejected,Rejected,False
+APP100214,Disbursed,Disbursed,False
+APP100215,Withdrawn,Withdrawn,False
+APP100216,Bureau Rejected,Bureau Rejected,False
+APP100217,Documents Pending,Documents Pending,False
+APP100218,Disbursed,Disbursed,False
+APP100219,Disbursed,Disbursed,False
+APP100220,Withdrawn,Withdrawn,False
+APP100221,Disbursed,Disbursed,False
+APP100222,Bureau Rejected,Bureau Rejected,False
+APP100223,Disbursed,Disbursed,False
+APP100224,Disbursed,Disbursed,False
+APP100226,Disbursed,Disbursed,False
+APP100227,Bureau Rejected,Offer Generated,True
+APP100228,Disbursed,Disbursed,False
+APP100229,Rejected,Rejected,False
+APP100230,Disbursed,Disbursed,False
+APP100231,Disbursed,Disbursed,False
+APP100232,Disbursed,Disbursed,False
+APP100233,Disbursed,Disbursed,False
+APP100234,Disbursed,Disbursed,False
+APP100235,Disbursed,Disbursed,False
+APP100236,Disbursed,Disbursed,False
+APP100237,Withdrawn,Withdrawn,False
+APP100238,Rejected,Rejected,False
+APP100239,Disbursed,Disbursed,False
+APP100240,Disbursed,Disbursed,False
+APP100241,Withdrawn,Withdrawn,False
+APP100242,Withdrawn,Withdrawn,False
+APP100243,Withdrawn,Withdrawn,False
+APP100244,Disbursed,Disbursed,False
+APP100245,Documents Pending,Documents Pending,False
+APP100246,Rejected,Rejected,False
+APP100247,Rejected,Rejected,False
+APP100248,Rejected,Rejected,False
+APP100249,Rejected,Rejected,False
+APP100250,Disbursed,Disbursed,False
+APP100251,Withdrawn,Offer Generated,True
+APP100252,Rejected,Rejected,False
+APP100253,Rejected,Rejected,False
+APP100254,Bureau Rejected,Submitted,True
+APP100255,Disbursed,Disbursed,False
+APP100256,Withdrawn,Withdrawn,False
+APP100257,Documents Pending,Documents Pending,False
+APP100258,Rejected,Rejected,False
+APP100260,Bureau Rejected,Submitted,True
+APP100261,Withdrawn,Withdrawn,False
+APP100262,Withdrawn,Withdrawn,False
+APP100263,Documents Pending,Documents Pending,False
+APP100264,Disbursed,Disbursed,False
+APP100265,Bureau Rejected,Bureau Rejected,False
+APP100266,Bureau Rejected,Bureau Rejected,False
+APP100267,Bureau Rejected,Bureau Rejected,False
+APP100268,Rejected,Rejected,False
+APP100269,Withdrawn,Withdrawn,False
+APP100270,Withdrawn,Withdrawn,False
+APP100271,Withdrawn,Withdrawn,False
+APP100272,Rejected,Rejected,False
+APP100273,Disbursed,Disbursed,False
+APP100274,Rejected,Rejected,False
+APP100275,Rejected,Rejected,False
+APP100276,Rejected,Rejected,False
+APP100277,Disbursed,Disbursed,False
+APP100278,Rejected,Rejected,False
+APP100279,Rejected,Rejected,False
+APP100280,Disbursed,Disbursed,False
+APP100281,Withdrawn,Withdrawn,False
+APP100282,Disbursed,Disbursed,False
+APP100283,Withdrawn,Withdrawn,False
+APP100284,Withdrawn,Withdrawn,False
+APP100285,Rejected,Rejected,False
+APP100286,Rejected,Rejected,False
+APP100287,Documents Pending,Documents Pending,False
+APP100288,Rejected,Rejected,False
+APP100289,Withdrawn,Withdrawn,False
+APP100290,Disbursed,Disbursed,False
+APP100291,Disbursed,Disbursed,False
+APP100292,Documents Pending,Documents Pending,False
+APP100293,Withdrawn,Withdrawn,False
+APP100294,Bureau Rejected,Bureau Rejected,False
+APP100295,Disbursed,Disbursed,False
+APP100296,Withdrawn,Withdrawn,False
+APP100297,Disbursed,Disbursed,False
+APP100298,Documents Pending,Documents Pending,False
+APP100303,Withdrawn,Withdrawn,False
+APP100304,Disbursed,Disbursed,False
+APP100305,Disbursed,Disbursed,False
+APP100306,Sanctioned,Sanctioned,False
+APP100307,Rejected,Rejected,False
+APP100308,Disbursed,Disbursed,False
+APP100309,Disbursed,Disbursed,False
+APP100310,Rejected,Rejected,False
+APP100311,Rejected,Rejected,False
+APP100312,Withdrawn,Withdrawn,False
+APP100313,Rejected,Rejected,False
+APP100314,Disbursed,Disbursed,False
+APP100315,Rejected,Rejected,False
+APP100316,Rejected,Withdrawn,True
+APP100317,Rejected,Rejected,False
+APP100318,Rejected,Rejected,False
+APP100319,Disbursed,Disbursed,False
+APP100320,Rejected,Rejected,False
+APP100321,Bureau Rejected,Bureau Rejected,False
+APP100322,Rejected,Rejected,False
+APP100323,Documents Pending,Documents Pending,False
+APP100324,Withdrawn,Withdrawn,False
+APP100325,Rejected,Rejected,False
+APP100326,Documents Pending,Documents Pending,False
+APP100327,Withdrawn,Withdrawn,False
+APP100328,Withdrawn,Withdrawn,False
+APP100329,Rejected,Rejected,False
+APP100330,Withdrawn,Withdrawn,False
+APP100331,Sanctioned,Sanctioned,False
+APP100332,Withdrawn,Withdrawn,False
+APP100334,Withdrawn,Withdrawn,False
+APP100335,Sanctioned,Sanctioned,False
+APP100336,Disbursed,Disbursed,False
+APP100337,Rejected,Rejected,False
+APP100338,Withdrawn,Withdrawn,False
+APP100339,Rejected,Rejected,False
+APP100340,Rejected,Rejected,False
+APP100341,Rejected,Rejected,False
+APP100342,Withdrawn,Withdrawn,False
+APP100343,Rejected,Rejected,False
+APP100344,Withdrawn,Withdrawn,False
+APP100345,Disbursed,Disbursed,False
+APP100346,Rejected,Rejected,False
+APP100347,Rejected,Rejected,False
+APP100348,Rejected,Rejected,False
+APP100349,Rejected,Rejected,False
+APP100350,Disbursed,Disbursed,False
+APP100351,Withdrawn,Withdrawn,False
+APP100352,Withdrawn,Withdrawn,False
+APP100353,Withdrawn,Withdrawn,False
+APP100354,Disbursed,Disbursed,False
+APP100355,Rejected,Rejected,False
+APP100356,Rejected,Rejected,False
+APP100357,Bureau Rejected,Bureau Rejected,False
+APP100358,Bureau Rejected,Bureau Rejected,False
+APP100359,Disbursed,Disbursed,False
+APP100360,Withdrawn,Withdrawn,False
+APP100361,Rejected,Rejected,False
+APP100362,Disbursed,Disbursed,False
+APP100363,Disbursed,Disbursed,False
+APP100364,Rejected,Rejected,False
+APP100365,Bureau Rejected,Bureau Rejected,False
+APP100366,Bureau Rejected,Bureau Rejected,False
+APP100367,Disbursed,Disbursed,False
+APP100368,Rejected,Rejected,False
+APP100369,Rejected,Rejected,False
+APP100370,Withdrawn,Withdrawn,False
+APP100371,Sanctioned,Under Review,True
+APP100372,Rejected,Rejected,False
+APP100373,Withdrawn,Withdrawn,False
+APP100374,Withdrawn,Withdrawn,False
+APP100375,Disbursed,Disbursed,False
+APP100376,Disbursed,Disbursed,False
+APP100377,Rejected,Rejected,False
+APP100378,Documents Pending,Documents Pending,False
+APP100379,Rejected,Rejected,False
+APP100380,Disbursed,Disbursed,False
+APP100381,Disbursed,Disbursed,False
+APP100384,Rejected,Rejected,False
+APP100385,Bureau Rejected,Bureau Rejected,False
+APP100386,Rejected,Rejected,False
+APP100387,Disbursed,Disbursed,False
+APP100388,Bureau Rejected,Bureau Rejected,False
+APP100389,Disbursed,Disbursed,False
+APP100390,Withdrawn,Withdrawn,False
+APP100391,Disbursed,Disbursed,False
+APP100392,Rejected,Rejected,False
+APP100393,Documents Pending,Documents Pending,False
+APP100394,Withdrawn,Withdrawn,False
+APP100395,Withdrawn,Withdrawn,False
+APP100396,Disbursed,Disbursed,False
+APP100397,Withdrawn,Withdrawn,False
+APP100398,Disbursed,Disbursed,False
+APP100399,Withdrawn,Withdrawn,False
+APP100400,Rejected,Rejected,False
+APP100401,Rejected,Rejected,False
+APP100402,Rejected,Rejected,False
+APP100403,Withdrawn,Withdrawn,False
+APP100404,Disbursed,Disbursed,False
+APP100405,Disbursed,Disbursed,False
+APP100406,Disbursed,Disbursed,False
+APP100407,Rejected,Rejected,False
+APP100408,Withdrawn,Withdrawn,False
+APP100409,Rejected,Rejected,False
+APP100410,Rejected,Rejected,False
+APP100411,Disbursed,Disbursed,False
+APP100412,Rejected,Rejected,False
+APP100413,Rejected,Rejected,False
+APP100414,Disbursed,Disbursed,False
+APP100415,Rejected,Rejected,False
+APP100416,Withdrawn,Withdrawn,False
+APP100417,Rejected,Rejected,False
+APP100418,Rejected,Rejected,False
+APP100419,Disbursed,Disbursed,False
+APP100420,Disbursed,Disbursed,False
+APP100421,Withdrawn,Withdrawn,False
+APP100422,Disbursed,Disbursed,False
+APP100423,Rejected,Rejected,False
+APP100424,Rejected,Rejected,False
+APP100426,Rejected,Rejected,False
+APP100427,Rejected,Rejected,False
+APP100428,Disbursed,Disbursed,False
+APP100429,Rejected,Rejected,False
+APP100430,Rejected,Rejected,False
+APP100431,Rejected,Rejected,False
+APP100432,Disbursed,Disbursed,False
+APP100433,Documents Pending,Documents Pending,False
+APP100434,Rejected,Rejected,False
+APP100435,Rejected,Rejected,False
+APP100436,Documents Pending,Documents Pending,False
+APP100437,Rejected,Rejected,False
+APP100438,Withdrawn,Withdrawn,False
+APP100439,Disbursed,Disbursed,False
+APP100440,Rejected,Rejected,False
+APP100441,Rejected,Rejected,False
+APP100442,Documents Pending,Documents Pending,False
+APP100443,Disbursed,Disbursed,False
+APP100444,Disbursed,Disbursed,False
+APP100445,Withdrawn,Withdrawn,False
+APP100446,Rejected,Rejected,False
+APP100447,Withdrawn,Withdrawn,False
+APP100448,Disbursed,Disbursed,False
+APP100449,Disbursed,Disbursed,False
+APP100451,Disbursed,Disbursed,False
+APP100452,Withdrawn,Withdrawn,False
+APP100453,Withdrawn,Withdrawn,False
+APP100454,Rejected,Rejected,False
+APP100455,Withdrawn,Withdrawn,False
+APP100456,Rejected,Rejected,False
+APP100457,Rejected,Rejected,False
+APP100458,Rejected,Rejected,False
+APP100459,Rejected,Rejected,False
+APP100460,Disbursed,Disbursed,False
+APP100461,Withdrawn,Withdrawn,False
+APP100462,Withdrawn,Withdrawn,False
+APP100463,Sanctioned,Sanctioned,False
+APP100464,Withdrawn,Withdrawn,False
+APP100465,Rejected,Rejected,False
+APP100466,Withdrawn,Withdrawn,False
+APP100467,Rejected,Rejected,False
+APP100468,Documents Pending,Documents Pending,False
+APP100469,Rejected,Rejected,False
+APP100470,Disbursed,Disbursed,False
+APP100471,Withdrawn,Withdrawn,False
+APP100472,Withdrawn,Withdrawn,False
+APP100473,Withdrawn,Withdrawn,False
+APP100474,Rejected,Rejected,False
+APP100475,Withdrawn,Withdrawn,False
+APP100476,Withdrawn,Withdrawn,False
+APP100477,Sanctioned,Sanctioned,False
+APP100478,Rejected,Rejected,False
+APP100479,Withdrawn,Withdrawn,False
+APP100480,Withdrawn,Withdrawn,False
+APP100481,Withdrawn,Withdrawn,False
+APP100482,Rejected,Rejected,False
+APP100483,Rejected,Rejected,False
+APP100484,Rejected,Rejected,False
+APP100485,Bureau Rejected,Bureau Rejected,False
+APP100486,Withdrawn,Withdrawn,False
+APP100487,Sanctioned,Sanctioned,False
+APP100488,Disbursed,Disbursed,False
+APP100489,Disbursed,Disbursed,False
+APP100490,Withdrawn,Withdrawn,False
+APP100491,Rejected,Rejected,False
+APP100492,Rejected,Rejected,False
+APP100493,Withdrawn,Withdrawn,False
+APP100494,Withdrawn,Withdrawn,False
+APP100495,Withdrawn,Withdrawn,False
+APP100496,Disbursed,Disbursed,False
+APP100498,Rejected,Rejected,False
+APP100499,Withdrawn,Withdrawn,False
+APP100500,Bureau Rejected,Bureau Rejected,False
+APP100501,Disbursed,Disbursed,False
+APP100502,Rejected,Rejected,False
+APP100503,Withdrawn,Withdrawn,False
+APP100504,Rejected,Rejected,False
+APP100505,Rejected,Rejected,False
+APP100506,Sanctioned,Sanctioned,False
+APP100507,Rejected,Rejected,False
+APP100508,Rejected,Rejected,False
+APP100509,Disbursed,Disbursed,False
+APP100510,Rejected,Rejected,False
+APP100511,Rejected,Rejected,False
+APP100512,Rejected,Rejected,False
+APP100513,Rejected,Rejected,False
+APP100514,Withdrawn,Withdrawn,False
+APP100515,Bureau Rejected,Bureau Rejected,False
+APP100516,Withdrawn,Withdrawn,False
+APP100517,Rejected,Rejected,False
+APP100518,Withdrawn,Withdrawn,False
+APP100519,Rejected,Rejected,False
+APP100520,Rejected,Rejected,False
+APP100521,Rejected,Rejected,False
+APP100522,Disbursed,Disbursed,False
+APP100523,Withdrawn,Withdrawn,False
+APP100524,Rejected,Rejected,False
+APP100525,Rejected,Rejected,False
+APP100526,Disbursed,Disbursed,False
+APP100527,Disbursed,Disbursed,False
+APP100528,Documents Pending,Documents Pending,False
+APP100529,Rejected,Rejected,False
+APP100530,Withdrawn,Withdrawn,False
+APP100531,Disbursed,Disbursed,False
+APP100532,Withdrawn,Withdrawn,False
+APP100533,Bureau Rejected,Bureau Rejected,False
+APP100535,Disbursed,Disbursed,False
+APP100536,Disbursed,Disbursed,False
+APP100537,Disbursed,Disbursed,False
+APP100538,Disbursed,Offer Generated,True
+APP100539,Disbursed,Disbursed,False
+APP100540,Withdrawn,Withdrawn,False
+APP100541,Rejected,Rejected,False
+APP100542,Bureau Rejected,Bureau Rejected,False
+APP100543,Disbursed,Disbursed,False
+APP100544,Withdrawn,Withdrawn,False
+APP100545,Withdrawn,Withdrawn,False
+APP100546,Withdrawn,Withdrawn,False
+APP100547,Rejected,Rejected,False
+APP100549,Rejected,Rejected,False
+APP100550,Bureau Rejected,Bureau Rejected,False
+APP100551,Withdrawn,Withdrawn,False
+APP100552,Withdrawn,Withdrawn,False
+APP100553,Rejected,Rejected,False
+APP100554,Rejected,Rejected,False
+APP100555,Rejected,Rejected,False
+APP100556,Disbursed,Disbursed,False
+APP100557,Bureau Rejected,Bureau Rejected,False
+APP100558,Rejected,Rejected,False
+APP100559,Disbursed,Disbursed,False
+APP100560,Disbursed,Disbursed,False
+APP100561,Disbursed,Disbursed,False
+APP100562,Rejected,Rejected,False
+APP100563,Disbursed,Disbursed,False
+APP100564,Rejected,Rejected,False
+APP100565,Disbursed,Disbursed,False
+APP100566,Rejected,Rejected,False
+APP100567,Withdrawn,Withdrawn,False
+APP100568,Sanctioned,Sanctioned,False
+APP100569,Bureau Rejected,Bureau Rejected,False
+APP100570,Disbursed,Disbursed,False
+APP100571,Bureau Rejected,Bureau Rejected,False
+APP100572,Rejected,Rejected,False
+APP100573,Rejected,Rejected,False
+APP100574,Rejected,Rejected,False
+APP100575,Disbursed,Disbursed,False
+APP100576,Rejected,Rejected,False
+APP100577,Disbursed,Disbursed,False
+APP100578,Withdrawn,Withdrawn,False
+APP100579,Disbursed,Disbursed,False
+APP100580,Disbursed,Disbursed,False
+APP100582,Disbursed,Disbursed,False
+APP100583,Disbursed,Disbursed,False
+APP100584,Disbursed,Disbursed,False
+APP100585,Bureau Rejected,Bureau Rejected,False
+APP100586,Rejected,Rejected,False
+APP100587,Rejected,Rejected,False
+APP100588,Documents Pending,Documents Pending,False
+APP100589,Disbursed,Disbursed,False
+APP100590,Rejected,Rejected,False
+APP100591,Bureau Rejected,Bureau Rejected,False
+APP100592,Bureau Rejected,Bureau Rejected,False
+APP100593,Withdrawn,Withdrawn,False
+APP100594,Withdrawn,Withdrawn,False
+APP100595,Rejected,Rejected,False
+APP100596,Withdrawn,Documents Pending,True
+APP100597,Bureau Rejected,Bureau Rejected,False
+APP100598,Withdrawn,Withdrawn,False
+APP100599,Disbursed,Disbursed,False
+APP100600,Documents Pending,Documents Pending,False
+APP100601,Rejected,Rejected,False
+APP100602,Withdrawn,Withdrawn,False
+APP100603,Documents Pending,Documents Pending,False
+APP100604,Rejected,Rejected,False
+APP100605,Withdrawn,Withdrawn,False
+APP100606,Disbursed,Disbursed,False
+APP100607,Rejected,Rejected,False
+APP100608,Withdrawn,Withdrawn,False
+APP100609,Bureau Rejected,Bureau Rejected,False
+APP100610,Rejected,Rejected,False
+APP100611,Disbursed,Disbursed,False
+APP100612,Withdrawn,Disbursed,True
+APP100613,Rejected,Rejected,False
+APP100614,Rejected,Rejected,False
+APP100615,Disbursed,Under Review,True
+APP100616,Documents Pending,Documents Pending,False
+APP100617,Withdrawn,Withdrawn,False
+APP100618,Bureau Rejected,Bureau Rejected,False
+APP100619,Disbursed,Disbursed,False
+APP100620,Rejected,Rejected,False
+APP100621,Rejected,Rejected,False
+APP100622,Withdrawn,Withdrawn,False
+APP100623,Disbursed,Disbursed,False
+APP100624,Bureau Rejected,Bureau Rejected,False
+APP100625,Bureau Rejected,Bureau Rejected,False
+APP100626,Withdrawn,Withdrawn,False
+APP100627,Rejected,Rejected,False
+APP100628,Withdrawn,Withdrawn,False
+APP100629,Rejected,Rejected,False
+APP100630,Documents Pending,Documents Pending,False
+APP100631,Disbursed,Disbursed,False
+APP100632,Rejected,Rejected,False
+APP100633,Bureau Rejected,Bureau Rejected,False
+APP100634,Rejected,Rejected,False
+APP100635,Rejected,Rejected,False
+APP100636,Disbursed,Disbursed,False
+APP100637,Withdrawn,Withdrawn,False
+APP100638,Rejected,Rejected,False
+APP100639,Withdrawn,Withdrawn,False
+APP100640,Rejected,Rejected,False
+APP100641,Rejected,Rejected,False
+APP100642,Bureau Rejected,Bureau Rejected,False
+APP100643,Bureau Rejected,Bureau Rejected,False
+APP100644,Disbursed,Disbursed,False
+APP100645,Disbursed,Withdrawn,True
+APP100646,Disbursed,Disbursed,False
+APP100647,Withdrawn,Withdrawn,False
+APP100648,Rejected,Rejected,False
+APP100649,Withdrawn,Withdrawn,False
+APP100650,Disbursed,Disbursed,False
+APP100651,Withdrawn,Withdrawn,False
+APP100652,Withdrawn,Withdrawn,False
+APP100653,Disbursed,Disbursed,False
+APP100654,Disbursed,Disbursed,False
+APP100655,Bureau Rejected,Bureau Rejected,False
+APP100656,Sanctioned,Sanctioned,False
+APP100657,Disbursed,Disbursed,False
+APP100658,Withdrawn,Withdrawn,False
+APP100659,Disbursed,Disbursed,False
+APP100660,Documents Pending,Documents Pending,False
+APP100661,Rejected,Rejected,False
+APP100662,Withdrawn,Withdrawn,False
+APP100663,Rejected,Rejected,False
+APP100664,Withdrawn,Withdrawn,False
+APP100665,Rejected,Rejected,False
+APP100666,Bureau Rejected,Bureau Rejected,False
+APP100667,Withdrawn,Withdrawn,False
+APP100668,Bureau Rejected,Bureau Rejected,False
+APP100669,Withdrawn,Withdrawn,False
+APP100670,Withdrawn,Withdrawn,False
+APP100671,Rejected,Rejected,False
+APP100672,Rejected,Rejected,False
+APP100673,Documents Pending,Documents Pending,False
+APP100674,Rejected,Rejected,False
+APP100675,Disbursed,Disbursed,False
+APP100677,Rejected,Rejected,False
+APP100678,Rejected,Rejected,False
+APP100679,Disbursed,Disbursed,False
+APP100680,Rejected,Rejected,False
+APP100681,Withdrawn,Withdrawn,False
+APP100682,Documents Pending,Documents Pending,False
+APP100683,Sanctioned,Sanctioned,False
+APP100684,Rejected,Rejected,False
+APP100685,Withdrawn,Withdrawn,False
+APP100686,Sanctioned,Sanctioned,False
+APP100687,Rejected,Rejected,False
+APP100688,Disbursed,Disbursed,False
+APP100689,Rejected,Rejected,False
+APP100690,Withdrawn,Withdrawn,False
+APP100691,Disbursed,Disbursed,False
+APP100692,Rejected,Rejected,False
+APP100693,Rejected,Withdrawn,True
+APP100694,Rejected,Rejected,False
+APP100695,Rejected,Rejected,False
+APP100696,Rejected,Rejected,False
+APP100697,Rejected,Rejected,False
+APP100698,Rejected,Rejected,False
+APP100699,Rejected,Rejected,False
+APP100700,Disbursed,Disbursed,False
+APP100701,Bureau Rejected,Bureau Rejected,False
+APP100702,Withdrawn,Withdrawn,False
+APP100703,Disbursed,Disbursed,False
+APP100704,Disbursed,Disbursed,False
+APP100705,Withdrawn,Withdrawn,False
+APP100706,Rejected,Rejected,False
+APP100707,Disbursed,Disbursed,False
+APP100708,Rejected,Rejected,False
+APP100709,Bureau Rejected,Bureau Rejected,False
+APP100710,Disbursed,Disbursed,False
+APP100711,Documents Pending,Documents Pending,False
+APP100712,Withdrawn,Withdrawn,False
+APP100713,Rejected,Rejected,False
+APP100714,Disbursed,Disbursed,False
+APP100715,Disbursed,Disbursed,False
+APP100716,Disbursed,Disbursed,False
+APP100717,Disbursed,Disbursed,False
+APP100718,Rejected,Rejected,False
+APP100719,Rejected,Rejected,False
+APP100720,Rejected,Rejected,False
+APP100721,Disbursed,Disbursed,False
+APP100722,Disbursed,Disbursed,False
+APP100723,Rejected,Rejected,False
+APP100724,Disbursed,Disbursed,False
+APP100726,Withdrawn,Withdrawn,False
+APP100727,Rejected,Rejected,False
+APP100728,Bureau Rejected,Bureau Rejected,False
+APP100729,Withdrawn,Withdrawn,False
+APP100730,Rejected,Rejected,False
+APP100731,Bureau Rejected,Bureau Rejected,False
+APP100732,Rejected,Rejected,False
+APP100733,Bureau Rejected,Bureau Rejected,False
+APP100735,Disbursed,Disbursed,False
+APP100736,Disbursed,Disbursed,False
+APP100737,Withdrawn,Withdrawn,False
+APP100738,Withdrawn,Withdrawn,False
+APP100739,Disbursed,Disbursed,False
+APP100740,Withdrawn,Withdrawn,False
+APP100741,Withdrawn,Withdrawn,False
+APP100742,Withdrawn,Withdrawn,False
+APP100743,Rejected,Rejected,False
+APP100744,Disbursed,Disbursed,False
+APP100745,Disbursed,Disbursed,False
+APP100746,Disbursed,Submitted,True
+APP100747,Documents Pending,Documents Pending,False
+APP100748,Sanctioned,Sanctioned,False
+APP100749,Withdrawn,Withdrawn,False
+APP100750,Disbursed,Disbursed,False
+APP100751,Rejected,Rejected,False
+APP100752,Disbursed,Disbursed,False
+APP100753,Disbursed,Disbursed,False
+APP100754,Rejected,Rejected,False
+APP100755,Disbursed,Disbursed,False
+APP100756,Withdrawn,Withdrawn,False
+APP100757,Rejected,Rejected,False
+APP100758,Withdrawn,Withdrawn,False
+APP100759,Disbursed,Disbursed,False
+APP100760,Documents Pending,Documents Pending,False
+APP100761,Disbursed,Disbursed,False
+APP100762,Rejected,Rejected,False
+APP100763,Disbursed,Disbursed,False
+APP100764,Withdrawn,Withdrawn,False
+APP100765,Disbursed,Disbursed,False
+APP100766,Withdrawn,Withdrawn,False
+APP100767,Rejected,Rejected,False
+APP100768,Rejected,Rejected,False
+APP100769,Rejected,Rejected,False
+APP100770,Rejected,Rejected,False
+APP100771,Withdrawn,Withdrawn,False
+APP100772,Disbursed,Disbursed,False
+APP100773,Disbursed,Documents Pending,True
+APP100774,Rejected,Rejected,False
+APP100775,Documents Pending,Documents Pending,False
+APP100776,Documents Pending,Documents Pending,False
+APP100777,Rejected,Rejected,False
+APP100778,Withdrawn,Withdrawn,False
+APP100779,Bureau Rejected,Bureau Rejected,False
+APP100780,Rejected,Rejected,False
+APP100781,Rejected,Rejected,False
+APP100782,Disbursed,Disbursed,False
+APP100784,Disbursed,Disbursed,False
+APP100785,Disbursed,Disbursed,False
+APP100786,Withdrawn,Withdrawn,False
+APP100787,Withdrawn,Withdrawn,False
+APP100788,Withdrawn,Withdrawn,False
+APP100789,Rejected,Rejected,False
+APP100790,Disbursed,Disbursed,False
+APP100792,Rejected,Rejected,False
+APP100793,Rejected,Rejected,False
+APP100794,Rejected,Rejected,False
+APP100795,Withdrawn,Withdrawn,False
+APP100797,Rejected,Rejected,False
+APP100798,Withdrawn,Withdrawn,False
+APP100799,Withdrawn,Withdrawn,False
+APP100800,Disbursed,Disbursed,False
+APP100801,Withdrawn,Withdrawn,False
+APP100802,Disbursed,Disbursed,False
+APP100803,Documents Pending,Documents Pending,False
+APP100804,Rejected,Under Review,True
+APP100805,Rejected,Rejected,False
+APP100806,Withdrawn,Withdrawn,False
+APP100807,Rejected,Rejected,False
+APP100808,Rejected,Rejected,False
+APP100809,Disbursed,Disbursed,False
+APP100810,Withdrawn,Withdrawn,False
+APP100811,Withdrawn,Withdrawn,False
+APP100812,Disbursed,Disbursed,False
+APP100813,Withdrawn,Withdrawn,False
+APP100814,Bureau Rejected,Bureau Rejected,False
+APP100815,Documents Pending,Documents Pending,False
+APP100816,Withdrawn,Withdrawn,False
+APP100817,Disbursed,Disbursed,False
+APP100818,Rejected,Rejected,False
+APP100819,Rejected,Rejected,False
+APP100820,Disbursed,Disbursed,False
+APP100821,Rejected,Rejected,False
+APP100822,Rejected,Disbursed,True
+APP100823,Disbursed,Disbursed,False
+APP100824,Bureau Rejected,Bureau Rejected,False
+APP100825,Disbursed,Disbursed,False
+APP100826,Withdrawn,Withdrawn,False
+APP100827,Disbursed,Disbursed,False
+APP100828,Disbursed,Disbursed,False
+APP100829,Withdrawn,Withdrawn,False
+APP100830,Bureau Rejected,Bureau Rejected,False
+APP100831,Bureau Rejected,Bureau Rejected,False
+APP100832,Rejected,Rejected,False
+APP100833,Disbursed,Disbursed,False
+APP100834,Withdrawn,Withdrawn,False
+APP100835,Disbursed,Disbursed,False
+APP100836,Withdrawn,Withdrawn,False
+APP100837,Disbursed,Disbursed,False
+APP100838,Documents Pending,Documents Pending,False
+APP100839,Documents Pending,Documents Pending,False
+APP100840,Disbursed,Under Review,True
+APP100841,Withdrawn,Withdrawn,False
+APP100842,Rejected,Rejected,False
+APP100843,Rejected,Rejected,False
+APP100844,Rejected,Rejected,False
+APP100845,Disbursed,Disbursed,False
+APP100846,Disbursed,Disbursed,False
+APP100847,Rejected,Rejected,False
+APP100848,Rejected,Rejected,False
+APP100849,Disbursed,Disbursed,False
+APP100850,Rejected,Rejected,False
+APP100851,Disbursed,Disbursed,False
+APP100852,Rejected,Rejected,False
+APP100853,Withdrawn,Withdrawn,False
+APP100854,Rejected,Rejected,False
+APP100855,Rejected,Rejected,False
+APP100856,Withdrawn,Withdrawn,False
+APP100857,Disbursed,Disbursed,False
+APP100858,Disbursed,Disbursed,False
+APP100859,Rejected,Rejected,False
+APP100860,Rejected,Rejected,False
+APP100861,Disbursed,Disbursed,False
+APP100862,Withdrawn,Withdrawn,False
+APP100863,Withdrawn,Withdrawn,False
+APP100864,Withdrawn,Withdrawn,False
+APP100866,Disbursed,Disbursed,False
+APP100867,Rejected,Rejected,False
+APP100868,Withdrawn,Withdrawn,False
+APP100869,Withdrawn,Withdrawn,False
+APP100870,Withdrawn,Withdrawn,False
+APP100871,Disbursed,Disbursed,False
+APP100872,Bureau Rejected,Bureau Rejected,False
+APP100873,Bureau Rejected,Bureau Rejected,False
+APP100874,Withdrawn,Withdrawn,False
+APP100876,Bureau Rejected,Sanctioned,True
+APP100877,Disbursed,Disbursed,False
+APP100878,Withdrawn,Withdrawn,False
+APP100879,Rejected,Rejected,False
+APP100880,Rejected,Rejected,False
+APP100881,Documents Pending,Documents Pending,False
+APP100882,Disbursed,Disbursed,False
+APP100883,Sanctioned,Sanctioned,False
+APP100884,Sanctioned,Sanctioned,False
+APP100885,Withdrawn,Withdrawn,False
+APP100886,Rejected,Rejected,False
+APP100887,Withdrawn,Withdrawn,False
+APP100888,Withdrawn,Withdrawn,False
+APP100889,Rejected,Rejected,False
+APP100890,Disbursed,Disbursed,False
+APP100891,Rejected,Rejected,False
+APP100892,Withdrawn,Withdrawn,False
+APP100894,Disbursed,Disbursed,False
+APP100895,Disbursed,Disbursed,False
+APP100896,Withdrawn,Withdrawn,False
+APP100897,Rejected,Rejected,False
+APP100898,Rejected,Rejected,False
+APP100900,Disbursed,Disbursed,False
+APP100901,Rejected,Disbursed,True
+APP100902,Rejected,Rejected,False
+APP100903,Withdrawn,Withdrawn,False
+APP100904,Withdrawn,Withdrawn,False
+APP100905,Disbursed,Disbursed,False
+APP100906,Disbursed,Disbursed,False
+APP100907,Rejected,Rejected,False
+APP100908,Withdrawn,Withdrawn,False
+APP100909,Rejected,Rejected,False
+APP100910,Disbursed,Disbursed,False
+APP100911,Withdrawn,Withdrawn,False
+APP100912,Bureau Rejected,Bureau Rejected,False
+APP100913,Disbursed,Disbursed,False
+APP100914,Withdrawn,Withdrawn,False
+APP100915,Rejected,Rejected,False
+APP100916,Disbursed,Disbursed,False
+APP100917,Rejected,Rejected,False
+APP100918,Rejected,Rejected,False
+APP100919,Disbursed,Disbursed,False
+APP100920,Rejected,Rejected,False
+APP100921,Disbursed,Disbursed,False
+APP100922,Rejected,Rejected,False
+APP100923,Withdrawn,Withdrawn,False
+APP100924,Bureau Rejected,Bureau Rejected,False
+APP100925,Rejected,Rejected,False
+APP100926,Withdrawn,Withdrawn,False
+APP100927,Disbursed,Disbursed,False
+APP100928,Disbursed,Disbursed,False
+APP100929,Withdrawn,Withdrawn,False
+APP100930,Rejected,Rejected,False
+APP100931,Disbursed,Disbursed,False
+APP100932,Disbursed,Disbursed,False
+APP100933,Disbursed,Disbursed,False
+APP100934,Withdrawn,Withdrawn,False
+APP100936,Bureau Rejected,Bureau Rejected,False
+APP100937,Withdrawn,Withdrawn,False
+APP100938,Bureau Rejected,Bureau Rejected,False
+APP100939,Bureau Rejected,Bureau Rejected,False
+APP100940,Withdrawn,Withdrawn,False
+APP100941,Rejected,Rejected,False
+APP100942,Rejected,Rejected,False
+APP100943,Disbursed,Disbursed,False
+APP100944,Rejected,Rejected,False
+APP100945,Withdrawn,Withdrawn,False
+APP100946,Withdrawn,Withdrawn,False
+APP100949,Withdrawn,Withdrawn,False
+APP100950,Disbursed,Disbursed,False
+APP100951,Rejected,Rejected,False
+APP100952,Withdrawn,Withdrawn,False
+APP100953,Documents Pending,Documents Pending,False
+APP100954,Rejected,Rejected,False
+APP100955,Withdrawn,Withdrawn,False
+APP100956,Rejected,Rejected,False
+APP100957,Bureau Rejected,Bureau Rejected,False
+APP100958,Withdrawn,Withdrawn,False
+APP100959,Withdrawn,Withdrawn,False
+APP100960,Documents Pending,Documents Pending,False
+APP100961,Rejected,Rejected,False
+APP100962,Sanctioned,Sanctioned,False
+APP100963,Disbursed,Disbursed,False
+APP100964,Disbursed,Disbursed,False
+APP100965,Rejected,Rejected,False
+APP100966,Disbursed,Under Review,True
+APP100967,Withdrawn,Withdrawn,False
+APP100968,Rejected,Rejected,False
+APP100969,Withdrawn,Withdrawn,False
+APP100970,Disbursed,Disbursed,False
+APP100971,Rejected,Rejected,False
+APP100972,Rejected,Rejected,False
+APP100973,Disbursed,Disbursed,False
+APP100974,Rejected,Offer Generated,True
+APP100975,Sanctioned,Sanctioned,False
+APP100976,Rejected,Rejected,False
+APP100977,Rejected,Rejected,False
+APP100978,Disbursed,Disbursed,False
+APP100979,Rejected,Rejected,False
+APP100980,Disbursed,Disbursed,False
+APP100981,Rejected,Rejected,False
+APP100982,Rejected,Rejected,False
+APP100983,Withdrawn,Withdrawn,False
+APP100985,Rejected,Rejected,False
+APP100986,Rejected,Rejected,False
+APP100987,Withdrawn,Withdrawn,False
+APP100988,Withdrawn,Withdrawn,False
+APP100989,Disbursed,Disbursed,False
+APP100990,Disbursed,Disbursed,False
+APP100991,Rejected,Rejected,False
+APP100992,Withdrawn,Withdrawn,False
+APP100993,Rejected,Rejected,False
+APP100994,Withdrawn,Withdrawn,False
+APP100995,Disbursed,Disbursed,False
+APP100996,Documents Pending,Documents Pending,False
+APP100997,Bureau Rejected,Bureau Rejected,False
+APP100998,Rejected,Rejected,False
+APP100999,Rejected,Rejected,False
+APP101000,Disbursed,Submitted,True
+APP101001,Rejected,Rejected,False
+APP101002,Rejected,Sanctioned,True
+APP101004,Bureau Rejected,Bureau Rejected,False
+APP101005,Documents Pending,Documents Pending,False
+APP101006,Withdrawn,Withdrawn,False
+APP101007,Rejected,Rejected,False
+APP101008,Rejected,Rejected,False
+APP101009,Rejected,Rejected,False
+APP101010,Withdrawn,Withdrawn,False
+APP101011,Withdrawn,Withdrawn,False
+APP101012,Bureau Rejected,Bureau Rejected,False
+APP101013,Withdrawn,Withdrawn,False
+APP101014,Rejected,Rejected,False
+APP101015,Rejected,Rejected,False
+APP101016,Rejected,Rejected,False
+APP101017,Withdrawn,Withdrawn,False
+APP101018,Rejected,Rejected,False
+APP101019,Rejected,Rejected,False
+APP101020,Rejected,Sanctioned,True
+APP101021,Withdrawn,Withdrawn,False
+APP101022,Rejected,Rejected,False
+APP101023,Rejected,Rejected,False
+APP101024,Rejected,Rejected,False
+APP101025,Disbursed,Disbursed,False
+APP101026,Withdrawn,Withdrawn,False
+APP101027,Disbursed,Rejected,True
+APP101028,Disbursed,Disbursed,False
+APP101029,Rejected,Rejected,False
+APP101030,Disbursed,Disbursed,False
+APP101031,Bureau Rejected,Bureau Rejected,False
+APP101032,Withdrawn,Withdrawn,False
+APP101033,Rejected,Rejected,False
+APP101034,Rejected,Rejected,False
+APP101035,Sanctioned,Sanctioned,False
+APP101036,Disbursed,Disbursed,False
+APP101037,Rejected,Rejected,False
+APP101038,Withdrawn,Withdrawn,False
+APP101039,Disbursed,Disbursed,False
+APP101040,Withdrawn,Withdrawn,False
+APP101041,Documents Pending,Documents Pending,False
+APP101042,Rejected,Rejected,False
+APP101043,Disbursed,Disbursed,False
+APP101044,Rejected,Rejected,False
+APP101045,Disbursed,Disbursed,False
+APP101046,Withdrawn,Withdrawn,False
+APP101047,Rejected,Rejected,False
+APP101049,Disbursed,Disbursed,False
+APP101050,Disbursed,Disbursed,False
+APP101051,Rejected,Rejected,False
+APP101052,Rejected,Rejected,False
+APP101053,Rejected,Rejected,False
+APP101054,Withdrawn,Withdrawn,False
+APP101055,Withdrawn,Withdrawn,False
+APP101056,Withdrawn,Withdrawn,False
+APP101057,Rejected,Rejected,False
+APP101058,Bureau Rejected,Bureau Rejected,False
+APP101059,Rejected,Rejected,False
+APP101060,Bureau Rejected,Bureau Rejected,False
+APP101061,Sanctioned,Sanctioned,False
+APP101062,Disbursed,Disbursed,False
+APP101063,Disbursed,Disbursed,False
+APP101065,Rejected,Rejected,False
+APP101066,Disbursed,Disbursed,False
+APP101067,Bureau Rejected,Bureau Rejected,False
+APP101068,Withdrawn,Withdrawn,False
+APP101069,Withdrawn,Withdrawn,False
+APP101070,Withdrawn,Withdrawn,False
+APP101071,Withdrawn,Withdrawn,False
+APP101072,Rejected,Rejected,False
+APP101073,Disbursed,Disbursed,False
+APP101074,Rejected,Rejected,False
+APP101075,Disbursed,Disbursed,False
+APP101076,Withdrawn,Withdrawn,False
+APP101077,Rejected,Rejected,False
+APP101078,Documents Pending,Documents Pending,False
+APP101079,Withdrawn,Withdrawn,False
+APP101080,Withdrawn,Withdrawn,False
+APP101081,Disbursed,Disbursed,False
+APP101082,Rejected,Rejected,False
+APP101083,Disbursed,Disbursed,False
+APP101084,Withdrawn,Withdrawn,False
+APP101085,Withdrawn,Withdrawn,False
+APP101086,Disbursed,Disbursed,False
+APP101087,Documents Pending,Documents Pending,False
+APP101088,Disbursed,Disbursed,False
+APP101089,Withdrawn,Withdrawn,False
+APP101090,Withdrawn,Withdrawn,False
+APP101091,Disbursed,Disbursed,False
+APP101092,Rejected,Rejected,False
+APP101093,Rejected,Rejected,False
+APP101094,Withdrawn,Withdrawn,False
+APP101095,Withdrawn,Withdrawn,False
+APP101096,Rejected,Rejected,False
+APP101097,Rejected,Rejected,False
+APP101098,Withdrawn,Withdrawn,False
+APP101099,Rejected,Rejected,False
+APP101100,Rejected,Rejected,False
+APP101101,Withdrawn,Withdrawn,False
+APP101102,Rejected,Rejected,False
+APP101103,Withdrawn,Withdrawn,False
+APP101104,Withdrawn,Withdrawn,False
+APP101106,Disbursed,Documents Pending,True
+APP101107,Rejected,Rejected,False
+APP101108,Withdrawn,Withdrawn,False
+APP101109,Documents Pending,Documents Pending,False
+APP101110,Rejected,Rejected,False
+APP101111,Rejected,Rejected,False
+APP101112,Withdrawn,Withdrawn,False
+APP101113,Disbursed,Disbursed,False
+APP101114,Rejected,Rejected,False
+APP101115,Withdrawn,Withdrawn,False
+APP101116,Disbursed,Disbursed,False
+APP101117,Rejected,Rejected,False
+APP101118,Bureau Rejected,Bureau Rejected,False
+APP101119,Disbursed,Disbursed,False
+APP101121,Disbursed,Disbursed,False
+APP101122,Disbursed,Disbursed,False
+APP101123,Rejected,Rejected,False
+APP101124,Rejected,Rejected,False
+APP101125,Rejected,Rejected,False
+APP101126,Rejected,Rejected,False
+APP101127,Documents Pending,Documents Pending,False
+APP101128,Rejected,Rejected,False
+APP101129,Rejected,Rejected,False
+APP101130,Withdrawn,Withdrawn,False
+APP101131,Rejected,Rejected,False
+APP101132,Rejected,Rejected,False
+APP101133,Rejected,Rejected,False
+APP101134,Bureau Rejected,Under Review,True
+APP101135,Disbursed,Disbursed,False
+APP101137,Withdrawn,Withdrawn,False
+APP101138,Sanctioned,Sanctioned,False
+APP101139,Withdrawn,Withdrawn,False
+APP101140,Withdrawn,Withdrawn,False
+APP101141,Rejected,Rejected,False
+APP101142,Rejected,Rejected,False
+APP101143,Withdrawn,Withdrawn,False
+APP101144,Bureau Rejected,Bureau Rejected,False
+APP101145,Documents Pending,Documents Pending,False
+APP101146,Withdrawn,Withdrawn,False
+APP101147,Rejected,Rejected,False
+APP101148,Disbursed,Disbursed,False
+APP101149,Rejected,Rejected,False
+APP101150,Rejected,Rejected,False
+APP101151,Rejected,Rejected,False
+APP101152,Withdrawn,Withdrawn,False
+APP101153,Disbursed,Disbursed,False
+APP101154,Rejected,Rejected,False
+APP101155,Withdrawn,Withdrawn,False
+APP101156,Rejected,Rejected,False
+APP101157,Disbursed,Disbursed,False
+APP101158,Bureau Rejected,Bureau Rejected,False
+APP101159,Bureau Rejected,Bureau Rejected,False
+APP101160,Rejected,Rejected,False
+APP101161,Bureau Rejected,Bureau Rejected,False
+APP101162,Rejected,Rejected,False
+APP101163,Withdrawn,Withdrawn,False
+APP101164,Rejected,Rejected,False
+APP101165,Withdrawn,Withdrawn,False
+APP101166,Disbursed,Disbursed,False
+APP101167,Rejected,Rejected,False
+APP101168,Withdrawn,Withdrawn,False
+APP101169,Rejected,Rejected,False
+APP101170,Rejected,Rejected,False
+APP101171,Disbursed,Disbursed,False
+APP101172,Withdrawn,Withdrawn,False
+APP101173,Withdrawn,Withdrawn,False
+APP101174,Bureau Rejected,Bureau Rejected,False
+APP101175,Rejected,Rejected,False
+APP101176,Disbursed,Disbursed,False
+APP101177,Withdrawn,Withdrawn,False
+APP101178,Rejected,Rejected,False
+APP101179,Withdrawn,Withdrawn,False
+APP101180,Withdrawn,Withdrawn,False
+APP101181,Disbursed,Disbursed,False
+APP101182,Rejected,Rejected,False
+APP101183,Withdrawn,Withdrawn,False
+APP101184,Rejected,Rejected,False
+APP101185,Rejected,Rejected,False
+APP101186,Rejected,Rejected,False
+APP101187,Rejected,Rejected,False
+APP101188,Bureau Rejected,Bureau Rejected,False
+APP101189,Withdrawn,Withdrawn,False
+APP101190,Disbursed,Disbursed,False
+APP101191,Rejected,Rejected,False
+APP101192,Withdrawn,Withdrawn,False
+APP101193,Withdrawn,Withdrawn,False
+APP101194,Rejected,Rejected,False
+APP101195,Rejected,Rejected,False
+APP101196,Rejected,Rejected,False
+APP101197,Rejected,Rejected,False
+APP101198,Withdrawn,Withdrawn,False
+APP101199,Withdrawn,Withdrawn,False
+APP101200,Rejected,Rejected,False
+APP101201,Disbursed,Disbursed,False
+APP101202,Rejected,Rejected,False
+APP101204,Withdrawn,Withdrawn,False
+APP101205,Withdrawn,Withdrawn,False
+APP101206,Withdrawn,Withdrawn,False
+APP101207,Disbursed,Disbursed,False
+APP101208,Disbursed,Disbursed,False
+APP101209,Rejected,Rejected,False
+APP101210,Disbursed,Disbursed,False
+APP101211,Withdrawn,Withdrawn,False
+APP101212,Rejected,Rejected,False
+APP101213,Bureau Rejected,Bureau Rejected,False
+APP101214,Rejected,Rejected,False
+APP101215,Disbursed,Disbursed,False
+APP101216,Bureau Rejected,Withdrawn,True
+APP101217,Withdrawn,Withdrawn,False
+APP101218,Rejected,Rejected,False
+APP101219,Disbursed,Disbursed,False
+APP101220,Rejected,Rejected,False
+APP101221,Disbursed,Disbursed,False
+APP101222,Rejected,Disbursed,True
+APP101223,Rejected,Rejected,False
+APP101224,Bureau Rejected,Bureau Rejected,False
+APP101225,Rejected,Rejected,False
+APP101226,Rejected,Rejected,False
+APP101227,Rejected,Rejected,False
+APP101228,Disbursed,Disbursed,False
+APP101229,Withdrawn,Withdrawn,False
+APP101230,Withdrawn,Submitted,True
+APP101232,Withdrawn,Withdrawn,False
+APP101233,Disbursed,Disbursed,False
+APP101234,Rejected,Rejected,False
+APP101235,Disbursed,Disbursed,False
+APP101236,Rejected,Rejected,False
+APP101237,Disbursed,Disbursed,False
+APP101238,Withdrawn,Withdrawn,False
+APP101239,Rejected,Rejected,False
+APP101240,Disbursed,Disbursed,False
+APP101241,Rejected,Rejected,False
+APP101242,Rejected,Rejected,False
+APP101243,Withdrawn,Withdrawn,False
+APP101244,Rejected,Rejected,False
+APP101245,Rejected,Rejected,False
+APP101246,Rejected,Rejected,False
+APP101247,Rejected,Rejected,False
+APP101248,Rejected,Rejected,False
+APP101249,Withdrawn,Withdrawn,False
+APP101250,Disbursed,Disbursed,False
+APP101251,Disbursed,Disbursed,False
+APP101252,Disbursed,Disbursed,False
+APP101253,Rejected,Rejected,False
+APP101254,Rejected,Rejected,False
+APP101255,Disbursed,Disbursed,False
+APP101256,Bureau Rejected,Bureau Rejected,False
+APP101257,Rejected,Rejected,False
+APP101258,Bureau Rejected,Sanctioned,True
+APP101259,Withdrawn,Withdrawn,False
+APP101260,Withdrawn,Withdrawn,False
+APP101261,Withdrawn,Withdrawn,False
+APP101262,Rejected,Rejected,False
+APP101263,Sanctioned,Sanctioned,False
+APP101264,Rejected,Rejected,False
+APP101265,Rejected,Rejected,False
+APP101266,Disbursed,Disbursed,False
+APP101267,Withdrawn,Offer Generated,True
+APP101268,Disbursed,Disbursed,False
+APP101269,Rejected,Rejected,False
+APP101270,Disbursed,Disbursed,False
+APP101271,Bureau Rejected,Bureau Rejected,False
+APP101272,Bureau Rejected,Bureau Rejected,False
+APP101273,Withdrawn,Withdrawn,False
+APP101274,Bureau Rejected,Bureau Rejected,False
+APP101275,Disbursed,Disbursed,False
+APP101276,Sanctioned,Sanctioned,False
+APP101277,Disbursed,Disbursed,False
+APP101278,Disbursed,Disbursed,False
+APP101279,Rejected,Rejected,False
+APP101280,Rejected,Rejected,False
+APP101281,Rejected,Rejected,False
+APP101282,Withdrawn,Withdrawn,False
+APP101283,Disbursed,Disbursed,False
+APP101284,Rejected,Rejected,False
+APP101287,Rejected,Rejected,False
+APP101288,Rejected,Rejected,False
+APP101289,Rejected,Rejected,False
+APP101290,Rejected,Rejected,False
+APP101291,Disbursed,Disbursed,False
+APP101292,Rejected,Rejected,False
+APP101293,Withdrawn,Withdrawn,False
+APP101294,Rejected,Rejected,False
+APP101295,Rejected,Rejected,False
+APP101297,Rejected,Rejected,False
+APP101298,Rejected,Rejected,False
+APP101299,Rejected,Rejected,False
+APP101300,Withdrawn,Withdrawn,False
+APP101301,Disbursed,Disbursed,False
+APP101302,Withdrawn,Withdrawn,False
+APP101303,Disbursed,Disbursed,False
+APP101304,Withdrawn,Withdrawn,False
+APP101305,Withdrawn,Withdrawn,False
+APP101306,Rejected,Rejected,False
+APP101307,Withdrawn,Withdrawn,False
+APP101308,Rejected,Rejected,False
+APP101309,Disbursed,Disbursed,False
+APP101310,Rejected,Rejected,False
+APP101311,Disbursed,Disbursed,False
+APP101312,Disbursed,Disbursed,False
+APP101313,Disbursed,Disbursed,False
+APP101314,Withdrawn,Withdrawn,False
+APP101315,Withdrawn,Withdrawn,False
+APP101316,Disbursed,Disbursed,False
+APP101317,Disbursed,Disbursed,False
+APP101318,Rejected,Rejected,False
+APP101319,Rejected,Rejected,False
+APP101320,Rejected,Rejected,False
+APP101321,Disbursed,Disbursed,False
+APP101322,Documents Pending,Documents Pending,False
+APP101323,Documents Pending,Documents Pending,False
+APP101324,Rejected,Rejected,False
+APP101325,Documents Pending,Documents Pending,False
+APP101327,Disbursed,Disbursed,False
+APP101328,Rejected,Rejected,False
+APP101329,Rejected,Rejected,False
+APP101330,Disbursed,Disbursed,False
+APP101331,Bureau Rejected,Bureau Rejected,False
+APP101332,Rejected,Rejected,False
+APP101333,Rejected,Rejected,False
+APP101334,Withdrawn,Withdrawn,False
+APP101335,Bureau Rejected,Bureau Rejected,False
+APP101336,Rejected,Rejected,False
+APP101339,Rejected,Rejected,False
+APP101340,Documents Pending,Documents Pending,False
+APP101341,Disbursed,Disbursed,False
+APP101342,Withdrawn,Withdrawn,False
+APP101343,Withdrawn,Withdrawn,False
+APP101344,Bureau Rejected,Bureau Rejected,False
+APP101345,Rejected,Rejected,False
+APP101346,Disbursed,Disbursed,False
+APP101347,Disbursed,Disbursed,False
+APP101348,Sanctioned,Sanctioned,False
+APP101349,Rejected,Rejected,False
+APP101350,Rejected,Rejected,False
+APP101351,Rejected,Rejected,False
+APP101352,Rejected,Rejected,False
+APP101353,Withdrawn,Withdrawn,False
+APP101354,Rejected,Rejected,False
+APP101355,Withdrawn,Withdrawn,False
+APP101356,Documents Pending,Documents Pending,False
+APP101357,Withdrawn,Withdrawn,False
+APP101358,Disbursed,Disbursed,False
+APP101359,Rejected,Rejected,False
+APP101360,Rejected,Rejected,False
+APP101361,Withdrawn,Withdrawn,False
+APP101362,Sanctioned,Sanctioned,False
+APP101363,Rejected,Rejected,False
+APP101364,Rejected,Rejected,False
+APP101365,Disbursed,Disbursed,False
+APP101366,Disbursed,Disbursed,False
+APP101367,Disbursed,Disbursed,False
+APP101368,Disbursed,Disbursed,False
+APP101369,Rejected,Rejected,False
+APP101370,Withdrawn,Withdrawn,False
+APP101371,Rejected,Rejected,False
+APP101372,Withdrawn,Withdrawn,False
+APP101373,Bureau Rejected,Bureau Rejected,False
+APP101374,Rejected,Rejected,False
+APP101375,Disbursed,Disbursed,False
+APP101376,Withdrawn,Withdrawn,False
+APP101377,Disbursed,Disbursed,False
+APP101378,Withdrawn,Withdrawn,False
+APP101379,Rejected,Rejected,False
+APP101380,Withdrawn,Withdrawn,False
+APP101381,Disbursed,Disbursed,False
+APP101382,Rejected,Rejected,False
+APP101385,Withdrawn,Withdrawn,False
+APP101386,Rejected,Rejected,False
+APP101387,Rejected,Rejected,False
+APP101388,Documents Pending,Documents Pending,False
+APP101389,Disbursed,Disbursed,False
+APP101390,Withdrawn,Sanctioned,True
+APP101391,Rejected,Rejected,False
+APP101392,Disbursed,Disbursed,False
+APP101393,Rejected,Rejected,False
+APP101394,Rejected,Rejected,False
+APP101395,Rejected,Rejected,False
+APP101396,Documents Pending,Documents Pending,False
+APP101397,Rejected,Rejected,False
+APP101398,Withdrawn,Withdrawn,False
+APP101399,Rejected,Rejected,False
+APP101401,Rejected,Rejected,False
+APP101402,Rejected,Rejected,False
+APP101403,Withdrawn,Withdrawn,False
+APP101404,Disbursed,Disbursed,False
+APP101405,Withdrawn,Withdrawn,False
+APP101406,Rejected,Rejected,False
+APP101407,Rejected,Rejected,False
+APP101408,Disbursed,Disbursed,False
+APP101409,Withdrawn,Withdrawn,False
+APP101410,Withdrawn,Withdrawn,False
+APP101411,Rejected,Rejected,False
+APP101412,Disbursed,Disbursed,False
+APP101413,Withdrawn,Withdrawn,False
+APP101414,Rejected,Rejected,False
+APP101415,Disbursed,Disbursed,False
+APP101416,Disbursed,Disbursed,False
+APP101417,Withdrawn,Withdrawn,False
+APP101419,Withdrawn,Withdrawn,False
+APP101420,Rejected,Rejected,False
+APP101421,Disbursed,Disbursed,False
+APP101422,Rejected,Rejected,False
+APP101423,Disbursed,Disbursed,False
+APP101424,Disbursed,Disbursed,False
+APP101425,Documents Pending,Documents Pending,False
+APP101426,Disbursed,Disbursed,False
+APP101427,Rejected,Rejected,False
+APP101428,Withdrawn,Withdrawn,False
+APP101429,Disbursed,Disbursed,False
+APP101430,Withdrawn,Withdrawn,False
+APP101431,Rejected,Rejected,False
+APP101432,Bureau Rejected,Bureau Rejected,False
+APP101433,Rejected,Rejected,False
+APP101434,Withdrawn,Withdrawn,False
+APP101435,Disbursed,Disbursed,False
+APP101436,Disbursed,Disbursed,False
+APP101437,Disbursed,Disbursed,False
+APP101438,Rejected,Rejected,False
+APP101439,Rejected,Rejected,False
+APP101440,Withdrawn,Withdrawn,False
+APP101441,Disbursed,Disbursed,False
+APP101442,Withdrawn,Withdrawn,False
+APP101443,Withdrawn,Withdrawn,False
+APP101444,Rejected,Rejected,False
+APP101445,Disbursed,Disbursed,False
+APP101446,Rejected,Rejected,False
+APP101447,Disbursed,Disbursed,False
+APP101448,Withdrawn,Withdrawn,False
+APP101449,Rejected,Rejected,False
+APP101450,Withdrawn,Withdrawn,False
+APP101451,Withdrawn,Withdrawn,False
+APP101452,Rejected,Rejected,False
+APP101453,Disbursed,Disbursed,False
+APP101454,Disbursed,Disbursed,False
+APP101456,Rejected,Rejected,False
+APP101457,Bureau Rejected,Bureau Rejected,False
+APP101458,Rejected,Rejected,False
+APP101459,Rejected,Rejected,False
+APP101460,Withdrawn,Withdrawn,False
+APP101461,Documents Pending,Documents Pending,False
+APP101462,Disbursed,Disbursed,False
+APP101463,Withdrawn,Withdrawn,False
+APP101464,Rejected,Rejected,False
+APP101465,Disbursed,Disbursed,False
+APP101466,Rejected,Rejected,False
+APP101467,Disbursed,Disbursed,False
+APP101468,Rejected,Rejected,False
+APP101469,Rejected,Rejected,False
+APP101470,Documents Pending,Documents Pending,False
+APP101471,Disbursed,Disbursed,False
+APP101472,Rejected,Rejected,False
+APP101473,Bureau Rejected,Bureau Rejected,False
+APP101474,Rejected,Rejected,False
+APP101475,Withdrawn,Withdrawn,False
+APP101476,Rejected,Offer Generated,True
+APP101477,Rejected,Rejected,False
+APP101479,Withdrawn,Withdrawn,False
+APP101480,Rejected,Rejected,False
+APP101481,Documents Pending,Documents Pending,False
+APP101482,Disbursed,Disbursed,False
+APP101483,Bureau Rejected,Bureau Rejected,False
+APP101484,Rejected,Rejected,False
+APP101485,Rejected,Rejected,False
+APP101486,Sanctioned,Sanctioned,False
+APP101487,Rejected,Rejected,False
+APP101488,Bureau Rejected,Bureau Rejected,False
+APP101489,Withdrawn,Withdrawn,False
+APP101490,Disbursed,Disbursed,False
+APP101491,Rejected,Rejected,False
+APP101492,Rejected,Rejected,False
+APP101493,Disbursed,Disbursed,False
+APP101494,Rejected,Rejected,False
+APP101495,Withdrawn,Withdrawn,False
+APP101496,Disbursed,Disbursed,False
+APP101497,Rejected,Rejected,False
+APP101498,Withdrawn,Withdrawn,False
+APP101499,Sanctioned,Sanctioned,False
+APP101500,Rejected,Rejected,False
+APP101501,Documents Pending,Documents Pending,False
+APP101502,Rejected,Rejected,False
+APP101503,Disbursed,Disbursed,False
+APP101504,Withdrawn,Withdrawn,False
+APP101505,Disbursed,Disbursed,False
+APP101506,Rejected,Rejected,False
+APP101508,Rejected,Rejected,False
+APP101509,Bureau Rejected,Bureau Rejected,False
+APP101510,Rejected,Rejected,False
+APP101511,Withdrawn,Withdrawn,False
+APP101512,Withdrawn,Withdrawn,False
+APP101513,Disbursed,Disbursed,False
+APP101514,Withdrawn,Withdrawn,False
+APP101515,Rejected,Rejected,False
+APP101516,Disbursed,Disbursed,False
+APP101517,Disbursed,Disbursed,False
+APP101518,Rejected,Rejected,False
+APP101519,Bureau Rejected,Bureau Rejected,False
+APP101520,Disbursed,Disbursed,False
+APP101521,Rejected,Rejected,False
+APP101522,Bureau Rejected,Bureau Rejected,False
+APP101523,Disbursed,Disbursed,False
+APP101524,Rejected,Rejected,False
+APP101525,Withdrawn,Withdrawn,False
+APP101526,Rejected,Rejected,False
+APP101527,Withdrawn,Withdrawn,False
+APP101528,Withdrawn,Withdrawn,False
+APP101529,Rejected,Rejected,False
+APP101530,Rejected,Rejected,False
+APP101531,Disbursed,Disbursed,False
+APP101532,Bureau Rejected,Bureau Rejected,False
+APP101533,Withdrawn,Withdrawn,False
+APP101534,Disbursed,Disbursed,False
+APP101535,Disbursed,Disbursed,False
+APP101537,Disbursed,Disbursed,False
+APP101538,Rejected,Rejected,False
+APP101539,Disbursed,Disbursed,False
+APP101540,Withdrawn,Withdrawn,False
+APP101541,Rejected,Rejected,False
+APP101542,Rejected,Rejected,False
+APP101543,Withdrawn,Withdrawn,False
+APP101544,Withdrawn,Withdrawn,False
+APP101545,Disbursed,Disbursed,False
+APP101546,Withdrawn,Rejected,True
+APP101547,Disbursed,Disbursed,False
+APP101548,Withdrawn,Withdrawn,False
+APP101549,Withdrawn,Withdrawn,False
+APP101550,Rejected,Rejected,False
+APP101551,Disbursed,Disbursed,False
+APP101552,Documents Pending,Documents Pending,False
+APP101553,Rejected,Rejected,False
+APP101554,Rejected,Rejected,False
+APP101555,Disbursed,Disbursed,False
+APP101556,Rejected,Rejected,False
+APP101557,Rejected,Rejected,False
+APP101558,Withdrawn,Withdrawn,False
+APP101559,Disbursed,Disbursed,False
+APP101560,Withdrawn,Withdrawn,False
+APP101561,Withdrawn,Withdrawn,False
+APP101562,Rejected,Under Review,True
+APP101564,Withdrawn,Withdrawn,False
+APP101565,Disbursed,Disbursed,False
+APP101566,Withdrawn,Withdrawn,False
+APP101567,Disbursed,Disbursed,False
+APP101568,Disbursed,Disbursed,False
+APP101569,Disbursed,Disbursed,False
+APP101570,Documents Pending,Documents Pending,False
+APP101571,Rejected,Rejected,False
+APP101572,Withdrawn,Withdrawn,False
+APP101573,Rejected,Rejected,False
+APP101574,Bureau Rejected,Bureau Rejected,False
+APP101575,Disbursed,Disbursed,False
+APP101576,Rejected,Rejected,False
+APP101577,Rejected,Rejected,False
+APP101578,Withdrawn,Withdrawn,False
+APP101579,Disbursed,Disbursed,False
+APP101580,Bureau Rejected,Bureau Rejected,False
+APP101581,Rejected,Rejected,False
+APP101582,Rejected,Rejected,False
+APP101583,Bureau Rejected,Bureau Rejected,False
+APP101584,Withdrawn,Withdrawn,False
+APP101585,Rejected,Rejected,False
+APP101586,Rejected,Rejected,False
+APP101587,Rejected,Rejected,False
+APP101588,Withdrawn,Withdrawn,False
+APP101589,Rejected,Rejected,False
+APP101590,Rejected,Rejected,False
+APP101591,Rejected,Rejected,False
+APP101592,Disbursed,Under Review,True
+APP101593,Withdrawn,Withdrawn,False
+APP101594,Rejected,Rejected,False
+APP101595,Rejected,Rejected,False
+APP101596,Rejected,Rejected,False
+APP101597,Rejected,Rejected,False
+APP101598,Rejected,Rejected,False
+APP101599,Disbursed,Disbursed,False
+APP101600,Rejected,Rejected,False
+APP101601,Disbursed,Disbursed,False
+APP101603,Documents Pending,Documents Pending,False
+APP101604,Rejected,Rejected,False
+APP101605,Bureau Rejected,Bureau Rejected,False
+APP101606,Withdrawn,Withdrawn,False
+APP101607,Withdrawn,Withdrawn,False
+APP101608,Rejected,Rejected,False
+APP101609,Withdrawn,Rejected,True
+APP101610,Rejected,Rejected,False
+APP101611,Withdrawn,Withdrawn,False
+APP101612,Disbursed,Disbursed,False
+APP101613,Disbursed,Disbursed,False
+APP101614,Rejected,Rejected,False
+APP101615,Disbursed,Disbursed,False
+APP101616,Rejected,Rejected,False
+APP101618,Disbursed,Disbursed,False
+APP101619,Disbursed,Disbursed,False
+APP101620,Rejected,Rejected,False
+APP101621,Bureau Rejected,Bureau Rejected,False
+APP101622,Disbursed,Disbursed,False
+APP101623,Withdrawn,Withdrawn,False
+APP101624,Withdrawn,Withdrawn,False
+APP101625,Disbursed,Disbursed,False
+APP101626,Rejected,Rejected,False
+APP101627,Disbursed,Disbursed,False
+APP101628,Rejected,Rejected,False
+APP101629,Sanctioned,Sanctioned,False
+APP101630,Withdrawn,Withdrawn,False
+APP101631,Withdrawn,Withdrawn,False
+APP101632,Withdrawn,Withdrawn,False
+APP101633,Rejected,Rejected,False
+APP101634,Rejected,Rejected,False
+APP101635,Bureau Rejected,Bureau Rejected,False
+APP101636,Disbursed,Disbursed,False
+APP101637,Rejected,Rejected,False
+APP101638,Disbursed,Disbursed,False
+APP101639,Disbursed,Disbursed,False
+APP101640,Disbursed,Disbursed,False
+APP101641,Rejected,Rejected,False
+APP101642,Rejected,Rejected,False
+APP101643,Rejected,Rejected,False
+APP101644,Disbursed,Disbursed,False
+APP101645,Disbursed,Disbursed,False
+APP101646,Withdrawn,Withdrawn,False
+APP101647,Disbursed,Disbursed,False
+APP101649,Disbursed,Disbursed,False
+APP101650,Withdrawn,Withdrawn,False
+APP101651,Rejected,Rejected,False
+APP101652,Disbursed,Disbursed,False
+APP101653,Bureau Rejected,Bureau Rejected,False
+APP101654,Bureau Rejected,Sanctioned,True
+APP101655,Disbursed,Disbursed,False
+APP101656,Withdrawn,Withdrawn,False
+APP101657,Bureau Rejected,Bureau Rejected,False
+APP101658,Rejected,Rejected,False
+APP101659,Withdrawn,Under Review,True
+APP101660,Disbursed,Disbursed,False
+APP101661,Documents Pending,Disbursed,True
+APP101662,Disbursed,Disbursed,False
+APP101663,Withdrawn,Withdrawn,False
+APP101664,Withdrawn,Withdrawn,False
+APP101665,Withdrawn,Withdrawn,False
+APP101666,Withdrawn,Withdrawn,False
+APP101667,Withdrawn,Withdrawn,False
+APP101668,Disbursed,Documents Pending,True
+APP101669,Withdrawn,Withdrawn,False
+APP101670,Disbursed,Disbursed,False
+APP101671,Rejected,Rejected,False
+APP101672,Disbursed,Disbursed,False
+APP101673,Disbursed,Disbursed,False
+APP101674,Documents Pending,Documents Pending,False
+APP101675,Withdrawn,Withdrawn,False
+APP101676,Rejected,Rejected,False
+APP101677,Withdrawn,Withdrawn,False
+APP101678,Rejected,Rejected,False
+APP101679,Bureau Rejected,Bureau Rejected,False
+APP101681,Withdrawn,Withdrawn,False
+APP101682,Rejected,Rejected,False
+APP101683,Disbursed,Disbursed,False
+APP101684,Disbursed,Disbursed,False
+APP101685,Withdrawn,Withdrawn,False
+APP101686,Withdrawn,Withdrawn,False
+APP101687,Withdrawn,Withdrawn,False
+APP101688,Rejected,Rejected,False
+APP101691,Bureau Rejected,Bureau Rejected,False
+APP101692,Rejected,Rejected,False
+APP101693,Documents Pending,Documents Pending,False
+APP101694,Withdrawn,Withdrawn,False
+APP101695,Withdrawn,Withdrawn,False
+APP101696,Rejected,Rejected,False
+APP101697,Withdrawn,Withdrawn,False
+APP101698,Rejected,Rejected,False
+APP101699,Rejected,Rejected,False
+APP101700,Disbursed,Disbursed,False
+APP101701,Disbursed,Sanctioned,True
+APP101702,Rejected,Rejected,False
+APP101703,Rejected,Rejected,False
+APP101704,Rejected,Rejected,False
+APP101705,Disbursed,Disbursed,False
+APP101706,Disbursed,Disbursed,False
+APP101707,Rejected,Rejected,False
+APP101708,Rejected,Rejected,False
+APP101709,Disbursed,Disbursed,False
+APP101710,Withdrawn,Withdrawn,False
+APP101711,Bureau Rejected,Bureau Rejected,False
+APP101712,Rejected,Rejected,False
+APP101713,Withdrawn,Withdrawn,False
+APP101714,Disbursed,Disbursed,False
+APP101715,Rejected,Rejected,False
+APP101716,Rejected,Offer Generated,True
+APP101717,Rejected,Rejected,False
+APP101718,Documents Pending,Documents Pending,False
+APP101719,Withdrawn,Withdrawn,False
+APP101720,Disbursed,Disbursed,False
+APP101721,Withdrawn,Withdrawn,False
+APP101722,Rejected,Rejected,False
+APP101723,Disbursed,Disbursed,False
+APP101724,Withdrawn,Withdrawn,False
+APP101725,Rejected,Rejected,False
+APP101726,Rejected,Rejected,False
+APP101727,Rejected,Rejected,False
+APP101728,Rejected,Rejected,False
+APP101729,Disbursed,Disbursed,False
+APP101730,Disbursed,Disbursed,False
+APP101731,Rejected,Rejected,False
+APP101732,Withdrawn,Withdrawn,False
+APP101733,Rejected,Withdrawn,True
+APP101734,Disbursed,Disbursed,False
+APP101735,Documents Pending,Documents Pending,False
+APP101736,Rejected,Rejected,False
+APP101737,Disbursed,Disbursed,False
+APP101738,Withdrawn,Withdrawn,False
+APP101739,Rejected,Rejected,False
+APP101740,Rejected,Rejected,False
+APP101741,Rejected,Rejected,False
+APP101742,Rejected,Rejected,False
+APP101744,Rejected,Rejected,False
+APP101745,Withdrawn,Withdrawn,False
+APP101746,Withdrawn,Withdrawn,False
+APP101747,Rejected,Rejected,False
+APP101748,Sanctioned,Sanctioned,False
+APP101749,Withdrawn,Withdrawn,False
+APP101750,Disbursed,Disbursed,False
+APP101751,Rejected,Rejected,False
+APP101752,Rejected,Rejected,False
+APP101753,Rejected,Rejected,False
+APP101754,Rejected,Rejected,False
+APP101755,Bureau Rejected,Bureau Rejected,False
+APP101756,Rejected,Rejected,False
+APP101758,Rejected,Rejected,False
+APP101759,Withdrawn,Withdrawn,False
+APP101760,Rejected,Rejected,False
+APP101761,Disbursed,Disbursed,False
+APP101762,Withdrawn,Withdrawn,False
+APP101763,Disbursed,Disbursed,False
+APP101764,Sanctioned,Sanctioned,False
+APP101765,Withdrawn,Withdrawn,False
+APP101766,Rejected,Rejected,False
+APP101767,Disbursed,Disbursed,False
+APP101768,Rejected,Rejected,False
+APP101769,Sanctioned,Under Review,True
+APP101770,Bureau Rejected,Bureau Rejected,False
+APP101771,Disbursed,Offer Generated,True
+APP101772,Disbursed,Disbursed,False
+APP101773,Disbursed,Disbursed,False
+APP101774,Rejected,Rejected,False
+APP101775,Disbursed,Disbursed,False
+APP101776,Disbursed,Disbursed,False
+APP101777,Rejected,Rejected,False
+APP101778,Rejected,Rejected,False
+APP101779,Rejected,Rejected,False
+APP101780,Documents Pending,Documents Pending,False
+APP101781,Rejected,Rejected,False
+APP101782,Withdrawn,Withdrawn,False
+APP101783,Disbursed,Disbursed,False
+APP101784,Disbursed,Disbursed,False
+APP101785,Rejected,Rejected,False
+APP101786,Disbursed,Disbursed,False
+APP101787,Rejected,Rejected,False
+APP101788,Disbursed,Disbursed,False
+APP101789,Disbursed,Disbursed,False
+APP101790,Rejected,Rejected,False
+APP101791,Rejected,Rejected,False
+APP101792,Disbursed,Disbursed,False
+APP101793,Rejected,Rejected,False
+APP101794,Documents Pending,Documents Pending,False
+APP101795,Rejected,Rejected,False
+APP101796,Rejected,Rejected,False
+APP101797,Disbursed,Disbursed,False
+APP101798,Sanctioned,Under Review,True
+APP101799,Rejected,Rejected,False
+APP101800,Withdrawn,Withdrawn,False
+APP101801,Rejected,Rejected,False
+APP101802,Disbursed,Disbursed,False
+APP101803,Withdrawn,Withdrawn,False
+APP101804,Rejected,Rejected,False
+APP101805,Withdrawn,Withdrawn,False
+APP101806,Rejected,Rejected,False
+APP101807,Disbursed,Disbursed,False
+APP101808,Rejected,Rejected,False
+APP101809,Withdrawn,Withdrawn,False
+APP101810,Disbursed,Disbursed,False
+APP101811,Withdrawn,Withdrawn,False
+APP101812,Withdrawn,Withdrawn,False
+APP101813,Disbursed,Disbursed,False
+APP101814,Rejected,Rejected,False
+APP101815,Rejected,Rejected,False
+APP101816,Documents Pending,Documents Pending,False
+APP101817,Rejected,Rejected,False
+APP101818,Withdrawn,Withdrawn,False
+APP101819,Disbursed,Disbursed,False
+APP101820,Rejected,Rejected,False
+APP101821,Disbursed,Disbursed,False
+APP101822,Disbursed,Disbursed,False
+APP101823,Rejected,Rejected,False
+APP101824,Rejected,Rejected,False
+APP101825,Rejected,Rejected,False
+APP101826,Rejected,Rejected,False
+APP101827,Disbursed,Disbursed,False
+APP101829,Rejected,Rejected,False
+APP101830,Withdrawn,Withdrawn,False
+APP101831,Bureau Rejected,Bureau Rejected,False
+APP101832,Bureau Rejected,Bureau Rejected,False
+APP101833,Disbursed,Disbursed,False
+APP101834,Disbursed,Disbursed,False
+APP101835,Bureau Rejected,Bureau Rejected,False
+APP101836,Disbursed,Disbursed,False
+APP101837,Bureau Rejected,Bureau Rejected,False
+APP101838,Rejected,Under Review,True
+APP101839,Withdrawn,Withdrawn,False
+APP101840,Disbursed,Disbursed,False
+APP101841,Rejected,Rejected,False
+APP101842,Rejected,Rejected,False
+APP101844,Rejected,Rejected,False
+APP101845,Rejected,Rejected,False
+APP101846,Rejected,Rejected,False
+APP101847,Disbursed,Disbursed,False
+APP101848,Bureau Rejected,Bureau Rejected,False
+APP101849,Disbursed,Disbursed,False
+APP101850,Disbursed,Disbursed,False
+APP101851,Withdrawn,Withdrawn,False
+APP101853,Bureau Rejected,Bureau Rejected,False
+APP101854,Rejected,Rejected,False
+APP101855,Disbursed,Disbursed,False
+APP101856,Rejected,Rejected,False
+APP101857,Withdrawn,Withdrawn,False
+APP101858,Rejected,Rejected,False
+APP101859,Disbursed,Disbursed,False
+APP101860,Documents Pending,Documents Pending,False
+APP101861,Documents Pending,Documents Pending,False
+APP101862,Rejected,Rejected,False
+APP101863,Documents Pending,Documents Pending,False
+APP101864,Rejected,Rejected,False
+APP101865,Disbursed,Disbursed,False
+APP101866,Rejected,Rejected,False
+APP101867,Documents Pending,Documents Pending,False
+APP101868,Withdrawn,Withdrawn,False
+APP101869,Rejected,Rejected,False
+APP101870,Rejected,Rejected,False
+APP101871,Rejected,Rejected,False
+APP101872,Rejected,Rejected,False
+APP101873,Rejected,Rejected,False
+APP101874,Rejected,Rejected,False
+APP101875,Rejected,Rejected,False
+APP101876,Disbursed,Disbursed,False
+APP101877,Withdrawn,Withdrawn,False
+APP101878,Rejected,Rejected,False
+APP101879,Rejected,Rejected,False
+APP101880,Disbursed,Disbursed,False
+APP101881,Withdrawn,Withdrawn,False
+APP101882,Withdrawn,Withdrawn,False
+APP101883,Rejected,Rejected,False
+APP101884,Disbursed,Disbursed,False
+APP101885,Rejected,Rejected,False
+APP101886,Rejected,Rejected,False
+APP101887,Disbursed,Disbursed,False
+APP101888,Rejected,Offer Generated,True
+APP101889,Withdrawn,Withdrawn,False
+APP101890,Disbursed,Disbursed,False
+APP101891,Withdrawn,Disbursed,True
+APP101892,Withdrawn,Withdrawn,False
+APP101893,Withdrawn,Withdrawn,False
+APP101894,Disbursed,Disbursed,False
+APP101895,Rejected,Rejected,False
+APP101896,Disbursed,Disbursed,False
+APP101897,Rejected,Rejected,False
+APP101898,Disbursed,Disbursed,False
+APP101899,Rejected,Documents Pending,True
+APP101900,Withdrawn,Withdrawn,False
+APP101902,Rejected,Rejected,False
+APP101903,Rejected,Rejected,False
+APP101904,Withdrawn,Withdrawn,False
+APP101905,Withdrawn,Withdrawn,False
+APP101906,Disbursed,Disbursed,False
+APP101907,Rejected,Rejected,False
+APP101908,Rejected,Rejected,False
+APP101909,Disbursed,Disbursed,False
+APP101910,Withdrawn,Withdrawn,False
+APP101911,Disbursed,Disbursed,False
+APP101912,Documents Pending,Documents Pending,False
+APP101913,Disbursed,Disbursed,False
+APP101914,Rejected,Rejected,False
+APP101915,Withdrawn,Withdrawn,False
+APP101916,Rejected,Rejected,False
+APP101917,Withdrawn,Withdrawn,False
+APP101918,Rejected,Rejected,False
+APP101919,Withdrawn,Withdrawn,False
+APP101920,Withdrawn,Withdrawn,False
+APP101921,Withdrawn,Withdrawn,False
+APP101922,Disbursed,Disbursed,False
+APP101923,Withdrawn,Withdrawn,False
+APP101924,Disbursed,Disbursed,False
+APP101925,Rejected,Sanctioned,True
+APP101926,Rejected,Rejected,False
+APP101927,Sanctioned,Rejected,True
+APP101928,Rejected,Rejected,False
+APP101930,Rejected,Rejected,False
+APP101931,Sanctioned,Sanctioned,False
+APP101932,Rejected,Rejected,False
+APP101933,Withdrawn,Withdrawn,False
+APP101934,Rejected,Rejected,False
+APP101935,Sanctioned,Sanctioned,False
+APP101936,Rejected,Rejected,False
+APP101937,Rejected,Rejected,False
+APP101938,Withdrawn,Withdrawn,False
+APP101939,Disbursed,Disbursed,False
+APP101941,Disbursed,Disbursed,False
+APP101942,Withdrawn,Withdrawn,False
+APP101943,Withdrawn,Withdrawn,False
+APP101944,Disbursed,Disbursed,False
+APP101945,Rejected,Rejected,False
+APP101946,Rejected,Rejected,False
+APP101947,Disbursed,Disbursed,False
+APP101948,Rejected,Rejected,False
+APP101949,Withdrawn,Withdrawn,False
+APP101950,Rejected,Rejected,False
+APP101951,Disbursed,Disbursed,False
+APP101952,Withdrawn,Sanctioned,True
+APP101953,Rejected,Rejected,False
+APP101954,Rejected,Rejected,False
+APP101955,Disbursed,Disbursed,False
+APP101956,Withdrawn,Withdrawn,False
+APP101957,Rejected,Rejected,False
+APP101958,Disbursed,Disbursed,False
+APP101959,Disbursed,Disbursed,False
+APP101960,Bureau Rejected,Bureau Rejected,False
+APP101961,Sanctioned,Sanctioned,False
+APP101962,Withdrawn,Withdrawn,False
+APP101963,Rejected,Rejected,False
+APP101964,Withdrawn,Withdrawn,False
+APP101965,Rejected,Rejected,False
+APP101966,Withdrawn,Withdrawn,False
+APP101967,Rejected,Rejected,False
+APP101968,Rejected,Rejected,False
+APP101969,Withdrawn,Withdrawn,False
+APP101970,Withdrawn,Withdrawn,False
+APP101971,Rejected,Rejected,False
+APP101972,Rejected,Documents Pending,True
+APP101973,Documents Pending,Documents Pending,False
+APP101974,Documents Pending,Documents Pending,False
+APP101975,Rejected,Withdrawn,True
+APP101976,Withdrawn,Withdrawn,False
+APP101977,Disbursed,Disbursed,False
+APP101980,Documents Pending,Documents Pending,False
+APP101981,Disbursed,Disbursed,False
+APP101982,Rejected,Rejected,False
+APP101983,Documents Pending,Rejected,True
+APP101984,Rejected,Rejected,False
+APP101985,Withdrawn,Withdrawn,False
+APP101986,Disbursed,Disbursed,False
+APP101987,Withdrawn,Withdrawn,False
+APP101988,Rejected,Rejected,False
+APP101989,Withdrawn,Withdrawn,False
+APP101990,Sanctioned,Sanctioned,False
+APP101991,Rejected,Rejected,False
+APP101992,Rejected,Rejected,False
+APP101993,Disbursed,Disbursed,False
+APP101994,Withdrawn,Withdrawn,False
+APP101995,Sanctioned,Sanctioned,False
+APP101996,Disbursed,Disbursed,False
+APP101997,Withdrawn,Withdrawn,False
+APP101998,Disbursed,Disbursed,False
+APP101999,Rejected,Offer Generated,True
+APP102000,Rejected,Rejected,False
+APP102001,Withdrawn,Withdrawn,False
+APP102003,Documents Pending,Documents Pending,False
+APP102004,Rejected,Rejected,False
+APP102005,Sanctioned,Disbursed,True
+APP102006,Withdrawn,Withdrawn,False
+APP102007,Rejected,Rejected,False
+APP102008,Withdrawn,Withdrawn,False
+APP102009,Bureau Rejected,Bureau Rejected,False
+APP102010,Disbursed,Under Review,True
+APP102011,Disbursed,Disbursed,False
+APP102012,Rejected,Rejected,False
+APP102013,Rejected,Rejected,False
+APP102014,Rejected,Rejected,False
+APP102015,Disbursed,Disbursed,False
+APP102016,Rejected,Rejected,False
+APP102017,Rejected,Rejected,False
+APP102018,Rejected,Rejected,False
+APP102019,Rejected,Rejected,False
+APP102020,Disbursed,Disbursed,False
+APP102022,Disbursed,Disbursed,False
+APP102023,Withdrawn,Withdrawn,False
+APP102024,Rejected,Rejected,False
+APP102025,Withdrawn,Withdrawn,False
+APP102026,Withdrawn,Withdrawn,False
+APP102027,Disbursed,Disbursed,False
+APP102028,Disbursed,Disbursed,False
+APP102029,Disbursed,Disbursed,False
+APP102030,Disbursed,Disbursed,False
+APP102031,Rejected,Rejected,False
+APP102032,Rejected,Rejected,False
+APP102033,Disbursed,Disbursed,False
+APP102034,Rejected,Rejected,False
+APP102035,Withdrawn,Withdrawn,False
+APP102036,Withdrawn,Withdrawn,False
+APP102037,Documents Pending,Documents Pending,False
+APP102038,Rejected,Rejected,False
+APP102039,Sanctioned,Sanctioned,False
+APP102040,Rejected,Rejected,False
+APP102041,Rejected,Rejected,False
+APP102042,Sanctioned,Sanctioned,False
+APP102043,Rejected,Rejected,False
+APP102044,Rejected,Rejected,False
+APP102045,Withdrawn,Withdrawn,False
+APP102046,Rejected,Rejected,False
+APP102047,Rejected,Rejected,False
+APP102048,Bureau Rejected,Rejected,True
+APP102049,Withdrawn,Withdrawn,False
+APP102050,Disbursed,Disbursed,False
+APP102052,Rejected,Rejected,False
+APP102053,Rejected,Rejected,False
+APP102054,Withdrawn,Withdrawn,False
+APP102055,Documents Pending,Documents Pending,False
+APP102056,Withdrawn,Rejected,True
+APP102057,Rejected,Rejected,False
+APP102058,Disbursed,Disbursed,False
+APP102059,Disbursed,Disbursed,False
+APP102060,Rejected,Rejected,False
+APP102061,Rejected,Rejected,False
+APP102062,Rejected,Rejected,False
+APP102063,Disbursed,Disbursed,False
+APP102064,Rejected,Rejected,False
+APP102065,Disbursed,Disbursed,False
+APP102066,Disbursed,Disbursed,False
+APP102067,Withdrawn,Withdrawn,False
+APP102068,Disbursed,Disbursed,False
+APP102069,Rejected,Rejected,False
+APP102070,Withdrawn,Withdrawn,False
+APP102071,Disbursed,Sanctioned,True
+APP102072,Sanctioned,Sanctioned,False
+APP102073,Rejected,Rejected,False
+APP102074,Rejected,Rejected,False
+APP102075,Withdrawn,Withdrawn,False
+APP102076,Bureau Rejected,Bureau Rejected,False
+APP102077,Documents Pending,Documents Pending,False
+APP102078,Withdrawn,Withdrawn,False
+APP102079,Disbursed,Disbursed,False
+APP102080,Documents Pending,Documents Pending,False
+APP102081,Bureau Rejected,Bureau Rejected,False
+APP102082,Rejected,Rejected,False
+APP102083,Withdrawn,Withdrawn,False
+APP102085,Disbursed,Disbursed,False
+APP102086,Disbursed,Disbursed,False
+APP102087,Withdrawn,Withdrawn,False
+APP102088,Rejected,Rejected,False
+APP102089,Rejected,Rejected,False
+APP102090,Rejected,Rejected,False
+APP102091,Rejected,Rejected,False
+APP102093,Disbursed,Disbursed,False
+APP102094,Disbursed,Disbursed,False
+APP102095,Documents Pending,Documents Pending,False
+APP102096,Disbursed,Disbursed,False
+APP102097,Documents Pending,Documents Pending,False
+APP102098,Withdrawn,Withdrawn,False
+APP102099,Disbursed,Disbursed,False
+APP102100,Bureau Rejected,Bureau Rejected,False
+APP102101,Disbursed,Disbursed,False
+APP102102,Disbursed,Disbursed,False
+APP102103,Rejected,Rejected,False
+APP102104,Withdrawn,Withdrawn,False
+APP102105,Rejected,Rejected,False
+APP102106,Disbursed,Disbursed,False
+APP102107,Withdrawn,Withdrawn,False
+APP102108,Withdrawn,Withdrawn,False
+APP102109,Rejected,Rejected,False
+APP102110,Rejected,Rejected,False
+APP102111,Disbursed,Disbursed,False
+APP102112,Withdrawn,Withdrawn,False
+APP102113,Disbursed,Disbursed,False
+APP102114,Documents Pending,Documents Pending,False
+APP102115,Withdrawn,Withdrawn,False
+APP102116,Rejected,Rejected,False
+APP102117,Withdrawn,Withdrawn,False
+APP102118,Rejected,Rejected,False
+APP102119,Disbursed,Disbursed,False
+APP102120,Withdrawn,Withdrawn,False
+APP102121,Rejected,Rejected,False
+APP102122,Rejected,Rejected,False
+APP102124,Disbursed,Rejected,True
+APP102125,Rejected,Rejected,False
+APP102126,Rejected,Rejected,False
+APP102127,Withdrawn,Withdrawn,False
+APP102128,Withdrawn,Withdrawn,False
+APP102129,Withdrawn,Withdrawn,False
+APP102130,Disbursed,Disbursed,False
+APP102131,Documents Pending,Documents Pending,False
+APP102132,Withdrawn,Withdrawn,False
+APP102133,Rejected,Rejected,False
+APP102134,Sanctioned,Sanctioned,False
+APP102135,Withdrawn,Withdrawn,False
+APP102136,Withdrawn,Withdrawn,False
+APP102137,Rejected,Rejected,False
+APP102138,Withdrawn,Submitted,True
+APP102139,Documents Pending,Documents Pending,False
+APP102140,Documents Pending,Documents Pending,False
+APP102142,Disbursed,Disbursed,False
+APP102143,Rejected,Rejected,False
+APP102144,Bureau Rejected,Bureau Rejected,False
+APP102145,Disbursed,Disbursed,False
+APP102146,Rejected,Rejected,False
+APP102147,Rejected,Rejected,False
+APP102148,Rejected,Rejected,False
+APP102149,Withdrawn,Withdrawn,False
+APP102150,Withdrawn,Withdrawn,False
+APP102151,Rejected,Rejected,False
+APP102152,Withdrawn,Withdrawn,False
+APP102153,Withdrawn,Withdrawn,False
+APP102154,Bureau Rejected,Disbursed,True
+APP102155,Withdrawn,Withdrawn,False
+APP102156,Bureau Rejected,Bureau Rejected,False
+APP102157,Disbursed,Disbursed,False
+APP102158,Disbursed,Disbursed,False
+APP102159,Rejected,Rejected,False
+APP102160,Withdrawn,Withdrawn,False
+APP102161,Rejected,Rejected,False
+APP102162,Withdrawn,Withdrawn,False
+APP102163,Rejected,Rejected,False
+APP102164,Rejected,Rejected,False
+APP102165,Withdrawn,Withdrawn,False
+APP102166,Bureau Rejected,Under Review,True
+APP102167,Rejected,Rejected,False
+APP102168,Disbursed,Disbursed,False
+APP102169,Sanctioned,Sanctioned,False
+APP102170,Bureau Rejected,Bureau Rejected,False
+APP102171,Disbursed,Disbursed,False
+APP102172,Rejected,Rejected,False
+APP102173,Withdrawn,Withdrawn,False
+APP102174,Rejected,Rejected,False
+APP102175,Withdrawn,Withdrawn,False
+APP102176,Documents Pending,Documents Pending,False
+APP102177,Disbursed,Disbursed,False
+APP102178,Rejected,Rejected,False
+APP102179,Withdrawn,Withdrawn,False
+APP102180,Rejected,Rejected,False
+APP102181,Withdrawn,Withdrawn,False
+APP102182,Rejected,Rejected,False
+APP102183,Rejected,Rejected,False
+APP102184,Rejected,Rejected,False
+APP102186,Disbursed,Disbursed,False
+APP102187,Documents Pending,Documents Pending,False
+APP102188,Withdrawn,Withdrawn,False
+APP102189,Withdrawn,Withdrawn,False
+APP102190,Withdrawn,Withdrawn,False
+APP102191,Bureau Rejected,Bureau Rejected,False
+APP102192,Disbursed,Disbursed,False
+APP102193,Disbursed,Disbursed,False
+APP102194,Rejected,Rejected,False
+APP102195,Documents Pending,Documents Pending,False
+APP102196,Disbursed,Disbursed,False
+APP102197,Rejected,Rejected,False
+APP102198,Rejected,Rejected,False
+APP102199,Rejected,Rejected,False
+APP102200,Rejected,Rejected,False
+APP102201,Disbursed,Disbursed,False
+APP102202,Bureau Rejected,Under Review,True
+APP102203,Rejected,Rejected,False
+APP102204,Withdrawn,Withdrawn,False
+APP102205,Withdrawn,Withdrawn,False
+APP102206,Disbursed,Disbursed,False
+APP102207,Rejected,Rejected,False
+APP102208,Documents Pending,Documents Pending,False
+APP102209,Rejected,Rejected,False
+APP102210,Bureau Rejected,Bureau Rejected,False
+APP102211,Bureau Rejected,Bureau Rejected,False
+APP102212,Rejected,Rejected,False
+APP102213,Withdrawn,Withdrawn,False
+APP102214,Bureau Rejected,Bureau Rejected,False
+APP102215,Disbursed,Disbursed,False
+APP102216,Rejected,Rejected,False
+APP102217,Withdrawn,Withdrawn,False
+APP102218,Rejected,Rejected,False
+APP102219,Withdrawn,Withdrawn,False
+APP102220,Sanctioned,Sanctioned,False
+APP102221,Withdrawn,Withdrawn,False
+APP102222,Disbursed,Disbursed,False
+APP102223,Withdrawn,Withdrawn,False
+APP102224,Rejected,Rejected,False
+APP102225,Withdrawn,Withdrawn,False
+APP102226,Bureau Rejected,Bureau Rejected,False
+APP102227,Rejected,Rejected,False
+APP102228,Disbursed,Disbursed,False
+APP102229,Bureau Rejected,Bureau Rejected,False
+APP102230,Rejected,Rejected,False
+APP102231,Bureau Rejected,Bureau Rejected,False
+APP102232,Rejected,Rejected,False
+APP102233,Withdrawn,Withdrawn,False
+APP102234,Disbursed,Disbursed,False
+APP102235,Withdrawn,Withdrawn,False
+APP102236,Withdrawn,Withdrawn,False
+APP102237,Withdrawn,Withdrawn,False
+APP102238,Withdrawn,Withdrawn,False
+APP102239,Rejected,Rejected,False
+APP102240,Bureau Rejected,Bureau Rejected,False
+APP102241,Disbursed,Disbursed,False
+APP102242,Sanctioned,Sanctioned,False
+APP102243,Rejected,Rejected,False
+APP102244,Disbursed,Disbursed,False
+APP102245,Rejected,Rejected,False
+APP102246,Rejected,Rejected,False
+APP102247,Disbursed,Disbursed,False
+APP102248,Bureau Rejected,Bureau Rejected,False
+APP102249,Rejected,Rejected,False
+APP102250,Disbursed,Disbursed,False
+APP102251,Withdrawn,Withdrawn,False
+APP102253,Rejected,Rejected,False
+APP102254,Rejected,Rejected,False
+APP102255,Bureau Rejected,Bureau Rejected,False
+APP102256,Rejected,Rejected,False
+APP102257,Disbursed,Disbursed,False
+APP102258,Bureau Rejected,Bureau Rejected,False
+APP102259,Bureau Rejected,Bureau Rejected,False
+APP102260,Disbursed,Disbursed,False
+APP102261,Documents Pending,Documents Pending,False
+APP102262,Rejected,Rejected,False
+APP102263,Documents Pending,Documents Pending,False
+APP102264,Rejected,Rejected,False
+APP102265,Documents Pending,Documents Pending,False
+APP102267,Disbursed,Disbursed,False
+APP102268,Disbursed,Disbursed,False
+APP102269,Rejected,Rejected,False
+APP102270,Documents Pending,Documents Pending,False
+APP102272,Bureau Rejected,Bureau Rejected,False
+APP102273,Disbursed,Disbursed,False
+APP102274,Documents Pending,Documents Pending,False
+APP102275,Disbursed,Disbursed,False
+APP102276,Rejected,Under Review,True
+APP102277,Rejected,Rejected,False
+APP102278,Disbursed,Disbursed,False
+APP102279,Rejected,Rejected,False
+APP102280,Rejected,Rejected,False
+APP102281,Bureau Rejected,Bureau Rejected,False
+APP102282,Withdrawn,Withdrawn,False
+APP102283,Rejected,Rejected,False
+APP102284,Rejected,Rejected,False
+APP102285,Rejected,Rejected,False
+APP102286,Rejected,Rejected,False
+APP102287,Withdrawn,Withdrawn,False
+APP102288,Rejected,Rejected,False
+APP102289,Withdrawn,Withdrawn,False
+APP102290,Sanctioned,Sanctioned,False
+APP102291,Withdrawn,Withdrawn,False
+APP102292,Documents Pending,Documents Pending,False
+APP102293,Disbursed,Disbursed,False
+APP102294,Withdrawn,Withdrawn,False
+APP102295,Rejected,Rejected,False
+APP102296,Withdrawn,Withdrawn,False
+APP102297,Rejected,Rejected,False
+APP102298,Rejected,Rejected,False
+APP102299,Rejected,Rejected,False
+APP102300,Rejected,Rejected,False
+APP102301,Documents Pending,Documents Pending,False
+APP102302,Rejected,Rejected,False
+APP102303,Disbursed,Disbursed,False
+APP102304,Rejected,Rejected,False
+APP102305,Withdrawn,Withdrawn,False
+APP102306,Disbursed,Disbursed,False
+APP102307,Documents Pending,Documents Pending,False
+APP102308,Bureau Rejected,Bureau Rejected,False
+APP102309,Documents Pending,Documents Pending,False
+APP102310,Withdrawn,Withdrawn,False
+APP102311,Withdrawn,Withdrawn,False
+APP102312,Withdrawn,Withdrawn,False
+APP102313,Bureau Rejected,Bureau Rejected,False
+APP102314,Bureau Rejected,Bureau Rejected,False
+APP102315,Withdrawn,Withdrawn,False
+APP102316,Withdrawn,Rejected,True
+APP102317,Rejected,Rejected,False
+APP102318,Withdrawn,Withdrawn,False
+APP102319,Withdrawn,Withdrawn,False
+APP102320,Disbursed,Disbursed,False
+APP102321,Withdrawn,Withdrawn,False
+APP102322,Disbursed,Rejected,True
+APP102323,Rejected,Rejected,False
+APP102324,Rejected,Rejected,False
+APP102325,Disbursed,Disbursed,False
+APP102326,Withdrawn,Withdrawn,False
+APP102327,Rejected,Rejected,False
+APP102328,Withdrawn,Withdrawn,False
+APP102329,Withdrawn,Withdrawn,False
+APP102330,Bureau Rejected,Bureau Rejected,False
+APP102331,Withdrawn,Withdrawn,False
+APP102332,Disbursed,Disbursed,False
+APP102333,Disbursed,Disbursed,False
+APP102334,Rejected,Rejected,False
+APP102335,Withdrawn,Withdrawn,False
+APP102336,Rejected,Rejected,False
+APP102337,Rejected,Rejected,False
+APP102338,Rejected,Disbursed,True
+APP102339,Rejected,Rejected,False
+APP102340,Rejected,Rejected,False
+APP102341,Withdrawn,Withdrawn,False
+APP102342,Bureau Rejected,Bureau Rejected,False
+APP102343,Withdrawn,Withdrawn,False
+APP102344,Documents Pending,Documents Pending,False
+APP102345,Documents Pending,Documents Pending,False
+APP102346,Withdrawn,Withdrawn,False
+APP102347,Rejected,Rejected,False
+APP102348,Disbursed,Disbursed,False
+APP102350,Withdrawn,Withdrawn,False
+APP102351,Withdrawn,Withdrawn,False
+APP102352,Documents Pending,Documents Pending,False
+APP102353,Rejected,Rejected,False
+APP102354,Withdrawn,Withdrawn,False
+APP102355,Withdrawn,Withdrawn,False
+APP102356,Withdrawn,Withdrawn,False
+APP102357,Rejected,Under Review,True
+APP102358,Withdrawn,Withdrawn,False
+APP102359,Disbursed,Disbursed,False
+APP102360,Withdrawn,Withdrawn,False
+APP102361,Bureau Rejected,Bureau Rejected,False
+APP102362,Disbursed,Disbursed,False
+APP102363,Rejected,Rejected,False
+APP102364,Withdrawn,Withdrawn,False
+APP102365,Rejected,Rejected,False
+APP102366,Withdrawn,Withdrawn,False
+APP102367,Rejected,Rejected,False
+APP102368,Withdrawn,Withdrawn,False
+APP102369,Disbursed,Disbursed,False
+APP102370,Withdrawn,Withdrawn,False
+APP102371,Disbursed,Disbursed,False
+APP102372,Rejected,Rejected,False
+APP102373,Rejected,Rejected,False
+APP102374,Withdrawn,Withdrawn,False
+APP102375,Bureau Rejected,Bureau Rejected,False
+APP102376,Rejected,Rejected,False
+APP102377,Withdrawn,Submitted,True
+APP102378,Disbursed,Disbursed,False
+APP102379,Withdrawn,Withdrawn,False
+APP102380,Disbursed,Disbursed,False
+APP102381,Documents Pending,Documents Pending,False
+APP102382,Rejected,Rejected,False
+APP102383,Rejected,Rejected,False
+APP102385,Withdrawn,Withdrawn,False
+APP102386,Rejected,Rejected,False
+APP102387,Disbursed,Disbursed,False
+APP102388,Withdrawn,Withdrawn,False
+APP102389,Withdrawn,Withdrawn,False
+APP102392,Withdrawn,Withdrawn,False
+APP102393,Rejected,Rejected,False
+APP102394,Withdrawn,Withdrawn,False
+APP102395,Withdrawn,Withdrawn,False
+APP102396,Rejected,Rejected,False
+APP102397,Disbursed,Disbursed,False
+APP102398,Rejected,Rejected,False
+APP102399,Withdrawn,Withdrawn,False
+APP102400,Bureau Rejected,Bureau Rejected,False
+APP102401,Rejected,Rejected,False
+APP102402,Withdrawn,Withdrawn,False
+APP102403,Documents Pending,Documents Pending,False
+APP102404,Withdrawn,Withdrawn,False
+APP102405,Bureau Rejected,Bureau Rejected,False
+APP102406,Withdrawn,Withdrawn,False
+APP102407,Disbursed,Disbursed,False
+APP102408,Withdrawn,Rejected,True
+APP102409,Withdrawn,Withdrawn,False
+APP102410,Withdrawn,Withdrawn,False
+APP102411,Rejected,Rejected,False
+APP102412,Bureau Rejected,Bureau Rejected,False
+APP102413,Disbursed,Disbursed,False
+APP102414,Sanctioned,Sanctioned,False
+APP102416,Withdrawn,Withdrawn,False
+APP102417,Documents Pending,Documents Pending,False
+APP102418,Rejected,Rejected,False
+APP102419,Rejected,Rejected,False
+APP102420,Disbursed,Disbursed,False
+APP102421,Rejected,Rejected,False
+APP102422,Withdrawn,Withdrawn,False
+APP102423,Withdrawn,Withdrawn,False
+APP102424,Withdrawn,Withdrawn,False
+APP102425,Rejected,Rejected,False
+APP102426,Withdrawn,Withdrawn,False
+APP102427,Disbursed,Disbursed,False
+APP102428,Disbursed,Disbursed,False
+APP102429,Rejected,Rejected,False
+APP102430,Withdrawn,Withdrawn,False
+APP102431,Disbursed,Disbursed,False
+APP102432,Withdrawn,Withdrawn,False
+APP102433,Documents Pending,Documents Pending,False
+APP102434,Withdrawn,Withdrawn,False
+APP102435,Disbursed,Disbursed,False
+APP102436,Rejected,Rejected,False
+APP102437,Withdrawn,Withdrawn,False
+APP102438,Disbursed,Disbursed,False
+APP102439,Rejected,Rejected,False
+APP102440,Withdrawn,Withdrawn,False
+APP102441,Withdrawn,Withdrawn,False
+APP102442,Disbursed,Disbursed,False
+APP102443,Withdrawn,Withdrawn,False
+APP102444,Withdrawn,Under Review,True
+APP102445,Withdrawn,Withdrawn,False
+APP102446,Rejected,Submitted,True
+APP102447,Rejected,Rejected,False
+APP102448,Withdrawn,Withdrawn,False
+APP102449,Withdrawn,Withdrawn,False
+APP102450,Rejected,Rejected,False
+APP102452,Rejected,Rejected,False
+APP102453,Documents Pending,Documents Pending,False
+APP102454,Disbursed,Disbursed,False
+APP102455,Documents Pending,Documents Pending,False
+APP102456,Rejected,Rejected,False
+APP102457,Withdrawn,Withdrawn,False
+APP102458,Disbursed,Disbursed,False
+APP102459,Rejected,Rejected,False
+APP102460,Bureau Rejected,Bureau Rejected,False
+APP102461,Rejected,Rejected,False
+APP102462,Withdrawn,Withdrawn,False
+APP102463,Withdrawn,Withdrawn,False
+APP102464,Rejected,Rejected,False
+APP102465,Rejected,Rejected,False
+APP102466,Withdrawn,Withdrawn,False
+APP102467,Withdrawn,Withdrawn,False
+APP102468,Disbursed,Disbursed,False
+APP102469,Sanctioned,Sanctioned,False
+APP102470,Withdrawn,Sanctioned,True
+APP102471,Rejected,Rejected,False
+APP102472,Rejected,Rejected,False
+APP102474,Withdrawn,Withdrawn,False
+APP102475,Rejected,Rejected,False
+APP102476,Withdrawn,Withdrawn,False
+APP102477,Disbursed,Disbursed,False
+APP102478,Disbursed,Disbursed,False
+APP102479,Withdrawn,Withdrawn,False
+APP102480,Rejected,Rejected,False
+APP102481,Bureau Rejected,Bureau Rejected,False
+APP102482,Withdrawn,Withdrawn,False
+APP102483,Withdrawn,Withdrawn,False
+APP102484,Rejected,Rejected,False
+APP102485,Withdrawn,Withdrawn,False
+APP102486,Rejected,Rejected,False
+APP102488,Rejected,Rejected,False
+APP102489,Withdrawn,Withdrawn,False
+APP102490,Withdrawn,Withdrawn,False
+APP102491,Documents Pending,Documents Pending,False
+APP102492,Rejected,Rejected,False
+APP102494,Disbursed,Disbursed,False
+APP102495,Rejected,Rejected,False
+APP102496,Withdrawn,Withdrawn,False
+APP102497,Rejected,Rejected,False
+APP102498,Disbursed,Disbursed,False
+APP102499,Rejected,Rejected,False
+APP102500,Disbursed,Disbursed,False
+APP102501,Documents Pending,Documents Pending,False
+APP102502,Withdrawn,Withdrawn,False
+APP102503,Disbursed,Disbursed,False
+APP102505,Bureau Rejected,Bureau Rejected,False
+APP102506,Rejected,Rejected,False
+APP102507,Rejected,Rejected,False
+APP102508,Rejected,Rejected,False
+APP102509,Rejected,Rejected,False
+APP102510,Rejected,Rejected,False
+APP102511,Withdrawn,Withdrawn,False
+APP102512,Documents Pending,Documents Pending,False
+APP102513,Documents Pending,Documents Pending,False
+APP102514,Rejected,Rejected,False
+APP102515,Rejected,Rejected,False
+APP102516,Disbursed,Disbursed,False
+APP102517,Withdrawn,Withdrawn,False
+APP102518,Rejected,Rejected,False
+APP102519,Rejected,Rejected,False
+APP102520,Disbursed,Disbursed,False
+APP102521,Rejected,Rejected,False
+APP102522,Disbursed,Disbursed,False
+APP102523,Disbursed,Disbursed,False
+APP102524,Rejected,Rejected,False
+APP102525,Disbursed,Disbursed,False
+APP102526,Withdrawn,Withdrawn,False
+APP102527,Disbursed,Disbursed,False
+APP102528,Withdrawn,Withdrawn,False
+APP102529,Bureau Rejected,Bureau Rejected,False
+APP102530,Disbursed,Disbursed,False
+APP102531,Disbursed,Disbursed,False
+APP102532,Rejected,Rejected,False
+APP102533,Rejected,Rejected,False
+APP102534,Rejected,Rejected,False
+APP102536,Rejected,Rejected,False
+APP102537,Bureau Rejected,Bureau Rejected,False
+APP102538,Disbursed,Disbursed,False
+APP102539,Bureau Rejected,Bureau Rejected,False
+APP102540,Rejected,Rejected,False
+APP102541,Withdrawn,Withdrawn,False
+APP102542,Documents Pending,Documents Pending,False
+APP102543,Bureau Rejected,Bureau Rejected,False
+APP102544,Rejected,Rejected,False
+APP102545,Withdrawn,Under Review,True
+APP102546,Withdrawn,Withdrawn,False
+APP102547,Disbursed,Disbursed,False
+APP102548,Disbursed,Disbursed,False
+APP102549,Rejected,Rejected,False
+APP102550,Withdrawn,Withdrawn,False
+APP102551,Withdrawn,Withdrawn,False
+APP102552,Documents Pending,Documents Pending,False
+APP102553,Disbursed,Disbursed,False
+APP102554,Rejected,Rejected,False
+APP102555,Withdrawn,Withdrawn,False
+APP102556,Withdrawn,Withdrawn,False
+APP102557,Withdrawn,Withdrawn,False
+APP102558,Disbursed,Disbursed,False
+APP102559,Rejected,Rejected,False
+APP102560,Disbursed,Disbursed,False
+APP102561,Rejected,Rejected,False
+APP102562,Rejected,Rejected,False
+APP102563,Rejected,Rejected,False
+APP102564,Rejected,Rejected,False
+APP102565,Rejected,Rejected,False
+APP102566,Withdrawn,Withdrawn,False
+APP102567,Withdrawn,Withdrawn,False
+APP102568,Rejected,Rejected,False
+APP102569,Bureau Rejected,Bureau Rejected,False
+APP102570,Withdrawn,Withdrawn,False
+APP102571,Rejected,Rejected,False
+APP102572,Withdrawn,Withdrawn,False
+APP102573,Disbursed,Disbursed,False
+APP102574,Rejected,Rejected,False
+APP102575,Rejected,Rejected,False
+APP102576,Rejected,Rejected,False
+APP102577,Rejected,Rejected,False
+APP102578,Disbursed,Disbursed,False
+APP102579,Documents Pending,Documents Pending,False
+APP102580,Withdrawn,Withdrawn,False
+APP102583,Rejected,Rejected,False
+APP102584,Documents Pending,Documents Pending,False
+APP102585,Rejected,Rejected,False
+APP102586,Withdrawn,Withdrawn,False
+APP102587,Disbursed,Disbursed,False
+APP102588,Withdrawn,Withdrawn,False
+APP102589,Rejected,Rejected,False
+APP102590,Rejected,Rejected,False
+APP102591,Rejected,Rejected,False
+APP102592,Rejected,Rejected,False
+APP102593,Rejected,Rejected,False
+APP102594,Rejected,Rejected,False
+APP102595,Rejected,Rejected,False
+APP102596,Disbursed,Disbursed,False
+APP102597,Withdrawn,Withdrawn,False
+APP102598,Disbursed,Submitted,True
+APP102599,Withdrawn,Withdrawn,False
+APP102600,Rejected,Rejected,False
+APP102601,Disbursed,Disbursed,False
+APP102602,Disbursed,Disbursed,False
+APP102603,Rejected,Withdrawn,True
+APP102604,Rejected,Rejected,False
+APP102605,Sanctioned,Sanctioned,False
+APP102606,Rejected,Rejected,False
+APP102607,Withdrawn,Documents Pending,True
+APP102608,Disbursed,Disbursed,False
+APP102609,Rejected,Rejected,False
+APP102610,Disbursed,Disbursed,False
+APP102611,Bureau Rejected,Bureau Rejected,False
+APP102612,Disbursed,Disbursed,False
+APP102613,Documents Pending,Documents Pending,False
+APP102614,Documents Pending,Documents Pending,False
+APP102615,Rejected,Rejected,False
+APP102616,Rejected,Rejected,False
+APP102617,Withdrawn,Withdrawn,False
+APP102618,Withdrawn,Withdrawn,False
+APP102619,Withdrawn,Withdrawn,False
+APP102621,Rejected,Rejected,False
+APP102622,Disbursed,Disbursed,False
+APP102623,Rejected,Rejected,False
+APP102624,Withdrawn,Withdrawn,False
+APP102627,Rejected,Rejected,False
+APP102628,Withdrawn,Withdrawn,False
+APP102629,Disbursed,Disbursed,False
+APP102630,Rejected,Rejected,False
+APP102631,Documents Pending,Documents Pending,False
+APP102632,Rejected,Rejected,False
+APP102633,Disbursed,Disbursed,False
+APP102634,Rejected,Rejected,False
+APP102635,Rejected,Rejected,False
+APP102636,Disbursed,Disbursed,False
+APP102637,Disbursed,Disbursed,False
+APP102638,Rejected,Rejected,False
+APP102639,Rejected,Rejected,False
+APP102640,Withdrawn,Withdrawn,False
+APP102641,Withdrawn,Withdrawn,False
+APP102643,Withdrawn,Withdrawn,False
+APP102644,Sanctioned,Sanctioned,False
+APP102645,Disbursed,Disbursed,False
+APP102646,Rejected,Rejected,False
+APP102647,Withdrawn,Withdrawn,False
+APP102648,Rejected,Rejected,False
+APP102649,Rejected,Rejected,False
+APP102650,Withdrawn,Withdrawn,False
+APP102651,Disbursed,Disbursed,False
+APP102653,Rejected,Offer Generated,True
+APP102654,Disbursed,Disbursed,False
+APP102655,Rejected,Rejected,False
+APP102656,Disbursed,Disbursed,False
+APP102657,Disbursed,Disbursed,False
+APP102658,Withdrawn,Withdrawn,False
+APP102659,Disbursed,Disbursed,False
+APP102660,Rejected,Rejected,False
+APP102661,Withdrawn,Withdrawn,False
+APP102662,Withdrawn,Withdrawn,False
+APP102663,Rejected,Rejected,False
+APP102664,Rejected,Rejected,False
+APP102665,Withdrawn,Withdrawn,False
+APP102666,Rejected,Rejected,False
+APP102667,Disbursed,Disbursed,False
+APP102668,Withdrawn,Withdrawn,False
+APP102669,Rejected,Rejected,False
+APP102670,Disbursed,Disbursed,False
+APP102671,Bureau Rejected,Bureau Rejected,False
+APP102672,Disbursed,Disbursed,False
+APP102673,Rejected,Rejected,False
+APP102674,Rejected,Rejected,False
+APP102675,Rejected,Rejected,False
+APP102676,Disbursed,Disbursed,False
+APP102677,Disbursed,Disbursed,False
+APP102678,Disbursed,Disbursed,False
+APP102679,Disbursed,Disbursed,False
+APP102680,Rejected,Rejected,False
+APP102681,Withdrawn,Withdrawn,False
+APP102683,Disbursed,Disbursed,False
+APP102684,Disbursed,Disbursed,False
+APP102685,Disbursed,Disbursed,False
+APP102686,Bureau Rejected,Bureau Rejected,False
+APP102687,Rejected,Rejected,False
+APP102688,Rejected,Rejected,False
+APP102689,Rejected,Rejected,False
+APP102690,Documents Pending,Documents Pending,False
+APP102691,Bureau Rejected,Bureau Rejected,False
+APP102692,Rejected,Rejected,False
+APP102693,Disbursed,Disbursed,False
+APP102694,Rejected,Rejected,False
+APP102696,Rejected,Rejected,False
+APP102697,Disbursed,Disbursed,False
+APP102698,Disbursed,Disbursed,False
+APP102699,Withdrawn,Withdrawn,False
+APP102700,Disbursed,Disbursed,False
+APP102701,Disbursed,Disbursed,False
+APP102702,Disbursed,Disbursed,False
+APP102703,Bureau Rejected,Bureau Rejected,False
+APP102704,Rejected,Rejected,False
+APP102705,Rejected,Rejected,False
+APP102706,Rejected,Rejected,False
+APP102707,Documents Pending,Documents Pending,False
+APP102708,Rejected,Rejected,False
+APP102709,Withdrawn,Withdrawn,False
+APP102710,Bureau Rejected,Bureau Rejected,False
+APP102711,Rejected,Rejected,False
+APP102712,Withdrawn,Withdrawn,False
+APP102713,Rejected,Rejected,False
+APP102714,Rejected,Rejected,False
+APP102715,Rejected,Rejected,False
+APP102716,Rejected,Rejected,False
+APP102717,Bureau Rejected,Bureau Rejected,False
+APP102718,Withdrawn,Withdrawn,False
+APP102719,Disbursed,Disbursed,False
+APP102720,Bureau Rejected,Bureau Rejected,False
+APP102721,Disbursed,Disbursed,False
+APP102722,Disbursed,Disbursed,False
+APP102723,Documents Pending,Documents Pending,False
+APP102724,Rejected,Rejected,False
+APP102725,Withdrawn,Withdrawn,False
+APP102726,Withdrawn,Withdrawn,False
+APP102727,Disbursed,Disbursed,False
+APP102728,Rejected,Rejected,False
+APP102729,Rejected,Rejected,False
+APP102730,Rejected,Rejected,False
+APP102731,Disbursed,Disbursed,False
+APP102732,Disbursed,Disbursed,False
+APP102733,Withdrawn,Withdrawn,False
+APP102734,Rejected,Rejected,False
+APP102735,Withdrawn,Withdrawn,False
+APP102736,Withdrawn,Withdrawn,False
+APP102737,Bureau Rejected,Bureau Rejected,False
+APP102738,Withdrawn,Withdrawn,False
+APP102739,Disbursed,Disbursed,False
+APP102740,Disbursed,Disbursed,False
+APP102741,Withdrawn,Withdrawn,False
+APP102742,Rejected,Rejected,False
+APP102743,Documents Pending,Documents Pending,False
+APP102744,Withdrawn,Withdrawn,False
+APP102745,Withdrawn,Withdrawn,False
+APP102746,Disbursed,Disbursed,False
+APP102747,Bureau Rejected,Bureau Rejected,False
+APP102748,Rejected,Rejected,False
+APP102749,Rejected,Rejected,False
+APP102750,Documents Pending,Documents Pending,False
+APP102751,Rejected,Rejected,False
+APP102752,Disbursed,Disbursed,False
+APP102753,Disbursed,Disbursed,False
+APP102754,Rejected,Rejected,False
+APP102755,Disbursed,Disbursed,False
+APP102756,Rejected,Rejected,False
+APP102757,Disbursed,Disbursed,False
+APP102758,Disbursed,Disbursed,False
+APP102759,Disbursed,Disbursed,False
+APP102760,Rejected,Rejected,False
+APP102761,Withdrawn,Withdrawn,False
+APP102762,Rejected,Rejected,False
+APP102763,Rejected,Rejected,False
+APP102764,Withdrawn,Withdrawn,False
+APP102765,Rejected,Rejected,False
+APP102766,Rejected,Rejected,False
+APP102767,Rejected,Rejected,False
+APP102768,Disbursed,Disbursed,False
+APP102769,Documents Pending,Documents Pending,False
+APP102770,Disbursed,Disbursed,False
+APP102771,Rejected,Rejected,False
+APP102772,Bureau Rejected,Bureau Rejected,False
+APP102773,Rejected,Rejected,False
+APP102774,Withdrawn,Withdrawn,False
+APP102775,Withdrawn,Rejected,True
+APP102776,Rejected,Rejected,False
+APP102777,Disbursed,Disbursed,False
+APP102778,Rejected,Rejected,False
+APP102779,Disbursed,Disbursed,False
+APP102780,Rejected,Rejected,False
+APP102783,Withdrawn,Withdrawn,False
+APP102784,Withdrawn,Withdrawn,False
+APP102785,Withdrawn,Withdrawn,False
+APP102786,Disbursed,Disbursed,False
+APP102787,Rejected,Rejected,False
+APP102788,Rejected,Rejected,False
+APP102789,Sanctioned,Sanctioned,False
+APP102790,Withdrawn,Withdrawn,False
+APP102791,Rejected,Rejected,False
+APP102792,Rejected,Rejected,False
+APP102793,Rejected,Rejected,False
+APP102794,Rejected,Rejected,False
+APP102795,Bureau Rejected,Bureau Rejected,False
+APP102796,Documents Pending,Documents Pending,False
+APP102797,Withdrawn,Withdrawn,False
+APP102798,Sanctioned,Sanctioned,False
+APP102799,Withdrawn,Withdrawn,False
+APP102800,Disbursed,Rejected,True
+APP102801,Withdrawn,Withdrawn,False
+APP102802,Withdrawn,Withdrawn,False
+APP102803,Withdrawn,Withdrawn,False
+APP102805,Rejected,Rejected,False
+APP102806,Rejected,Rejected,False
+APP102807,Rejected,Rejected,False
+APP102808,Rejected,Rejected,False
+APP102809,Disbursed,Disbursed,False
+APP102810,Rejected,Rejected,False
+APP102811,Disbursed,Disbursed,False
+APP102812,Rejected,Rejected,False
+APP102814,Rejected,Rejected,False
+APP102815,Rejected,Rejected,False
+APP102816,Documents Pending,Documents Pending,False
+APP102817,Withdrawn,Withdrawn,False
+APP102818,Rejected,Rejected,False
+APP102819,Disbursed,Disbursed,False
+APP102820,Withdrawn,Withdrawn,False
+APP102821,Withdrawn,Withdrawn,False
+APP102822,Withdrawn,Withdrawn,False
+APP102823,Rejected,Rejected,False
+APP102824,Rejected,Rejected,False
+APP102825,Disbursed,Disbursed,False
+APP102826,Disbursed,Disbursed,False
+APP102827,Withdrawn,Withdrawn,False
+APP102828,Rejected,Rejected,False
+APP102829,Disbursed,Disbursed,False
+APP102830,Rejected,Rejected,False
+APP102831,Disbursed,Disbursed,False
+APP102832,Rejected,Rejected,False
+APP102833,Bureau Rejected,Bureau Rejected,False
+APP102834,Disbursed,Offer Generated,True
+APP102835,Disbursed,Disbursed,False
+APP102836,Rejected,Rejected,False
+APP102837,Rejected,Rejected,False
+APP102838,Disbursed,Disbursed,False
+APP102839,Documents Pending,Documents Pending,False
+APP102840,Rejected,Rejected,False
+APP102841,Bureau Rejected,Bureau Rejected,False
+APP102842,Withdrawn,Withdrawn,False
+APP102843,Withdrawn,Withdrawn,False
+APP102844,Withdrawn,Withdrawn,False
+APP102845,Withdrawn,Withdrawn,False
+APP102846,Withdrawn,Withdrawn,False
+APP102847,Rejected,Rejected,False
+APP102848,Rejected,Rejected,False
+APP102849,Disbursed,Disbursed,False
+APP102850,Rejected,Rejected,False
+APP102851,Withdrawn,Withdrawn,False
+APP102852,Withdrawn,Disbursed,True
+APP102853,Disbursed,Disbursed,False
+APP102854,Withdrawn,Rejected,True
+APP102855,Rejected,Rejected,False
+APP102856,Rejected,Rejected,False
+APP102857,Rejected,Rejected,False
+APP102858,Withdrawn,Withdrawn,False
+APP102859,Rejected,Rejected,False
+APP102860,Disbursed,Disbursed,False
+APP102861,Withdrawn,Withdrawn,False
+APP102862,Disbursed,Disbursed,False
+APP102863,Rejected,Rejected,False
+APP102864,Rejected,Rejected,False
+APP102865,Disbursed,Disbursed,False
+APP102866,Withdrawn,Under Review,True
+APP102867,Bureau Rejected,Bureau Rejected,False
+APP102868,Documents Pending,Documents Pending,False
+APP102869,Disbursed,Disbursed,False
+APP102870,Withdrawn,Withdrawn,False
+APP102871,Rejected,Rejected,False
+APP102872,Disbursed,Disbursed,False
+APP102873,Rejected,Rejected,False
+APP102874,Rejected,Rejected,False
+APP102875,Withdrawn,Withdrawn,False
+APP102876,Withdrawn,Withdrawn,False
+APP102877,Rejected,Rejected,False
+APP102878,Withdrawn,Withdrawn,False
+APP102879,Rejected,Rejected,False
+APP102880,Rejected,Rejected,False
+APP102881,Documents Pending,Documents Pending,False
+APP102882,Rejected,Rejected,False
+APP102883,Sanctioned,Sanctioned,False
+APP102884,Rejected,Rejected,False
+APP102885,Withdrawn,Withdrawn,False
+APP102886,Withdrawn,Withdrawn,False
+APP102887,Withdrawn,Withdrawn,False
+APP102888,Rejected,Rejected,False
+APP102889,Disbursed,Disbursed,False
+APP102890,Rejected,Rejected,False
+APP102891,Rejected,Rejected,False
+APP102892,Rejected,Rejected,False
+APP102893,Rejected,Rejected,False
+APP102895,Rejected,Rejected,False
+APP102896,Disbursed,Disbursed,False
+APP102897,Disbursed,Disbursed,False
+APP102898,Rejected,Rejected,False
+APP102899,Withdrawn,Withdrawn,False
+APP102900,Rejected,Rejected,False
+APP102901,Sanctioned,Sanctioned,False
+APP102902,Bureau Rejected,Bureau Rejected,False
+APP102903,Withdrawn,Withdrawn,False
+APP102904,Withdrawn,Withdrawn,False
+APP102905,Rejected,Rejected,False
+APP102906,Disbursed,Disbursed,False
+APP102907,Bureau Rejected,Bureau Rejected,False
+APP102908,Disbursed,Disbursed,False
+APP102909,Rejected,Rejected,False
+APP102910,Withdrawn,Withdrawn,False
+APP102911,Disbursed,Disbursed,False
+APP102912,Withdrawn,Withdrawn,False
+APP102913,Withdrawn,Withdrawn,False
+APP102914,Bureau Rejected,Disbursed,True
+APP102915,Withdrawn,Withdrawn,False
+APP102916,Rejected,Rejected,False
+APP102917,Withdrawn,Withdrawn,False
+APP102918,Withdrawn,Withdrawn,False
+APP102919,Rejected,Rejected,False
+APP102920,Disbursed,Disbursed,False
+APP102921,Rejected,Rejected,False
+APP102923,Bureau Rejected,Bureau Rejected,False
+APP102924,Sanctioned,Sanctioned,False
+APP102925,Rejected,Rejected,False
+APP102926,Rejected,Rejected,False
+APP102927,Rejected,Rejected,False
+APP102928,Rejected,Rejected,False
+APP102929,Disbursed,Disbursed,False
+APP102930,Disbursed,Disbursed,False
+APP102931,Rejected,Rejected,False
+APP102932,Documents Pending,Documents Pending,False
+APP102933,Rejected,Rejected,False
+APP102934,Withdrawn,Withdrawn,False
+APP102935,Disbursed,Disbursed,False
+APP102936,Withdrawn,Withdrawn,False
+APP102937,Withdrawn,Withdrawn,False
+APP102938,Rejected,Rejected,False
+APP102939,Withdrawn,Withdrawn,False
+APP102940,Disbursed,Submitted,True
+APP102941,Rejected,Rejected,False
+APP102942,Withdrawn,Withdrawn,False
+APP102943,Withdrawn,Under Review,True
+APP102944,Rejected,Rejected,False
+APP102945,Disbursed,Disbursed,False
+APP102946,Rejected,Rejected,False
+APP102947,Disbursed,Disbursed,False
+APP102948,Disbursed,Disbursed,False
+APP102949,Documents Pending,Documents Pending,False
+APP102950,Withdrawn,Withdrawn,False
+APP102951,Rejected,Rejected,False
+APP102953,Disbursed,Disbursed,False
+APP102954,Rejected,Rejected,False
+APP102955,Rejected,Rejected,False
+APP102956,Withdrawn,Withdrawn,False
+APP102957,Rejected,Rejected,False
+APP102958,Rejected,Rejected,False
+APP102959,Withdrawn,Withdrawn,False
+APP102960,Rejected,Rejected,False
+APP102961,Disbursed,Disbursed,False
+APP102962,Withdrawn,Withdrawn,False
+APP102963,Disbursed,Disbursed,False
+APP102964,Rejected,Rejected,False
+APP102965,Withdrawn,Withdrawn,False
+APP102966,Withdrawn,Withdrawn,False
+APP102967,Disbursed,Disbursed,False
+APP102968,Disbursed,Disbursed,False
+APP102969,Withdrawn,Withdrawn,False
+APP102970,Disbursed,Disbursed,False
+APP102971,Rejected,Rejected,False
+APP102972,Bureau Rejected,Bureau Rejected,False
+APP102973,Disbursed,Disbursed,False
+APP102974,Disbursed,Disbursed,False
+APP102975,Withdrawn,Withdrawn,False
+APP102976,Rejected,Rejected,False
+APP102977,Rejected,Rejected,False
+APP102978,Disbursed,Disbursed,False
+APP102979,Disbursed,Disbursed,False
+APP102980,Rejected,Rejected,False
+APP102981,Withdrawn,Withdrawn,False
+APP102982,Rejected,Rejected,False
+APP102983,Disbursed,Disbursed,False
+APP102985,Withdrawn,Withdrawn,False
+APP102986,Bureau Rejected,Bureau Rejected,False
+APP102987,Disbursed,Disbursed,False
+APP102988,Bureau Rejected,Bureau Rejected,False
+APP102989,Rejected,Rejected,False
+APP102990,Rejected,Rejected,False
+APP102991,Rejected,Rejected,False
+APP102992,Rejected,Rejected,False
+APP102993,Disbursed,Disbursed,False
+APP102996,Rejected,Rejected,False
+APP102997,Rejected,Rejected,False
+APP102998,Rejected,Rejected,False
+APP102999,Withdrawn,Withdrawn,False
+APP103000,Withdrawn,Withdrawn,False
+APP103001,Withdrawn,Withdrawn,False
+APP103002,Disbursed,Disbursed,False
+APP103003,Withdrawn,Withdrawn,False
+APP103004,Rejected,Rejected,False
+APP103005,Disbursed,Disbursed,False
+APP103006,Rejected,Rejected,False
+APP103007,Rejected,Rejected,False
+APP103008,Documents Pending,Documents Pending,False
+APP103009,Documents Pending,Documents Pending,False
+APP103010,Rejected,Rejected,False
+APP103011,Rejected,Rejected,False
+APP103012,Rejected,Rejected,False
+APP103013,Rejected,Rejected,False
+APP103014,Rejected,Rejected,False
+APP103015,Rejected,Rejected,False
+APP103016,Withdrawn,Withdrawn,False
+APP103017,Bureau Rejected,Bureau Rejected,False
+APP103018,Documents Pending,Documents Pending,False
+APP103019,Disbursed,Disbursed,False
+APP103020,Disbursed,Disbursed,False
+APP103021,Withdrawn,Withdrawn,False
+APP103022,Withdrawn,Withdrawn,False
+APP103023,Rejected,Rejected,False
+APP103024,Rejected,Rejected,False
+APP103025,Rejected,Rejected,False
+APP103026,Documents Pending,Documents Pending,False
+APP103028,Withdrawn,Withdrawn,False
+APP103029,Disbursed,Disbursed,False
+APP103030,Withdrawn,Withdrawn,False
+APP103031,Disbursed,Disbursed,False
+APP103032,Disbursed,Disbursed,False
+APP103033,Rejected,Rejected,False
+APP103034,Rejected,Rejected,False
+APP103035,Rejected,Rejected,False
+APP103036,Withdrawn,Withdrawn,False
+APP103037,Disbursed,Disbursed,False
+APP103038,Disbursed,Disbursed,False
+APP103039,Disbursed,Disbursed,False
+APP103040,Disbursed,Disbursed,False
+APP103041,Rejected,Rejected,False
+APP103042,Rejected,Rejected,False
+APP103043,Rejected,Rejected,False
+APP103044,Disbursed,Disbursed,False
+APP103045,Withdrawn,Withdrawn,False
+APP103046,Rejected,Rejected,False
+APP103047,Rejected,Rejected,False
+APP103048,Withdrawn,Withdrawn,False
+APP103049,Withdrawn,Withdrawn,False
+APP103050,Documents Pending,Documents Pending,False
+APP103051,Rejected,Rejected,False
+APP103052,Disbursed,Disbursed,False
+APP103053,Withdrawn,Withdrawn,False
+APP103054,Rejected,Rejected,False
+APP103055,Withdrawn,Withdrawn,False
+APP103056,Rejected,Rejected,False
+APP103057,Withdrawn,Withdrawn,False
+APP103058,Disbursed,Disbursed,False
+APP103059,Disbursed,Disbursed,False
+APP103060,Withdrawn,Withdrawn,False
+APP103061,Rejected,Rejected,False
+APP103062,Disbursed,Disbursed,False
+APP103063,Disbursed,Disbursed,False
+APP103064,Withdrawn,Withdrawn,False
+APP103065,Withdrawn,Withdrawn,False
+APP103066,Rejected,Rejected,False
+APP103069,Disbursed,Disbursed,False
+APP103070,Withdrawn,Withdrawn,False
+APP103071,Rejected,Rejected,False
+APP103072,Withdrawn,Withdrawn,False
+APP103073,Rejected,Rejected,False
+APP103074,Withdrawn,Withdrawn,False
+APP103075,Rejected,Rejected,False
+APP103076,Rejected,Rejected,False
+APP103078,Rejected,Rejected,False
+APP103079,Disbursed,Disbursed,False
+APP103080,Withdrawn,Withdrawn,False
+APP103081,Rejected,Rejected,False
+APP103082,Rejected,Rejected,False
+APP103083,Rejected,Rejected,False
+APP103086,Rejected,Rejected,False
+APP103087,Withdrawn,Withdrawn,False
+APP103088,Rejected,Rejected,False
+APP103089,Withdrawn,Withdrawn,False
+APP103090,Disbursed,Disbursed,False
+APP103091,Rejected,Rejected,False
+APP103092,Rejected,Rejected,False
+APP103093,Disbursed,Disbursed,False
+APP103094,Bureau Rejected,Sanctioned,True
+APP103095,Rejected,Rejected,False
+APP103096,Disbursed,Disbursed,False
+APP103097,Rejected,Rejected,False
+APP103098,Disbursed,Disbursed,False
+APP103099,Rejected,Rejected,False
+APP103100,Rejected,Rejected,False
+APP103101,Rejected,Rejected,False
+APP103102,Rejected,Rejected,False
+APP103103,Rejected,Rejected,False
+APP103104,Rejected,Rejected,False
+APP103105,Rejected,Rejected,False
+APP103106,Withdrawn,Withdrawn,False
+APP103107,Disbursed,Disbursed,False
+APP103108,Disbursed,Disbursed,False
+APP103109,Disbursed,Disbursed,False
+APP103110,Rejected,Rejected,False
+APP103111,Withdrawn,Withdrawn,False
+APP103112,Disbursed,Disbursed,False
+APP103113,Rejected,Rejected,False
+APP103114,Rejected,Rejected,False
+APP103115,Withdrawn,Withdrawn,False
+APP103116,Withdrawn,Withdrawn,False
+APP103117,Documents Pending,Documents Pending,False
+APP103118,Withdrawn,Withdrawn,False
+APP103119,Disbursed,Disbursed,False
+APP103120,Disbursed,Disbursed,False
+APP103121,Bureau Rejected,Bureau Rejected,False
+APP103122,Rejected,Rejected,False
+APP103123,Rejected,Rejected,False
+APP103124,Rejected,Rejected,False
+APP103125,Withdrawn,Withdrawn,False
+APP103126,Rejected,Rejected,False
+APP103127,Disbursed,Disbursed,False
+APP103128,Documents Pending,Documents Pending,False
+APP103129,Documents Pending,Documents Pending,False
+APP103130,Withdrawn,Withdrawn,False
+APP103131,Rejected,Rejected,False
+APP103132,Withdrawn,Withdrawn,False
+APP103133,Rejected,Rejected,False
+APP103134,Rejected,Rejected,False
+APP103135,Withdrawn,Withdrawn,False
+APP103136,Withdrawn,Withdrawn,False
+APP103137,Rejected,Rejected,False
+APP103138,Rejected,Rejected,False
+APP103139,Disbursed,Disbursed,False
+APP103140,Rejected,Rejected,False
+APP103141,Disbursed,Disbursed,False
+APP103142,Withdrawn,Withdrawn,False
+APP103143,Withdrawn,Withdrawn,False
+APP103144,Disbursed,Disbursed,False
+APP103145,Withdrawn,Withdrawn,False
+APP103146,Sanctioned,Sanctioned,False
+APP103147,Disbursed,Disbursed,False
+APP103148,Disbursed,Disbursed,False
+APP103149,Withdrawn,Withdrawn,False
+APP103150,Rejected,Rejected,False
+APP103151,Rejected,Rejected,False
+APP103152,Withdrawn,Withdrawn,False
+APP103153,Rejected,Rejected,False
+APP103154,Rejected,Rejected,False
+APP103155,Rejected,Rejected,False
+APP103156,Rejected,Rejected,False
+APP103157,Withdrawn,Withdrawn,False
+APP103158,Withdrawn,Withdrawn,False
+APP103159,Rejected,Rejected,False
+APP103160,Rejected,Rejected,False
+APP103161,Disbursed,Disbursed,False
+APP103162,Withdrawn,Withdrawn,False
+APP103163,Disbursed,Disbursed,False
+APP103164,Withdrawn,Withdrawn,False
+APP103165,Disbursed,Disbursed,False
+APP103166,Withdrawn,Withdrawn,False
+APP103167,Disbursed,Disbursed,False
+APP103168,Rejected,Rejected,False
+APP103169,Withdrawn,Withdrawn,False
+APP103170,Disbursed,Disbursed,False
+APP103171,Documents Pending,Documents Pending,False
+APP103172,Disbursed,Disbursed,False
+APP103173,Rejected,Rejected,False
+APP103174,Disbursed,Disbursed,False
+APP103175,Disbursed,Disbursed,False
+APP103176,Disbursed,Disbursed,False
+APP103177,Disbursed,Disbursed,False
+APP103178,Withdrawn,Withdrawn,False
+APP103179,Withdrawn,Withdrawn,False
+APP103180,Rejected,Rejected,False
+APP103181,Disbursed,Disbursed,False
+APP103182,Disbursed,Disbursed,False
+APP103183,Rejected,Rejected,False
+APP103184,Withdrawn,Withdrawn,False
+APP103185,Rejected,Rejected,False
+APP103186,Disbursed,Disbursed,False
+APP103187,Disbursed,Disbursed,False
+APP103188,Withdrawn,Withdrawn,False
+APP103189,Withdrawn,Withdrawn,False
+APP103190,Withdrawn,Withdrawn,False
+APP103191,Rejected,Rejected,False
+APP103192,Disbursed,Disbursed,False
+APP103193,Rejected,Rejected,False
+APP103194,Disbursed,Disbursed,False
+APP103196,Rejected,Under Review,True
+APP103197,Rejected,Rejected,False
+APP103198,Documents Pending,Documents Pending,False
+APP103199,Rejected,Withdrawn,True
+APP103200,Rejected,Rejected,False
+APP103201,Rejected,Rejected,False
+APP103202,Rejected,Rejected,False
+APP103203,Withdrawn,Withdrawn,False
+APP103204,Rejected,Rejected,False
+APP103206,Disbursed,Disbursed,False
+APP103207,Rejected,Rejected,False
+APP103208,Rejected,Rejected,False
+APP103209,Withdrawn,Withdrawn,False
+APP103210,Rejected,Rejected,False
+APP103211,Disbursed,Disbursed,False
+APP103212,Rejected,Documents Pending,True
+APP103213,Rejected,Rejected,False
+APP103214,Rejected,Rejected,False
+APP103215,Disbursed,Disbursed,False
+APP103216,Withdrawn,Withdrawn,False
+APP103217,Disbursed,Disbursed,False
+APP103218,Bureau Rejected,Bureau Rejected,False
+APP103219,Rejected,Rejected,False
+APP103220,Documents Pending,Documents Pending,False
+APP103221,Withdrawn,Withdrawn,False
+APP103222,Rejected,Submitted,True
+APP103223,Disbursed,Disbursed,False
+APP103224,Documents Pending,Documents Pending,False
+APP103225,Documents Pending,Documents Pending,False
+APP103226,Rejected,Rejected,False
+APP103227,Documents Pending,Documents Pending,False
+APP103228,Withdrawn,Withdrawn,False
+APP103229,Disbursed,Disbursed,False
+APP103230,Disbursed,Disbursed,False
+APP103231,Rejected,Rejected,False
+APP103232,Withdrawn,Withdrawn,False
+APP103233,Rejected,Rejected,False
+APP103234,Withdrawn,Withdrawn,False
+APP103235,Bureau Rejected,Bureau Rejected,False
+APP103236,Withdrawn,Withdrawn,False
+APP103237,Sanctioned,Sanctioned,False
+APP103238,Disbursed,Disbursed,False
+APP103239,Withdrawn,Withdrawn,False
+APP103240,Rejected,Rejected,False
+APP103241,Withdrawn,Withdrawn,False
+APP103242,Disbursed,Disbursed,False
+APP103243,Disbursed,Disbursed,False
+APP103244,Disbursed,Disbursed,False
+APP103245,Withdrawn,Withdrawn,False
+APP103246,Rejected,Rejected,False
+APP103247,Withdrawn,Withdrawn,False
+APP103248,Rejected,Rejected,False
+APP103249,Bureau Rejected,Bureau Rejected,False
+APP103250,Disbursed,Disbursed,False
+APP103251,Withdrawn,Withdrawn,False
+APP103252,Withdrawn,Withdrawn,False
+APP103253,Rejected,Rejected,False
+APP103254,Disbursed,Disbursed,False
+APP103255,Rejected,Rejected,False
+APP103256,Withdrawn,Withdrawn,False
+APP103257,Withdrawn,Withdrawn,False
+APP103258,Rejected,Rejected,False
+APP103259,Withdrawn,Withdrawn,False
+APP103260,Documents Pending,Documents Pending,False
+APP103261,Rejected,Rejected,False
+APP103262,Withdrawn,Withdrawn,False
+APP103263,Rejected,Rejected,False
+APP103264,Withdrawn,Withdrawn,False
+APP103265,Rejected,Rejected,False
+APP103266,Disbursed,Disbursed,False
+APP103267,Bureau Rejected,Bureau Rejected,False
+APP103268,Rejected,Rejected,False
+APP103269,Disbursed,Disbursed,False
+APP103270,Withdrawn,Withdrawn,False
+APP103271,Rejected,Rejected,False
+APP103272,Rejected,Rejected,False
+APP103273,Disbursed,Disbursed,False
+APP103274,Rejected,Rejected,False
+APP103275,Rejected,Rejected,False
+APP103276,Rejected,Sanctioned,True
+APP103277,Rejected,Rejected,False
+APP103278,Disbursed,Disbursed,False
+APP103279,Disbursed,Disbursed,False
+APP103280,Rejected,Rejected,False
+APP103281,Withdrawn,Withdrawn,False
+APP103282,Disbursed,Disbursed,False
+APP103283,Disbursed,Disbursed,False
+APP103284,Withdrawn,Withdrawn,False
+APP103285,Withdrawn,Withdrawn,False
+APP103286,Withdrawn,Withdrawn,False
+APP103287,Rejected,Rejected,False
+APP103288,Disbursed,Disbursed,False
+APP103289,Withdrawn,Withdrawn,False
+APP103290,Rejected,Rejected,False
+APP103291,Withdrawn,Withdrawn,False
+APP103292,Disbursed,Disbursed,False
+APP103293,Rejected,Rejected,False
+APP103294,Rejected,Rejected,False
+APP103295,Rejected,Rejected,False
+APP103296,Disbursed,Disbursed,False
+APP103297,Disbursed,Disbursed,False
+APP103298,Disbursed,Disbursed,False
+APP103299,Disbursed,Disbursed,False
+APP103300,Rejected,Rejected,False
+APP103301,Rejected,Rejected,False
+APP103302,Withdrawn,Withdrawn,False
+APP103303,Disbursed,Disbursed,False
+APP103304,Rejected,Rejected,False
+APP103305,Withdrawn,Withdrawn,False
+APP103306,Rejected,Rejected,False
+APP103307,Rejected,Rejected,False
+APP103308,Rejected,Rejected,False
+APP103309,Rejected,Rejected,False
+APP103310,Rejected,Rejected,False
+APP103311,Rejected,Rejected,False
+APP103312,Disbursed,Disbursed,False
+APP103313,Withdrawn,Withdrawn,False
+APP103314,Rejected,Rejected,False
+APP103315,Rejected,Rejected,False
+APP103316,Disbursed,Disbursed,False
+APP103317,Withdrawn,Withdrawn,False
+APP103318,Sanctioned,Sanctioned,False
+APP103319,Rejected,Rejected,False
+APP103320,Rejected,Rejected,False
+APP103321,Rejected,Rejected,False
+APP103322,Disbursed,Disbursed,False
+APP103323,Withdrawn,Withdrawn,False
+APP103324,Disbursed,Disbursed,False
+APP103325,Documents Pending,Documents Pending,False
+APP103326,Rejected,Rejected,False
+APP103327,Disbursed,Disbursed,False
+APP103328,Documents Pending,Withdrawn,True
+APP103329,Withdrawn,Withdrawn,False
+APP103330,Disbursed,Under Review,True
+APP103331,Rejected,Rejected,False
+APP103332,Rejected,Rejected,False
+APP103333,Withdrawn,Withdrawn,False
+APP103334,Withdrawn,Withdrawn,False
+APP103335,Disbursed,Disbursed,False
+APP103336,Rejected,Rejected,False
+APP103337,Disbursed,Disbursed,False
+APP103338,Documents Pending,Documents Pending,False
+APP103339,Rejected,Rejected,False
+APP103340,Disbursed,Disbursed,False
+APP103341,Rejected,Rejected,False
+APP103342,Bureau Rejected,Bureau Rejected,False
+APP103343,Disbursed,Disbursed,False
+APP103344,Rejected,Rejected,False
+APP103345,Rejected,Rejected,False
+APP103347,Sanctioned,Sanctioned,False
+APP103348,Withdrawn,Withdrawn,False
+APP103349,Disbursed,Disbursed,False
+APP103350,Disbursed,Disbursed,False
+APP103351,Documents Pending,Documents Pending,False
+APP103352,Disbursed,Disbursed,False
+APP103353,Disbursed,Disbursed,False
+APP103354,Rejected,Rejected,False
+APP103355,Rejected,Rejected,False
+APP103356,Documents Pending,Documents Pending,False
+APP103357,Withdrawn,Withdrawn,False
+APP103358,Rejected,Rejected,False
+APP103359,Withdrawn,Withdrawn,False
+APP103360,Bureau Rejected,Bureau Rejected,False
+APP103361,Disbursed,Disbursed,False
+APP103362,Disbursed,Disbursed,False
+APP103363,Rejected,Rejected,False
+APP103364,Rejected,Rejected,False
+APP103365,Disbursed,Disbursed,False
+APP103366,Rejected,Rejected,False
+APP103367,Bureau Rejected,Bureau Rejected,False
+APP103368,Documents Pending,Documents Pending,False
+APP103369,Rejected,Rejected,False
+APP103370,Sanctioned,Sanctioned,False
+APP103371,Disbursed,Disbursed,False
+APP103372,Withdrawn,Withdrawn,False
+APP103373,Rejected,Rejected,False
+APP103374,Disbursed,Disbursed,False
+APP103375,Disbursed,Disbursed,False
+APP103376,Documents Pending,Documents Pending,False
+APP103377,Withdrawn,Withdrawn,False
+APP103378,Rejected,Rejected,False
+APP103379,Rejected,Rejected,False
+APP103380,Bureau Rejected,Bureau Rejected,False
+APP103381,Withdrawn,Withdrawn,False
+APP103382,Disbursed,Disbursed,False
+APP103383,Withdrawn,Withdrawn,False
+APP103384,Withdrawn,Withdrawn,False
+APP103385,Rejected,Rejected,False
+APP103386,Rejected,Rejected,False
+APP103387,Rejected,Rejected,False
+APP103388,Withdrawn,Withdrawn,False
+APP103389,Rejected,Rejected,False
+APP103390,Withdrawn,Withdrawn,False
+APP103391,Withdrawn,Withdrawn,False
+APP103392,Rejected,Rejected,False
+APP103393,Rejected,Rejected,False
+APP103394,Disbursed,Disbursed,False
+APP103396,Rejected,Rejected,False
+APP103397,Rejected,Rejected,False
+APP103398,Rejected,Rejected,False
+APP103399,Disbursed,Disbursed,False
+APP103400,Bureau Rejected,Bureau Rejected,False
+APP103401,Rejected,Rejected,False
+APP103402,Documents Pending,Documents Pending,False
+APP103403,Disbursed,Disbursed,False
+APP103404,Rejected,Rejected,False
+APP103405,Rejected,Rejected,False
+APP103406,Rejected,Disbursed,True
+APP103407,Disbursed,Disbursed,False
+APP103408,Rejected,Rejected,False
+APP103409,Rejected,Rejected,False
+APP103410,Rejected,Rejected,False
+APP103411,Rejected,Rejected,False
+APP103412,Bureau Rejected,Bureau Rejected,False
+APP103413,Disbursed,Disbursed,False
+APP103414,Withdrawn,Withdrawn,False
+APP103415,Bureau Rejected,Bureau Rejected,False
+APP103416,Rejected,Rejected,False
+APP103417,Disbursed,Disbursed,False
+APP103418,Rejected,Rejected,False
+APP103419,Withdrawn,Withdrawn,False
+APP103420,Disbursed,Rejected,True
+APP103421,Disbursed,Disbursed,False
+APP103422,Withdrawn,Withdrawn,False
+APP103423,Disbursed,Disbursed,False
+APP103424,Rejected,Rejected,False
+APP103425,Disbursed,Disbursed,False
+APP103426,Withdrawn,Withdrawn,False
+APP103427,Disbursed,Disbursed,False
+APP103428,Rejected,Rejected,False
+APP103429,Rejected,Rejected,False
+APP103430,Rejected,Rejected,False
+APP103431,Withdrawn,Withdrawn,False
+APP103432,Disbursed,Disbursed,False
+APP103433,Rejected,Rejected,False
+APP103434,Sanctioned,Sanctioned,False
+APP103435,Rejected,Rejected,False
+APP103436,Withdrawn,Withdrawn,False
+APP103437,Disbursed,Disbursed,False
+APP103438,Rejected,Rejected,False
+APP103439,Withdrawn,Withdrawn,False
+APP103440,Rejected,Rejected,False
+APP103441,Rejected,Rejected,False
+APP103442,Rejected,Rejected,False
+APP103444,Documents Pending,Documents Pending,False
+APP103445,Rejected,Rejected,False
+APP103446,Rejected,Rejected,False
+APP103447,Rejected,Rejected,False
+APP103448,Withdrawn,Withdrawn,False
+APP103449,Rejected,Rejected,False
+APP103450,Withdrawn,Withdrawn,False
+APP103451,Documents Pending,Documents Pending,False
+APP103452,Rejected,Rejected,False
+APP103453,Bureau Rejected,Bureau Rejected,False
+APP103454,Withdrawn,Withdrawn,False
+APP103455,Rejected,Rejected,False
+APP103456,Rejected,Rejected,False
+APP103457,Rejected,Rejected,False
+APP103458,Withdrawn,Withdrawn,False
+APP103459,Documents Pending,Documents Pending,False
+APP103460,Disbursed,Disbursed,False
+APP103461,Disbursed,Disbursed,False
+APP103462,Withdrawn,Withdrawn,False
+APP103463,Disbursed,Disbursed,False
+APP103464,Withdrawn,Withdrawn,False
+APP103465,Withdrawn,Withdrawn,False
+APP103466,Bureau Rejected,Bureau Rejected,False
+APP103467,Rejected,Rejected,False
+APP103468,Withdrawn,Withdrawn,False
+APP103469,Rejected,Rejected,False
+APP103470,Withdrawn,Withdrawn,False
+APP103471,Rejected,Rejected,False
+APP103472,Bureau Rejected,Bureau Rejected,False
+APP103473,Documents Pending,Documents Pending,False
+APP103474,Bureau Rejected,Bureau Rejected,False
+APP103475,Sanctioned,Sanctioned,False
+APP103476,Disbursed,Disbursed,False
+APP103477,Rejected,Rejected,False
+APP103478,Withdrawn,Withdrawn,False
+APP103479,Bureau Rejected,Bureau Rejected,False
+APP103480,Disbursed,Disbursed,False
+APP103481,Withdrawn,Withdrawn,False
+APP103482,Withdrawn,Withdrawn,False
+APP103483,Rejected,Rejected,False
+APP103484,Disbursed,Disbursed,False
+APP103485,Disbursed,Disbursed,False
+APP103486,Withdrawn,Withdrawn,False
+APP103487,Disbursed,Disbursed,False
+APP103488,Rejected,Rejected,False
+APP103489,Disbursed,Disbursed,False
+APP103490,Bureau Rejected,Bureau Rejected,False
+APP103491,Rejected,Rejected,False
+APP103492,Disbursed,Disbursed,False
+APP103494,Rejected,Rejected,False
+APP103495,Withdrawn,Withdrawn,False
+APP103496,Disbursed,Disbursed,False
+APP103497,Rejected,Rejected,False
+APP103498,Rejected,Rejected,False
+APP103499,Documents Pending,Documents Pending,False
+APP103500,Withdrawn,Withdrawn,False
+APP103501,Rejected,Rejected,False
+APP103502,Rejected,Rejected,False
+APP103503,Rejected,Rejected,False
+APP103504,Rejected,Rejected,False
+APP103505,Documents Pending,Documents Pending,False
+APP103506,Withdrawn,Withdrawn,False
+APP103507,Rejected,Rejected,False
+APP103508,Withdrawn,Withdrawn,False
+APP103509,Rejected,Rejected,False
+APP103510,Rejected,Rejected,False
+APP103511,Rejected,Rejected,False
+APP103512,Disbursed,Disbursed,False
+APP103513,Documents Pending,Documents Pending,False
+APP103514,Rejected,Rejected,False
+APP103515,Withdrawn,Withdrawn,False
+APP103516,Withdrawn,Withdrawn,False
+APP103517,Rejected,Rejected,False
+APP103518,Documents Pending,Documents Pending,False
+APP103519,Rejected,Rejected,False
+APP103520,Rejected,Rejected,False
+APP103521,Sanctioned,Sanctioned,False
+APP103522,Disbursed,Disbursed,False
+APP103523,Rejected,Rejected,False
+APP103524,Disbursed,Disbursed,False
+APP103525,Documents Pending,Documents Pending,False
+APP103526,Rejected,Rejected,False
+APP103527,Withdrawn,Withdrawn,False
+APP103528,Disbursed,Disbursed,False
+APP103529,Disbursed,Disbursed,False
+APP103530,Rejected,Rejected,False
+APP103531,Rejected,Rejected,False
+APP103532,Rejected,Rejected,False
+APP103533,Disbursed,Disbursed,False
+APP103534,Documents Pending,Documents Pending,False
+APP103535,Rejected,Rejected,False
+APP103536,Withdrawn,Withdrawn,False
+APP103537,Withdrawn,Withdrawn,False
+APP103538,Withdrawn,Withdrawn,False
+APP103539,Disbursed,Disbursed,False
+APP103540,Rejected,Rejected,False
+APP103541,Rejected,Rejected,False
+APP103542,Withdrawn,Withdrawn,False
+APP103543,Rejected,Rejected,False
+APP103544,Withdrawn,Withdrawn,False
+APP103545,Rejected,Rejected,False
+APP103546,Withdrawn,Withdrawn,False
+APP103547,Documents Pending,Documents Pending,False
+APP103548,Rejected,Rejected,False
+APP103549,Rejected,Rejected,False
+APP103550,Disbursed,Disbursed,False
+APP103551,Rejected,Rejected,False
+APP103552,Withdrawn,Withdrawn,False
+APP103553,Rejected,Rejected,False
+APP103554,Withdrawn,Withdrawn,False
+APP103555,Disbursed,Disbursed,False
+APP103556,Rejected,Rejected,False
+APP103557,Disbursed,Disbursed,False
+APP103558,Rejected,Rejected,False
+APP103559,Withdrawn,Withdrawn,False
+APP103560,Rejected,Rejected,False
+APP103561,Rejected,Rejected,False
+APP103563,Documents Pending,Documents Pending,False
+APP103564,Documents Pending,Documents Pending,False
+APP103565,Disbursed,Disbursed,False
+APP103567,Documents Pending,Documents Pending,False
+APP103568,Bureau Rejected,Bureau Rejected,False
+APP103569,Disbursed,Disbursed,False
+APP103570,Withdrawn,Withdrawn,False
+APP103571,Withdrawn,Withdrawn,False
+APP103572,Rejected,Rejected,False
+APP103575,Rejected,Rejected,False
+APP103576,Rejected,Rejected,False
+APP103577,Rejected,Rejected,False
+APP103578,Withdrawn,Withdrawn,False
+APP103579,Disbursed,Disbursed,False
+APP103580,Rejected,Rejected,False
+APP103581,Disbursed,Disbursed,False
+APP103582,Rejected,Rejected,False
+APP103583,Disbursed,Disbursed,False
+APP103584,Rejected,Rejected,False
+APP103585,Rejected,Rejected,False
+APP103586,Withdrawn,Withdrawn,False
+APP103587,Disbursed,Disbursed,False
+APP103588,Bureau Rejected,Bureau Rejected,False
+APP103589,Disbursed,Disbursed,False
+APP103590,Rejected,Rejected,False
+APP103591,Withdrawn,Withdrawn,False
+APP103592,Disbursed,Disbursed,False
+APP103593,Rejected,Rejected,False
+APP103594,Rejected,Rejected,False
+APP103595,Rejected,Rejected,False
+APP103596,Rejected,Rejected,False
+APP103597,Withdrawn,Withdrawn,False
+APP103598,Withdrawn,Withdrawn,False
+APP103599,Disbursed,Under Review,True
+APP103600,Documents Pending,Documents Pending,False
+APP103601,Rejected,Rejected,False
+APP103602,Disbursed,Disbursed,False
+APP103603,Disbursed,Disbursed,False
+APP103604,Rejected,Rejected,False
+APP103605,Disbursed,Disbursed,False
+APP103606,Disbursed,Disbursed,False
+APP103607,Rejected,Rejected,False
+APP103608,Rejected,Rejected,False
+APP103609,Rejected,Rejected,False
+APP103610,Disbursed,Disbursed,False
+APP103611,Withdrawn,Withdrawn,False
+APP103612,Withdrawn,Withdrawn,False
+APP103613,Withdrawn,Withdrawn,False
+APP103614,Documents Pending,Documents Pending,False
+APP103615,Withdrawn,Withdrawn,False
+APP103616,Rejected,Rejected,False
+APP103617,Withdrawn,Withdrawn,False
+APP103618,Withdrawn,Withdrawn,False
+APP103619,Rejected,Rejected,False
+APP103620,Rejected,Rejected,False
+APP103621,Rejected,Rejected,False
+APP103622,Rejected,Rejected,False
+APP103623,Rejected,Rejected,False
+APP103624,Sanctioned,Sanctioned,False
+APP103625,Withdrawn,Withdrawn,False
+APP103626,Disbursed,Disbursed,False
+APP103627,Withdrawn,Withdrawn,False
+APP103628,Rejected,Rejected,False
+APP103629,Withdrawn,Withdrawn,False
+APP103630,Rejected,Rejected,False
+APP103631,Disbursed,Disbursed,False
+APP103632,Rejected,Rejected,False
+APP103633,Disbursed,Disbursed,False
+APP103634,Rejected,Rejected,False
+APP103635,Disbursed,Disbursed,False
+APP103636,Rejected,Rejected,False
+APP103637,Disbursed,Disbursed,False
+APP103638,Rejected,Rejected,False
+APP103639,Rejected,Rejected,False
+APP103640,Withdrawn,Withdrawn,False
+APP103641,Sanctioned,Sanctioned,False
+APP103642,Rejected,Rejected,False
+APP103643,Rejected,Rejected,False
+APP103644,Rejected,Rejected,False
+APP103645,Rejected,Rejected,False
+APP103646,Rejected,Rejected,False
+APP103648,Rejected,Rejected,False
+APP103649,Bureau Rejected,Bureau Rejected,False
+APP103650,Disbursed,Disbursed,False
+APP103651,Rejected,Rejected,False
+APP103652,Disbursed,Disbursed,False
+APP103653,Disbursed,Disbursed,False
+APP103654,Disbursed,Disbursed,False
+APP103655,Withdrawn,Withdrawn,False
+APP103656,Sanctioned,Sanctioned,False
+APP103657,Withdrawn,Withdrawn,False
+APP103658,Disbursed,Disbursed,False
+APP103659,Rejected,Rejected,False
+APP103660,Disbursed,Disbursed,False
+APP103661,Withdrawn,Withdrawn,False
+APP103662,Rejected,Rejected,False
+APP103664,Sanctioned,Sanctioned,False
+APP103665,Documents Pending,Documents Pending,False
+APP103666,Rejected,Rejected,False
+APP103667,Withdrawn,Withdrawn,False
+APP103668,Withdrawn,Withdrawn,False
+APP103669,Rejected,Rejected,False
+APP103670,Disbursed,Submitted,True
+APP103671,Withdrawn,Withdrawn,False
+APP103672,Rejected,Rejected,False
+APP103673,Rejected,Rejected,False
+APP103674,Documents Pending,Documents Pending,False
+APP103675,Withdrawn,Withdrawn,False
+APP103676,Withdrawn,Offer Generated,True
+APP103677,Disbursed,Disbursed,False
+APP103678,Disbursed,Disbursed,False
+APP103679,Disbursed,Disbursed,False
+APP103680,Withdrawn,Withdrawn,False
+APP103681,Rejected,Rejected,False
+APP103682,Withdrawn,Withdrawn,False
+APP103684,Rejected,Rejected,False
+APP103685,Rejected,Rejected,False
+APP103686,Disbursed,Disbursed,False
+APP103687,Bureau Rejected,Bureau Rejected,False
+APP103688,Rejected,Rejected,False
+APP103689,Disbursed,Disbursed,False
+APP103690,Disbursed,Disbursed,False
+APP103691,Withdrawn,Withdrawn,False
+APP103692,Withdrawn,Withdrawn,False
+APP103693,Disbursed,Disbursed,False
+APP103694,Disbursed,Disbursed,False
+APP103695,Disbursed,Disbursed,False
+APP103696,Rejected,Rejected,False
+APP103697,Rejected,Rejected,False
+APP103698,Disbursed,Disbursed,False
+APP103699,Rejected,Rejected,False
+APP103700,Rejected,Offer Generated,True
+APP103701,Disbursed,Disbursed,False
+APP103702,Withdrawn,Withdrawn,False
+APP103703,Disbursed,Rejected,True
+APP103704,Withdrawn,Withdrawn,False
+APP103705,Rejected,Rejected,False
+APP103706,Rejected,Rejected,False
+APP103707,Rejected,Rejected,False
+APP103708,Documents Pending,Documents Pending,False
+APP103709,Rejected,Rejected,False
+APP103710,Disbursed,Rejected,True
+APP103711,Disbursed,Disbursed,False
+APP103712,Withdrawn,Withdrawn,False
+APP103713,Rejected,Rejected,False
+APP103714,Withdrawn,Withdrawn,False
+APP103715,Withdrawn,Withdrawn,False
+APP103716,Documents Pending,Documents Pending,False
+APP103717,Withdrawn,Sanctioned,True
+APP103718,Bureau Rejected,Bureau Rejected,False
+APP103719,Rejected,Rejected,False
+APP103720,Rejected,Rejected,False
+APP103721,Disbursed,Disbursed,False
+APP103722,Withdrawn,Withdrawn,False
+APP103723,Sanctioned,Sanctioned,False
+APP103724,Rejected,Rejected,False
+APP103725,Bureau Rejected,Bureau Rejected,False
+APP103726,Withdrawn,Withdrawn,False
+APP103727,Documents Pending,Documents Pending,False
+APP103728,Rejected,Rejected,False
+APP103729,Disbursed,Disbursed,False
+APP103730,Disbursed,Offer Generated,True
+APP103731,Rejected,Rejected,False
+APP103732,Withdrawn,Withdrawn,False
+APP103733,Rejected,Rejected,False
+APP103734,Rejected,Rejected,False
+APP103735,Withdrawn,Withdrawn,False
+APP103736,Rejected,Rejected,False
+APP103737,Rejected,Rejected,False
+APP103738,Disbursed,Disbursed,False
+APP103739,Withdrawn,Withdrawn,False
+APP103740,Disbursed,Disbursed,False
+APP103741,Rejected,Rejected,False
+APP103742,Disbursed,Disbursed,False
+APP103743,Rejected,Rejected,False
+APP103744,Withdrawn,Withdrawn,False
+APP103745,Withdrawn,Withdrawn,False
+APP103746,Rejected,Rejected,False
+APP103747,Disbursed,Disbursed,False
+APP103748,Disbursed,Disbursed,False
+APP103749,Withdrawn,Withdrawn,False
+APP103750,Bureau Rejected,Bureau Rejected,False
+APP103751,Withdrawn,Withdrawn,False
+APP103752,Rejected,Rejected,False
+APP103753,Withdrawn,Withdrawn,False
+APP103754,Disbursed,Disbursed,False
+APP103755,Rejected,Rejected,False
+APP103756,Rejected,Rejected,False
+APP103757,Rejected,Rejected,False
+APP103758,Withdrawn,Withdrawn,False
+APP103759,Rejected,Rejected,False
+APP103760,Withdrawn,Withdrawn,False
+APP103761,Disbursed,Disbursed,False
+APP103762,Rejected,Rejected,False
+APP103763,Rejected,Rejected,False
+APP103764,Disbursed,Disbursed,False
+APP103765,Disbursed,Disbursed,False
+APP103766,Rejected,Rejected,False
+APP103767,Rejected,Rejected,False
+APP103768,Rejected,Rejected,False
+APP103769,Withdrawn,Withdrawn,False
+APP103770,Disbursed,Disbursed,False
+APP103771,Bureau Rejected,Bureau Rejected,False
+APP103772,Disbursed,Disbursed,False
+APP103773,Rejected,Rejected,False
+APP103774,Bureau Rejected,Bureau Rejected,False
+APP103775,Bureau Rejected,Bureau Rejected,False
+APP103776,Documents Pending,Documents Pending,False
+APP103777,Rejected,Rejected,False
+APP103778,Rejected,Rejected,False
+APP103779,Rejected,Rejected,False
+APP103780,Withdrawn,Withdrawn,False
+APP103781,Withdrawn,Withdrawn,False
+APP103782,Disbursed,Disbursed,False
+APP103783,Rejected,Rejected,False
+APP103784,Rejected,Rejected,False
+APP103785,Withdrawn,Withdrawn,False
+APP103786,Rejected,Rejected,False
+APP103787,Rejected,Rejected,False
+APP103788,Withdrawn,Withdrawn,False
+APP103789,Withdrawn,Withdrawn,False
+APP103790,Sanctioned,Documents Pending,True
+APP103791,Rejected,Rejected,False
+APP103792,Rejected,Rejected,False
+APP103794,Disbursed,Disbursed,False
+APP103795,Rejected,Documents Pending,True
+APP103796,Bureau Rejected,Bureau Rejected,False
+APP103797,Documents Pending,Documents Pending,False
+APP103798,Rejected,Rejected,False
+APP103799,Bureau Rejected,Bureau Rejected,False
+APP103800,Withdrawn,Withdrawn,False
+APP103801,Rejected,Rejected,False
+APP103802,Disbursed,Disbursed,False
+APP103803,Rejected,Rejected,False
+APP103804,Rejected,Rejected,False
+APP103805,Disbursed,Disbursed,False
+APP103806,Disbursed,Disbursed,False
+APP103807,Bureau Rejected,Bureau Rejected,False
+APP103808,Disbursed,Disbursed,False
+APP103809,Withdrawn,Withdrawn,False
+APP103810,Rejected,Rejected,False
+APP103811,Rejected,Rejected,False
+APP103812,Rejected,Rejected,False
+APP103813,Disbursed,Disbursed,False
+APP103814,Withdrawn,Withdrawn,False
+APP103815,Rejected,Rejected,False
+APP103816,Withdrawn,Withdrawn,False
+APP103817,Sanctioned,Sanctioned,False
+APP103818,Withdrawn,Withdrawn,False
+APP103819,Bureau Rejected,Under Review,True
+APP103820,Rejected,Rejected,False
+APP103821,Rejected,Rejected,False
+APP103823,Rejected,Rejected,False
+APP103824,Disbursed,Disbursed,False
+APP103825,Bureau Rejected,Bureau Rejected,False
+APP103826,Withdrawn,Withdrawn,False
+APP103827,Bureau Rejected,Bureau Rejected,False
+APP103828,Disbursed,Disbursed,False
+APP103829,Rejected,Rejected,False
+APP103830,Withdrawn,Withdrawn,False
+APP103831,Withdrawn,Withdrawn,False
+APP103832,Disbursed,Offer Generated,True
+APP103833,Rejected,Rejected,False
+APP103834,Documents Pending,Documents Pending,False
+APP103835,Withdrawn,Withdrawn,False
+APP103836,Disbursed,Disbursed,False
+APP103837,Rejected,Rejected,False
+APP103838,Disbursed,Disbursed,False
+APP103839,Bureau Rejected,Bureau Rejected,False
+APP103840,Rejected,Rejected,False
+APP103841,Rejected,Rejected,False
+APP103842,Rejected,Rejected,False
+APP103843,Rejected,Rejected,False
+APP103844,Rejected,Rejected,False
+APP103845,Rejected,Rejected,False
+APP103846,Rejected,Rejected,False
+APP103847,Disbursed,Disbursed,False
+APP103848,Rejected,Rejected,False
+APP103849,Bureau Rejected,Bureau Rejected,False
+APP103850,Withdrawn,Withdrawn,False
+APP103851,Disbursed,Disbursed,False
+APP103852,Withdrawn,Withdrawn,False
+APP103853,Withdrawn,Withdrawn,False
+APP103854,Disbursed,Disbursed,False
+APP103855,Disbursed,Disbursed,False
+APP103856,Rejected,Rejected,False
+APP103857,Rejected,Rejected,False
+APP103858,Rejected,Rejected,False
+APP103859,Rejected,Rejected,False
+APP103860,Disbursed,Disbursed,False
+APP103861,Withdrawn,Withdrawn,False
+APP103863,Rejected,Rejected,False
+APP103864,Withdrawn,Withdrawn,False
+APP103865,Disbursed,Disbursed,False
+APP103866,Withdrawn,Withdrawn,False
+APP103867,Disbursed,Disbursed,False
+APP103868,Rejected,Rejected,False
+APP103869,Withdrawn,Withdrawn,False
+APP103870,Disbursed,Disbursed,False
+APP103871,Rejected,Rejected,False
+APP103872,Disbursed,Disbursed,False
+APP103873,Documents Pending,Documents Pending,False
+APP103874,Rejected,Rejected,False
+APP103875,Rejected,Rejected,False
+APP103876,Disbursed,Disbursed,False
+APP103877,Withdrawn,Withdrawn,False
+APP103878,Bureau Rejected,Disbursed,True
+APP103879,Withdrawn,Withdrawn,False
+APP103880,Documents Pending,Documents Pending,False
+APP103881,Withdrawn,Withdrawn,False
+APP103882,Withdrawn,Withdrawn,False
+APP103883,Rejected,Rejected,False
+APP103884,Rejected,Rejected,False
+APP103885,Disbursed,Disbursed,False
+APP103886,Withdrawn,Withdrawn,False
+APP103887,Disbursed,Disbursed,False
+APP103888,Withdrawn,Withdrawn,False
+APP103889,Withdrawn,Withdrawn,False
+APP103890,Documents Pending,Documents Pending,False
+APP103891,Rejected,Rejected,False
+APP103892,Rejected,Rejected,False
+APP103893,Disbursed,Disbursed,False
+APP103894,Rejected,Rejected,False
+APP103895,Rejected,Rejected,False
+APP103896,Rejected,Rejected,False
+APP103900,Rejected,Rejected,False
+APP103901,Rejected,Rejected,False
+APP103902,Disbursed,Disbursed,False
+APP103903,Disbursed,Disbursed,False
+APP103904,Disbursed,Disbursed,False
+APP103905,Disbursed,Disbursed,False
+APP103906,Documents Pending,Documents Pending,False
+APP103907,Withdrawn,Withdrawn,False
+APP103908,Documents Pending,Documents Pending,False
+APP103909,Withdrawn,Withdrawn,False
+APP103910,Rejected,Rejected,False
+APP103911,Rejected,Rejected,False
+APP103915,Withdrawn,Withdrawn,False
+APP103916,Documents Pending,Documents Pending,False
+APP103917,Disbursed,Disbursed,False
+APP103918,Bureau Rejected,Bureau Rejected,False
+APP103919,Withdrawn,Disbursed,True
+APP103920,Disbursed,Disbursed,False
+APP103921,Withdrawn,Withdrawn,False
+APP103922,Withdrawn,Withdrawn,False
+APP103923,Rejected,Rejected,False
+APP103924,Withdrawn,Withdrawn,False
+APP103925,Disbursed,Disbursed,False
+APP103926,Disbursed,Disbursed,False
+APP103927,Withdrawn,Withdrawn,False
+APP103928,Withdrawn,Withdrawn,False
+APP103929,Bureau Rejected,Bureau Rejected,False
+APP103930,Rejected,Rejected,False
+APP103931,Withdrawn,Withdrawn,False
+APP103932,Rejected,Submitted,True
+APP103933,Rejected,Rejected,False
+APP103934,Withdrawn,Withdrawn,False
+APP103935,Rejected,Rejected,False
+APP103936,Disbursed,Disbursed,False
+APP103937,Documents Pending,Documents Pending,False
+APP103938,Rejected,Rejected,False
+APP103939,Withdrawn,Withdrawn,False
+APP103940,Documents Pending,Documents Pending,False
+APP103941,Documents Pending,Documents Pending,False
+APP103942,Withdrawn,Withdrawn,False
+APP103943,Withdrawn,Withdrawn,False
+APP103944,Withdrawn,Withdrawn,False
+APP103945,Disbursed,Disbursed,False
+APP103946,Rejected,Rejected,False
+APP103947,Rejected,Rejected,False
+APP103948,Disbursed,Disbursed,False
+APP103949,Withdrawn,Withdrawn,False
+APP103950,Bureau Rejected,Bureau Rejected,False
+APP103951,Disbursed,Disbursed,False
+APP103952,Bureau Rejected,Bureau Rejected,False
+APP103953,Withdrawn,Withdrawn,False
+APP103955,Documents Pending,Documents Pending,False
+APP103956,Rejected,Rejected,False
+APP103957,Rejected,Rejected,False
+APP103958,Disbursed,Disbursed,False
+APP103959,Withdrawn,Withdrawn,False
+APP103960,Withdrawn,Withdrawn,False
+APP103961,Documents Pending,Documents Pending,False
+APP103962,Disbursed,Disbursed,False
+APP103963,Rejected,Rejected,False
+APP103964,Disbursed,Disbursed,False
+APP103965,Rejected,Rejected,False
+APP103966,Rejected,Rejected,False
+APP103967,Withdrawn,Withdrawn,False
+APP103968,Disbursed,Disbursed,False
+APP103971,Withdrawn,Withdrawn,False
+APP103972,Disbursed,Disbursed,False
+APP103973,Rejected,Rejected,False
+APP103974,Withdrawn,Withdrawn,False
+APP103975,Withdrawn,Withdrawn,False
+APP103976,Withdrawn,Withdrawn,False
+APP103977,Withdrawn,Withdrawn,False
+APP103978,Bureau Rejected,Bureau Rejected,False
+APP103979,Withdrawn,Withdrawn,False
+APP103980,Withdrawn,Withdrawn,False
+APP103981,Documents Pending,Documents Pending,False
+APP103982,Rejected,Rejected,False
+APP103983,Rejected,Rejected,False
+APP103984,Rejected,Rejected,False
+APP103985,Bureau Rejected,Bureau Rejected,False
+APP103986,Withdrawn,Withdrawn,False
+APP103987,Rejected,Rejected,False
+APP103988,Disbursed,Disbursed,False
+APP103989,Disbursed,Rejected,True
+APP103990,Disbursed,Disbursed,False
+APP103991,Disbursed,Disbursed,False
+APP103992,Disbursed,Disbursed,False
+APP103993,Disbursed,Disbursed,False
+APP103994,Rejected,Disbursed,True
+APP103995,Rejected,Rejected,False
+APP103996,Withdrawn,Withdrawn,False
+APP103997,Rejected,Rejected,False
+APP103998,Bureau Rejected,Bureau Rejected,False
+APP103999,Withdrawn,Withdrawn,False
+APP104000,Disbursed,Disbursed,False
+APP104001,Withdrawn,Withdrawn,False
+APP104002,Disbursed,Disbursed,False
+APP104003,Withdrawn,Sanctioned,True
+APP104004,Rejected,Rejected,False
+APP104006,Disbursed,Disbursed,False
+APP104007,Documents Pending,Documents Pending,False
+APP104008,Rejected,Rejected,False
+APP104009,Bureau Rejected,Bureau Rejected,False
+APP104010,Documents Pending,Documents Pending,False
+APP104011,Disbursed,Disbursed,False
+APP104012,Rejected,Rejected,False
+APP104013,Disbursed,Disbursed,False
+APP104014,Disbursed,Disbursed,False
+APP104015,Withdrawn,Withdrawn,False
+APP104016,Withdrawn,Withdrawn,False
+APP104017,Disbursed,Disbursed,False
+APP104018,Disbursed,Disbursed,False
+APP104019,Withdrawn,Documents Pending,True
+APP104020,Rejected,Rejected,False
+APP104021,Disbursed,Disbursed,False
+APP104022,Rejected,Rejected,False
+APP104023,Bureau Rejected,Bureau Rejected,False
+APP104024,Disbursed,Disbursed,False
+APP104025,Rejected,Rejected,False
+APP104026,Disbursed,Disbursed,False
+APP104027,Disbursed,Disbursed,False
+APP104028,Rejected,Rejected,False
+APP104029,Disbursed,Disbursed,False
+APP104030,Disbursed,Disbursed,False
+APP104031,Disbursed,Disbursed,False
+APP104033,Bureau Rejected,Bureau Rejected,False
+APP104034,Disbursed,Disbursed,False
+APP104035,Documents Pending,Documents Pending,False
+APP104036,Documents Pending,Documents Pending,False
+APP104037,Disbursed,Disbursed,False
+APP104038,Withdrawn,Withdrawn,False
+APP104039,Bureau Rejected,Bureau Rejected,False
+APP104040,Disbursed,Disbursed,False
+APP104041,Rejected,Rejected,False
+APP104042,Rejected,Rejected,False
+APP104043,Rejected,Rejected,False
+APP104044,Documents Pending,Documents Pending,False
+APP104045,Withdrawn,Withdrawn,False
+APP104046,Rejected,Rejected,False
+APP104047,Disbursed,Disbursed,False
+APP104048,Rejected,Rejected,False
+APP104049,Withdrawn,Withdrawn,False
+APP104050,Rejected,Rejected,False
+APP104051,Disbursed,Disbursed,False
+APP104053,Withdrawn,Withdrawn,False
+APP104054,Withdrawn,Withdrawn,False
+APP104055,Withdrawn,Withdrawn,False
+APP104056,Disbursed,Disbursed,False
+APP104057,Disbursed,Disbursed,False
+APP104058,Rejected,Rejected,False
+APP104060,Rejected,Rejected,False
+APP104061,Withdrawn,Withdrawn,False
+APP104062,Rejected,Rejected,False
+APP104063,Withdrawn,Withdrawn,False
+APP104064,Withdrawn,Withdrawn,False
+APP104065,Rejected,Rejected,False
+APP104066,Withdrawn,Withdrawn,False
+APP104067,Disbursed,Disbursed,False
+APP104068,Disbursed,Disbursed,False
+APP104069,Rejected,Rejected,False
+APP104070,Rejected,Rejected,False
+APP104071,Rejected,Rejected,False
+APP104072,Withdrawn,Withdrawn,False
+APP104073,Disbursed,Disbursed,False
+APP104074,Rejected,Rejected,False
+APP104075,Bureau Rejected,Bureau Rejected,False
+APP104076,Rejected,Rejected,False
+APP104078,Disbursed,Disbursed,False
+APP104079,Withdrawn,Withdrawn,False
+APP104080,Bureau Rejected,Bureau Rejected,False
+APP104081,Bureau Rejected,Bureau Rejected,False
+APP104082,Rejected,Rejected,False
+APP104083,Disbursed,Disbursed,False
+APP104085,Rejected,Rejected,False
+APP104086,Bureau Rejected,Bureau Rejected,False
+APP104087,Rejected,Documents Pending,True
+APP104088,Withdrawn,Withdrawn,False
+APP104089,Disbursed,Disbursed,False
+APP104090,Rejected,Rejected,False
+APP104092,Sanctioned,Sanctioned,False
+APP104093,Rejected,Rejected,False
+APP104094,Disbursed,Disbursed,False
+APP104095,Withdrawn,Withdrawn,False
+APP104096,Disbursed,Disbursed,False
+APP104097,Documents Pending,Documents Pending,False
+APP104098,Withdrawn,Withdrawn,False
+APP104099,Disbursed,Disbursed,False
+APP104100,Rejected,Rejected,False
+APP104101,Disbursed,Disbursed,False
+APP104102,Rejected,Rejected,False
+APP104103,Withdrawn,Submitted,True
+APP104104,Disbursed,Disbursed,False
+APP104105,Withdrawn,Withdrawn,False
+APP104106,Rejected,Rejected,False
+APP104107,Rejected,Rejected,False
+APP104109,Disbursed,Disbursed,False
+APP104110,Withdrawn,Withdrawn,False
+APP104111,Disbursed,Disbursed,False
+APP104112,Rejected,Rejected,False
+APP104113,Withdrawn,Withdrawn,False
+APP104115,Withdrawn,Withdrawn,False
+APP104116,Disbursed,Disbursed,False
+APP104117,Rejected,Rejected,False
+APP104118,Rejected,Rejected,False
+APP104119,Disbursed,Disbursed,False
+APP104120,Rejected,Rejected,False
+APP104121,Withdrawn,Withdrawn,False
+APP104122,Rejected,Rejected,False
+APP104123,Sanctioned,Sanctioned,False
+APP104124,Documents Pending,Documents Pending,False
+APP104125,Withdrawn,Withdrawn,False
+APP104126,Rejected,Rejected,False
+APP104127,Documents Pending,Documents Pending,False
+APP104128,Disbursed,Disbursed,False
+APP104129,Rejected,Rejected,False
+APP104130,Withdrawn,Withdrawn,False
+APP104131,Rejected,Rejected,False
+APP104132,Rejected,Rejected,False
+APP104133,Disbursed,Sanctioned,True
+APP104134,Disbursed,Disbursed,False
+APP104135,Disbursed,Disbursed,False
+APP104136,Withdrawn,Withdrawn,False
+APP104137,Documents Pending,Documents Pending,False
+APP104138,Rejected,Rejected,False
+APP104139,Rejected,Rejected,False
+APP104140,Rejected,Rejected,False
+APP104141,Withdrawn,Withdrawn,False
+APP104142,Disbursed,Disbursed,False
+APP104143,Withdrawn,Withdrawn,False
+APP104144,Rejected,Rejected,False
+APP104145,Documents Pending,Documents Pending,False
+APP104146,Rejected,Rejected,False
+APP104147,Withdrawn,Withdrawn,False
+APP104148,Disbursed,Disbursed,False
+APP104149,Rejected,Rejected,False
+APP104150,Disbursed,Disbursed,False
+APP104151,Rejected,Rejected,False
+APP104152,Withdrawn,Withdrawn,False
+APP104153,Documents Pending,Documents Pending,False
+APP104155,Bureau Rejected,Bureau Rejected,False
+APP104156,Rejected,Rejected,False
+APP104157,Withdrawn,Withdrawn,False
+APP104158,Rejected,Rejected,False
+APP104159,Rejected,Rejected,False
+APP104160,Rejected,Rejected,False
+APP104161,Rejected,Rejected,False
+APP104162,Disbursed,Disbursed,False
+APP104163,Rejected,Rejected,False
+APP104164,Disbursed,Disbursed,False
+APP104165,Disbursed,Disbursed,False
+APP104166,Withdrawn,Withdrawn,False
+APP104167,Rejected,Rejected,False
+APP104169,Withdrawn,Withdrawn,False
+APP104170,Sanctioned,Sanctioned,False
+APP104171,Rejected,Rejected,False
+APP104172,Rejected,Rejected,False
+APP104173,Withdrawn,Withdrawn,False
+APP104174,Rejected,Rejected,False
+APP104175,Bureau Rejected,Bureau Rejected,False
+APP104176,Rejected,Rejected,False
+APP104177,Disbursed,Disbursed,False
+APP104178,Withdrawn,Withdrawn,False
+APP104179,Rejected,Rejected,False
+APP104180,Withdrawn,Withdrawn,False
+APP104181,Disbursed,Disbursed,False
+APP104182,Rejected,Rejected,False
+APP104183,Bureau Rejected,Bureau Rejected,False
+APP104184,Disbursed,Disbursed,False
+APP104185,Withdrawn,Withdrawn,False
+APP104186,Documents Pending,Documents Pending,False
+APP104187,Disbursed,Disbursed,False
+APP104188,Rejected,Rejected,False
+APP104189,Disbursed,Disbursed,False
+APP104190,Rejected,Rejected,False
+APP104191,Rejected,Rejected,False
+APP104192,Disbursed,Disbursed,False
+APP104193,Withdrawn,Withdrawn,False
+APP104194,Withdrawn,Withdrawn,False
+APP104195,Withdrawn,Withdrawn,False
+APP104196,Withdrawn,Withdrawn,False
+APP104197,Disbursed,Disbursed,False
+APP104198,Rejected,Rejected,False
+APP104199,Withdrawn,Withdrawn,False
+APP104200,Disbursed,Disbursed,False
+APP104201,Documents Pending,Documents Pending,False
+APP104202,Withdrawn,Withdrawn,False
+APP104203,Rejected,Rejected,False
+APP104204,Disbursed,Disbursed,False
+APP104205,Withdrawn,Withdrawn,False
+APP104206,Rejected,Rejected,False
+APP104207,Bureau Rejected,Bureau Rejected,False
+APP104208,Sanctioned,Sanctioned,False
+APP104209,Disbursed,Disbursed,False
+APP104210,Disbursed,Disbursed,False
+APP104211,Disbursed,Disbursed,False
+APP104212,Disbursed,Disbursed,False
+APP104213,Disbursed,Offer Generated,True
+APP104214,Bureau Rejected,Bureau Rejected,False
+APP104215,Rejected,Rejected,False
+APP104216,Disbursed,Disbursed,False
+APP104217,Bureau Rejected,Bureau Rejected,False
+APP104218,Withdrawn,Withdrawn,False
+APP104219,Rejected,Rejected,False
+APP104220,Withdrawn,Withdrawn,False
+APP104221,Disbursed,Disbursed,False
+APP104222,Rejected,Rejected,False
+APP104223,Rejected,Rejected,False
+APP104224,Withdrawn,Withdrawn,False
+APP104225,Withdrawn,Withdrawn,False
+APP104226,Withdrawn,Withdrawn,False
+APP104227,Disbursed,Disbursed,False
+APP104228,Rejected,Rejected,False
+APP104229,Bureau Rejected,Bureau Rejected,False
+APP104230,Withdrawn,Withdrawn,False
+APP104231,Disbursed,Disbursed,False
+APP104232,Rejected,Rejected,False
+APP104233,Rejected,Rejected,False
+APP104234,Withdrawn,Withdrawn,False
+APP104235,Rejected,Rejected,False
+APP104236,Rejected,Rejected,False
+APP104237,Disbursed,Disbursed,False
+APP104238,Withdrawn,Withdrawn,False
+APP104239,Withdrawn,Withdrawn,False
+APP104242,Disbursed,Disbursed,False
+APP104243,Rejected,Rejected,False
+APP104244,Withdrawn,Withdrawn,False
+APP104245,Documents Pending,Documents Pending,False
+APP104246,Rejected,Rejected,False
+APP104247,Rejected,Rejected,False
+APP104248,Sanctioned,Sanctioned,False
+APP104249,Rejected,Rejected,False
+APP104250,Documents Pending,Documents Pending,False
+APP104251,Rejected,Rejected,False
+APP104253,Rejected,Rejected,False
+APP104254,Disbursed,Disbursed,False
+APP104255,Sanctioned,Sanctioned,False
+APP104256,Disbursed,Disbursed,False
+APP104257,Withdrawn,Withdrawn,False
+APP104258,Bureau Rejected,Bureau Rejected,False
+APP104259,Bureau Rejected,Withdrawn,True
+APP104260,Rejected,Rejected,False
+APP104261,Rejected,Rejected,False
+APP104262,Rejected,Rejected,False
+APP104263,Withdrawn,Withdrawn,False
+APP104264,Rejected,Rejected,False
+APP104265,Documents Pending,Documents Pending,False
+APP104266,Rejected,Rejected,False
+APP104267,Withdrawn,Withdrawn,False
+APP104268,Disbursed,Disbursed,False
+APP104269,Rejected,Rejected,False
+APP104270,Rejected,Rejected,False
+APP104271,Sanctioned,Sanctioned,False
+APP104272,Documents Pending,Documents Pending,False
+APP104273,Disbursed,Disbursed,False
+APP104274,Withdrawn,Withdrawn,False
+APP104275,Rejected,Rejected,False
+APP104276,Bureau Rejected,Bureau Rejected,False
+APP104277,Disbursed,Disbursed,False
+APP104278,Bureau Rejected,Bureau Rejected,False
+APP104279,Withdrawn,Withdrawn,False
+APP104280,Withdrawn,Withdrawn,False
+APP104281,Rejected,Rejected,False
+APP104282,Rejected,Rejected,False
+APP104283,Withdrawn,Withdrawn,False
+APP104284,Withdrawn,Withdrawn,False
+APP104285,Documents Pending,Documents Pending,False
+APP104286,Withdrawn,Withdrawn,False
+APP104287,Bureau Rejected,Bureau Rejected,False
+APP104288,Sanctioned,Sanctioned,False
+APP104289,Sanctioned,Sanctioned,False
+APP104290,Rejected,Rejected,False
+APP104292,Disbursed,Disbursed,False
+APP104293,Bureau Rejected,Bureau Rejected,False
+APP104294,Withdrawn,Withdrawn,False
+APP104295,Rejected,Rejected,False
+APP104296,Withdrawn,Withdrawn,False
+APP104297,Documents Pending,Documents Pending,False
+APP104298,Documents Pending,Documents Pending,False
+APP104299,Disbursed,Offer Generated,True
+APP104300,Rejected,Rejected,False
+APP104301,Rejected,Rejected,False
+APP104302,Disbursed,Disbursed,False
+APP104303,Rejected,Rejected,False
+APP104304,Withdrawn,Withdrawn,False
+APP104305,Withdrawn,Withdrawn,False
+APP104306,Withdrawn,Withdrawn,False
+APP104307,Disbursed,Disbursed,False
+APP104308,Rejected,Rejected,False
+APP104309,Documents Pending,Documents Pending,False
+APP104310,Disbursed,Disbursed,False
+APP104311,Disbursed,Disbursed,False
+APP104312,Withdrawn,Withdrawn,False
+APP104313,Disbursed,Disbursed,False
+APP104314,Disbursed,Disbursed,False
+APP104315,Disbursed,Disbursed,False
+APP104316,Rejected,Rejected,False
+APP104317,Withdrawn,Withdrawn,False
+APP104318,Rejected,Rejected,False
+APP104319,Withdrawn,Withdrawn,False
+APP104320,Disbursed,Disbursed,False
+APP104321,Disbursed,Disbursed,False
+APP104322,Disbursed,Disbursed,False
+APP104324,Disbursed,Disbursed,False
+APP104325,Disbursed,Disbursed,False
+APP104326,Rejected,Rejected,False
+APP104327,Withdrawn,Withdrawn,False
+APP104328,Rejected,Rejected,False
+APP104329,Disbursed,Disbursed,False
+APP104330,Documents Pending,Documents Pending,False
+APP104331,Withdrawn,Withdrawn,False
+APP104332,Rejected,Rejected,False
+APP104333,Disbursed,Disbursed,False
+APP104334,Withdrawn,Withdrawn,False
+APP104336,Sanctioned,Sanctioned,False
+APP104337,Rejected,Rejected,False
+APP104338,Rejected,Rejected,False
+APP104339,Disbursed,Disbursed,False
+APP104340,Disbursed,Disbursed,False
+APP104341,Withdrawn,Withdrawn,False
+APP104342,Disbursed,Disbursed,False
+APP104343,Rejected,Rejected,False
+APP104344,Disbursed,Disbursed,False
+APP104345,Withdrawn,Withdrawn,False
+APP104346,Withdrawn,Withdrawn,False
+APP104347,Disbursed,Disbursed,False
+APP104348,Sanctioned,Sanctioned,False
+APP104349,Disbursed,Disbursed,False
+APP104350,Rejected,Rejected,False
+APP104351,Withdrawn,Withdrawn,False
+APP104352,Disbursed,Disbursed,False
+APP104353,Disbursed,Disbursed,False
+APP104354,Rejected,Rejected,False
+APP104355,Documents Pending,Documents Pending,False
+APP104356,Rejected,Rejected,False
+APP104357,Documents Pending,Documents Pending,False
+APP104358,Withdrawn,Withdrawn,False
+APP104359,Rejected,Rejected,False
+APP104360,Disbursed,Disbursed,False
+APP104361,Rejected,Disbursed,True
+APP104362,Bureau Rejected,Bureau Rejected,False
+APP104363,Disbursed,Disbursed,False
+APP104364,Rejected,Rejected,False
+APP104365,Withdrawn,Withdrawn,False
+APP104366,Disbursed,Disbursed,False
+APP104367,Bureau Rejected,Bureau Rejected,False
+APP104368,Rejected,Rejected,False
+APP104369,Disbursed,Disbursed,False
+APP104370,Rejected,Rejected,False
+APP104371,Rejected,Rejected,False
+APP104372,Sanctioned,Sanctioned,False
+APP104373,Disbursed,Disbursed,False
+APP104374,Disbursed,Disbursed,False
+APP104375,Rejected,Rejected,False
+APP104376,Disbursed,Disbursed,False
+APP104377,Withdrawn,Withdrawn,False
+APP104378,Disbursed,Disbursed,False
+APP104379,Withdrawn,Withdrawn,False
+APP104380,Withdrawn,Withdrawn,False
+APP104382,Rejected,Rejected,False
+APP104383,Rejected,Rejected,False
+APP104384,Rejected,Rejected,False
+APP104385,Bureau Rejected,Bureau Rejected,False
+APP104386,Rejected,Rejected,False
+APP104387,Withdrawn,Withdrawn,False
+APP104388,Withdrawn,Withdrawn,False
+APP104389,Withdrawn,Submitted,True
+APP104390,Rejected,Under Review,True
+APP104391,Rejected,Rejected,False
+APP104392,Rejected,Rejected,False
+APP104393,Rejected,Rejected,False
+APP104394,Withdrawn,Withdrawn,False
+APP104395,Withdrawn,Withdrawn,False
+APP104396,Rejected,Rejected,False
+APP104397,Withdrawn,Withdrawn,False
+APP104398,Rejected,Rejected,False
+APP104399,Disbursed,Disbursed,False
+APP104400,Withdrawn,Withdrawn,False
+APP104401,Disbursed,Disbursed,False
+APP104402,Bureau Rejected,Bureau Rejected,False
+APP104403,Rejected,Rejected,False
+APP104404,Rejected,Rejected,False
+APP104405,Rejected,Rejected,False
+APP104407,Disbursed,Disbursed,False
+APP104408,Disbursed,Disbursed,False
+APP104409,Disbursed,Disbursed,False
+APP104410,Rejected,Rejected,False
+APP104411,Rejected,Rejected,False
+APP104412,Rejected,Rejected,False
+APP104413,Withdrawn,Withdrawn,False
+APP104414,Withdrawn,Withdrawn,False
+APP104415,Withdrawn,Withdrawn,False
+APP104416,Withdrawn,Withdrawn,False
+APP104417,Disbursed,Disbursed,False
+APP104418,Disbursed,Disbursed,False
+APP104419,Rejected,Rejected,False
+APP104420,Rejected,Rejected,False
+APP104421,Withdrawn,Withdrawn,False
+APP104422,Withdrawn,Withdrawn,False
+APP104423,Withdrawn,Withdrawn,False
+APP104424,Rejected,Rejected,False
+APP104425,Rejected,Rejected,False
+APP104426,Disbursed,Disbursed,False
+APP104427,Withdrawn,Withdrawn,False
+APP104428,Rejected,Rejected,False
+APP104429,Rejected,Rejected,False
+APP104430,Documents Pending,Documents Pending,False
+APP104431,Disbursed,Disbursed,False
+APP104432,Rejected,Rejected,False
+APP104433,Bureau Rejected,Bureau Rejected,False
+APP104434,Disbursed,Disbursed,False
+APP104435,Rejected,Rejected,False
+APP104436,Withdrawn,Withdrawn,False
+APP104439,Withdrawn,Withdrawn,False
+APP104440,Bureau Rejected,Bureau Rejected,False
+APP104441,Sanctioned,Sanctioned,False
+APP104442,Rejected,Rejected,False
+APP104443,Bureau Rejected,Bureau Rejected,False
+APP104444,Rejected,Rejected,False
+APP104445,Sanctioned,Sanctioned,False
+APP104446,Rejected,Rejected,False
+APP104447,Disbursed,Disbursed,False
+APP104448,Disbursed,Disbursed,False
+APP104449,Disbursed,Disbursed,False
+APP104450,Disbursed,Disbursed,False
+APP104451,Withdrawn,Submitted,True
+APP104452,Bureau Rejected,Bureau Rejected,False
+APP104453,Disbursed,Disbursed,False
+APP104454,Rejected,Rejected,False
+APP104455,Disbursed,Disbursed,False
+APP104456,Withdrawn,Withdrawn,False
+APP104457,Disbursed,Disbursed,False
+APP104458,Disbursed,Disbursed,False
+APP104459,Withdrawn,Withdrawn,False
+APP104460,Withdrawn,Withdrawn,False
+APP104461,Rejected,Rejected,False
+APP104462,Rejected,Rejected,False
+APP104463,Rejected,Rejected,False
+APP104464,Withdrawn,Withdrawn,False
+APP104465,Disbursed,Disbursed,False
+APP104466,Rejected,Rejected,False
+APP104467,Withdrawn,Withdrawn,False
+APP104468,Disbursed,Disbursed,False
+APP104469,Rejected,Rejected,False
+APP104470,Disbursed,Disbursed,False
+APP104471,Withdrawn,Withdrawn,False
+APP104472,Withdrawn,Withdrawn,False
+APP104473,Withdrawn,Withdrawn,False
+APP104474,Withdrawn,Withdrawn,False
+APP104475,Bureau Rejected,Bureau Rejected,False
+APP104476,Rejected,Rejected,False
+APP104477,Rejected,Rejected,False
+APP104478,Rejected,Rejected,False
+APP104479,Disbursed,Disbursed,False
+APP104480,Disbursed,Disbursed,False
+APP104481,Withdrawn,Withdrawn,False
+APP104482,Disbursed,Disbursed,False
+APP104483,Withdrawn,Withdrawn,False
+APP104484,Withdrawn,Withdrawn,False
+APP104485,Bureau Rejected,Bureau Rejected,False
+APP104486,Withdrawn,Withdrawn,False
+APP104487,Withdrawn,Withdrawn,False
+APP104488,Withdrawn,Withdrawn,False
+APP104489,Rejected,Rejected,False
+APP104490,Disbursed,Disbursed,False
+APP104491,Bureau Rejected,Bureau Rejected,False
+APP104492,Withdrawn,Withdrawn,False
+APP104494,Disbursed,Disbursed,False
+APP104495,Documents Pending,Documents Pending,False
+APP104496,Rejected,Rejected,False
+APP104497,Rejected,Rejected,False
+APP104498,Rejected,Documents Pending,True
+APP104499,Withdrawn,Withdrawn,False
+APP104500,Disbursed,Disbursed,False
+APP104501,Bureau Rejected,Bureau Rejected,False
+APP104502,Withdrawn,Withdrawn,False
+APP104503,Withdrawn,Withdrawn,False
+APP104504,Disbursed,Disbursed,False
+APP104505,Withdrawn,Withdrawn,False
+APP104506,Disbursed,Disbursed,False
+APP104507,Documents Pending,Documents Pending,False
+APP104508,Disbursed,Disbursed,False
+APP104509,Bureau Rejected,Bureau Rejected,False
+APP104510,Disbursed,Disbursed,False
+APP104511,Disbursed,Disbursed,False
+APP104512,Disbursed,Disbursed,False
+APP104513,Disbursed,Disbursed,False
+APP104514,Disbursed,Disbursed,False
+APP104515,Rejected,Rejected,False
+APP104518,Withdrawn,Withdrawn,False
+APP104519,Rejected,Rejected,False
+APP104520,Withdrawn,Withdrawn,False
+APP104521,Disbursed,Disbursed,False
+APP104522,Documents Pending,Documents Pending,False
+APP104523,Disbursed,Disbursed,False
+APP104524,Withdrawn,Withdrawn,False
+APP104525,Withdrawn,Withdrawn,False
+APP104526,Rejected,Rejected,False
+APP104527,Sanctioned,Sanctioned,False
+APP104528,Disbursed,Disbursed,False
+APP104529,Rejected,Rejected,False
+APP104530,Disbursed,Disbursed,False
+APP104531,Rejected,Rejected,False
+APP104532,Bureau Rejected,Bureau Rejected,False
+APP104533,Disbursed,Disbursed,False
+APP104534,Withdrawn,Withdrawn,False
+APP104535,Withdrawn,Withdrawn,False
+APP104536,Rejected,Rejected,False
+APP104537,Rejected,Submitted,True
+APP104538,Withdrawn,Withdrawn,False
+APP104539,Bureau Rejected,Bureau Rejected,False
+APP104540,Disbursed,Disbursed,False
+APP104541,Withdrawn,Withdrawn,False
+APP104542,Withdrawn,Withdrawn,False
+APP104543,Rejected,Rejected,False
+APP104544,Rejected,Rejected,False
+APP104545,Rejected,Rejected,False
+APP104546,Withdrawn,Withdrawn,False
+APP104547,Disbursed,Disbursed,False
+APP104549,Disbursed,Disbursed,False
+APP104550,Withdrawn,Withdrawn,False
+APP104551,Rejected,Rejected,False
+APP104552,Documents Pending,Documents Pending,False
+APP104553,Bureau Rejected,Bureau Rejected,False
+APP104554,Withdrawn,Withdrawn,False
+APP104555,Disbursed,Disbursed,False
+APP104556,Disbursed,Disbursed,False
+APP104557,Disbursed,Disbursed,False
+APP104558,Rejected,Rejected,False
+APP104559,Disbursed,Disbursed,False
+APP104560,Rejected,Rejected,False
+APP104561,Disbursed,Disbursed,False
+APP104562,Disbursed,Disbursed,False
+APP104563,Disbursed,Disbursed,False
+APP104564,Disbursed,Disbursed,False
+APP104565,Rejected,Rejected,False
+APP104566,Withdrawn,Withdrawn,False
+APP104567,Bureau Rejected,Bureau Rejected,False
+APP104569,Withdrawn,Withdrawn,False
+APP104570,Withdrawn,Withdrawn,False
+APP104571,Disbursed,Disbursed,False
+APP104572,Rejected,Rejected,False
+APP104573,Withdrawn,Withdrawn,False
+APP104574,Withdrawn,Withdrawn,False
+APP104575,Withdrawn,Withdrawn,False
+APP104576,Rejected,Rejected,False
+APP104577,Disbursed,Submitted,True
+APP104578,Disbursed,Disbursed,False
+APP104579,Disbursed,Disbursed,False
+APP104580,Withdrawn,Withdrawn,False
+APP104581,Disbursed,Disbursed,False
+APP104583,Rejected,Rejected,False
+APP104584,Withdrawn,Withdrawn,False
+APP104585,Disbursed,Disbursed,False
+APP104586,Disbursed,Withdrawn,True
+APP104587,Rejected,Rejected,False
+APP104588,Withdrawn,Withdrawn,False
+APP104589,Rejected,Rejected,False
+APP104590,Withdrawn,Withdrawn,False
+APP104591,Withdrawn,Offer Generated,True
+APP104592,Disbursed,Disbursed,False
+APP104593,Rejected,Rejected,False
+APP104594,Rejected,Rejected,False
+APP104595,Withdrawn,Withdrawn,False
+APP104596,Withdrawn,Withdrawn,False
+APP104597,Rejected,Rejected,False
+APP104598,Disbursed,Disbursed,False
+APP104599,Disbursed,Disbursed,False
+APP104600,Bureau Rejected,Bureau Rejected,False
+APP104601,Withdrawn,Withdrawn,False
+APP104602,Disbursed,Disbursed,False
+APP104603,Rejected,Rejected,False
+APP104604,Rejected,Rejected,False
+APP104605,Withdrawn,Withdrawn,False
+APP104606,Disbursed,Disbursed,False
+APP104608,Bureau Rejected,Bureau Rejected,False
+APP104609,Disbursed,Disbursed,False
+APP104610,Withdrawn,Withdrawn,False
+APP104611,Disbursed,Disbursed,False
+APP104612,Disbursed,Disbursed,False
+APP104613,Disbursed,Disbursed,False
+APP104614,Rejected,Rejected,False
+APP104615,Disbursed,Disbursed,False
+APP104616,Bureau Rejected,Bureau Rejected,False
+APP104617,Disbursed,Disbursed,False
+APP104618,Withdrawn,Withdrawn,False
+APP104619,Rejected,Rejected,False
+APP104620,Withdrawn,Withdrawn,False
+APP104621,Rejected,Rejected,False
+APP104622,Withdrawn,Withdrawn,False
+APP104623,Withdrawn,Withdrawn,False
+APP104624,Documents Pending,Documents Pending,False
+APP104625,Documents Pending,Documents Pending,False
+APP104626,Disbursed,Disbursed,False
+APP104627,Rejected,Rejected,False
+APP104628,Rejected,Rejected,False
+APP104629,Withdrawn,Withdrawn,False
+APP104630,Withdrawn,Withdrawn,False
+APP104631,Disbursed,Disbursed,False
+APP104632,Withdrawn,Withdrawn,False
+APP104633,Disbursed,Disbursed,False
+APP104634,Rejected,Rejected,False
+APP104635,Bureau Rejected,Bureau Rejected,False
+APP104636,Withdrawn,Withdrawn,False
+APP104637,Withdrawn,Withdrawn,False
+APP104638,Rejected,Rejected,False
+APP104639,Documents Pending,Documents Pending,False
+APP104640,Disbursed,Disbursed,False
+APP104641,Rejected,Rejected,False
+APP104642,Withdrawn,Withdrawn,False
+APP104645,Rejected,Rejected,False
+APP104646,Disbursed,Disbursed,False
+APP104647,Rejected,Rejected,False
+APP104648,Disbursed,Disbursed,False
+APP104649,Rejected,Rejected,False
+APP104650,Withdrawn,Withdrawn,False
+APP104651,Rejected,Rejected,False
+APP104652,Rejected,Rejected,False
+APP104653,Rejected,Rejected,False
+APP104654,Rejected,Rejected,False
+APP104655,Rejected,Rejected,False
+APP104656,Disbursed,Disbursed,False
+APP104657,Disbursed,Disbursed,False
+APP104658,Disbursed,Disbursed,False
+APP104659,Disbursed,Disbursed,False
+APP104660,Withdrawn,Withdrawn,False
+APP104661,Disbursed,Disbursed,False
+APP104662,Disbursed,Disbursed,False
+APP104663,Sanctioned,Sanctioned,False
+APP104664,Disbursed,Disbursed,False
+APP104665,Rejected,Rejected,False
+APP104666,Rejected,Rejected,False
+APP104667,Disbursed,Disbursed,False
+APP104668,Rejected,Rejected,False
+APP104669,Disbursed,Disbursed,False
+APP104670,Withdrawn,Withdrawn,False
+APP104671,Rejected,Rejected,False
+APP104672,Rejected,Rejected,False
+APP104673,Withdrawn,Withdrawn,False
+APP104674,Rejected,Rejected,False
+APP104675,Sanctioned,Sanctioned,False
+APP104676,Documents Pending,Documents Pending,False
+APP104677,Disbursed,Disbursed,False
+APP104678,Withdrawn,Withdrawn,False
+APP104679,Rejected,Rejected,False
+APP104680,Withdrawn,Withdrawn,False
+APP104681,Rejected,Rejected,False
+APP104682,Rejected,Rejected,False
+APP104683,Withdrawn,Withdrawn,False
+APP104684,Rejected,Rejected,False
+APP104685,Disbursed,Rejected,True
+APP104686,Withdrawn,Withdrawn,False
+APP104687,Rejected,Rejected,False
+APP104688,Rejected,Rejected,False
+APP104689,Rejected,Rejected,False
+APP104690,Withdrawn,Withdrawn,False
+APP104691,Disbursed,Disbursed,False
+APP104692,Sanctioned,Sanctioned,False
+APP104693,Disbursed,Disbursed,False
+APP104694,Rejected,Rejected,False
+APP104695,Withdrawn,Under Review,True
+APP104696,Disbursed,Disbursed,False
+APP104697,Documents Pending,Documents Pending,False
+APP104698,Rejected,Rejected,False
+APP104699,Disbursed,Disbursed,False
+APP104700,Withdrawn,Withdrawn,False
+APP104701,Rejected,Rejected,False
+APP104702,Withdrawn,Withdrawn,False
+APP104703,Withdrawn,Withdrawn,False
+APP104704,Rejected,Rejected,False
+APP104705,Withdrawn,Withdrawn,False
+APP104706,Withdrawn,Withdrawn,False
+APP104707,Rejected,Rejected,False
+APP104708,Disbursed,Disbursed,False
+APP104709,Disbursed,Disbursed,False
+APP104710,Rejected,Rejected,False
+APP104711,Rejected,Rejected,False
+APP104712,Disbursed,Disbursed,False
+APP104713,Disbursed,Disbursed,False
+APP104714,Rejected,Rejected,False
+APP104715,Withdrawn,Withdrawn,False
+APP104716,Rejected,Rejected,False
+APP104717,Rejected,Rejected,False
+APP104718,Rejected,Rejected,False
+APP104719,Rejected,Rejected,False
+APP104720,Rejected,Rejected,False
+APP104721,Withdrawn,Withdrawn,False
+APP104722,Rejected,Rejected,False
+APP104723,Withdrawn,Withdrawn,False
+APP104724,Documents Pending,Documents Pending,False
+APP104725,Rejected,Rejected,False
+APP104726,Sanctioned,Sanctioned,False
+APP104727,Rejected,Rejected,False
+APP104728,Disbursed,Disbursed,False
+APP104729,Bureau Rejected,Bureau Rejected,False
+APP104730,Withdrawn,Withdrawn,False
+APP104731,Bureau Rejected,Bureau Rejected,False
+APP104732,Disbursed,Disbursed,False
+APP104733,Bureau Rejected,Bureau Rejected,False
+APP104734,Bureau Rejected,Bureau Rejected,False
+APP104735,Disbursed,Disbursed,False
+APP104737,Withdrawn,Withdrawn,False
+APP104738,Withdrawn,Withdrawn,False
+APP104739,Rejected,Rejected,False
+APP104740,Rejected,Rejected,False
+APP104742,Rejected,Rejected,False
+APP104743,Rejected,Rejected,False
+APP104744,Rejected,Rejected,False
+APP104745,Disbursed,Disbursed,False
+APP104746,Disbursed,Disbursed,False
+APP104747,Rejected,Rejected,False
+APP104748,Disbursed,Disbursed,False
+APP104749,Withdrawn,Withdrawn,False
+APP104750,Disbursed,Disbursed,False
+APP104751,Withdrawn,Withdrawn,False
+APP104752,Bureau Rejected,Bureau Rejected,False
+APP104753,Rejected,Rejected,False
+APP104754,Disbursed,Disbursed,False
+APP104755,Rejected,Rejected,False
+APP104756,Disbursed,Disbursed,False
+APP104757,Disbursed,Disbursed,False
+APP104758,Rejected,Rejected,False
+APP104759,Disbursed,Disbursed,False
+APP104760,Withdrawn,Withdrawn,False
+APP104761,Disbursed,Disbursed,False
+APP104762,Withdrawn,Withdrawn,False
+APP104763,Rejected,Rejected,False
+APP104764,Rejected,Rejected,False
+APP104765,Withdrawn,Withdrawn,False
+APP104766,Withdrawn,Withdrawn,False
+APP104767,Withdrawn,Withdrawn,False
+APP104768,Rejected,Rejected,False
+APP104770,Rejected,Rejected,False
+APP104771,Withdrawn,Withdrawn,False
+APP104772,Rejected,Rejected,False
+APP104773,Withdrawn,Withdrawn,False
+APP104774,Rejected,Rejected,False
+APP104775,Disbursed,Disbursed,False
+APP104776,Withdrawn,Withdrawn,False
+APP104777,Documents Pending,Documents Pending,False
+APP104778,Rejected,Rejected,False
+APP104780,Withdrawn,Withdrawn,False
+APP104781,Documents Pending,Documents Pending,False
+APP104782,Rejected,Rejected,False
+APP104783,Disbursed,Disbursed,False
+APP104784,Rejected,Rejected,False
+APP104785,Disbursed,Disbursed,False
+APP104786,Withdrawn,Withdrawn,False
+APP104787,Rejected,Rejected,False
+APP104788,Bureau Rejected,Bureau Rejected,False
+APP104789,Disbursed,Disbursed,False
+APP104790,Rejected,Rejected,False
+APP104791,Disbursed,Disbursed,False
+APP104792,Rejected,Rejected,False
+APP104793,Disbursed,Disbursed,False
+APP104794,Rejected,Rejected,False
+APP104795,Rejected,Rejected,False
+APP104796,Disbursed,Disbursed,False
+APP104797,Disbursed,Disbursed,False
+APP104798,Disbursed,Disbursed,False
+APP104799,Withdrawn,Withdrawn,False
+APP104800,Disbursed,Disbursed,False
+APP104801,Withdrawn,Withdrawn,False
+APP104802,Withdrawn,Withdrawn,False
+APP104803,Documents Pending,Documents Pending,False
+APP104804,Rejected,Rejected,False
+APP104805,Rejected,Rejected,False
+APP104807,Withdrawn,Withdrawn,False
+APP104808,Withdrawn,Withdrawn,False
+APP104809,Disbursed,Disbursed,False
+APP104810,Withdrawn,Withdrawn,False
+APP104811,Documents Pending,Documents Pending,False
+APP104812,Rejected,Rejected,False
+APP104813,Rejected,Rejected,False
+APP104814,Disbursed,Disbursed,False
+APP104815,Rejected,Rejected,False
+APP104816,Sanctioned,Sanctioned,False
+APP104817,Rejected,Rejected,False
+APP104818,Withdrawn,Withdrawn,False
+APP104819,Rejected,Rejected,False
+APP104821,Rejected,Submitted,True
+APP104822,Disbursed,Disbursed,False
+APP104823,Rejected,Rejected,False
+APP104824,Disbursed,Disbursed,False
+APP104825,Withdrawn,Withdrawn,False
+APP104826,Withdrawn,Withdrawn,False
+APP104827,Bureau Rejected,Bureau Rejected,False
+APP104828,Bureau Rejected,Bureau Rejected,False
+APP104829,Withdrawn,Withdrawn,False
+APP104830,Rejected,Rejected,False
+APP104832,Bureau Rejected,Bureau Rejected,False
+APP104833,Withdrawn,Withdrawn,False
+APP104834,Rejected,Rejected,False
+APP104835,Rejected,Withdrawn,True
+APP104836,Withdrawn,Withdrawn,False
+APP104837,Rejected,Rejected,False
+APP104838,Disbursed,Disbursed,False
+APP104839,Rejected,Rejected,False
+APP104840,Withdrawn,Withdrawn,False
+APP104841,Rejected,Rejected,False
+APP104842,Documents Pending,Documents Pending,False
+APP104843,Bureau Rejected,Bureau Rejected,False
+APP104844,Rejected,Rejected,False
+APP104845,Disbursed,Disbursed,False
+APP104846,Rejected,Rejected,False
+APP104848,Rejected,Rejected,False
+APP104849,Rejected,Rejected,False
+APP104850,Rejected,Rejected,False
+APP104851,Bureau Rejected,Bureau Rejected,False
+APP104852,Rejected,Rejected,False
+APP104853,Disbursed,Disbursed,False
+APP104854,Rejected,Rejected,False
+APP104855,Withdrawn,Withdrawn,False
+APP104856,Disbursed,Disbursed,False
+APP104857,Rejected,Rejected,False
+APP104858,Rejected,Rejected,False
+APP104859,Sanctioned,Sanctioned,False
+APP104860,Documents Pending,Documents Pending,False
+APP104861,Bureau Rejected,Bureau Rejected,False
+APP104862,Withdrawn,Withdrawn,False
+APP104863,Rejected,Rejected,False
+APP104865,Withdrawn,Withdrawn,False
+APP104866,Disbursed,Disbursed,False
+APP104867,Disbursed,Disbursed,False
+APP104868,Documents Pending,Documents Pending,False
+APP104869,Disbursed,Disbursed,False
+APP104870,Disbursed,Disbursed,False
+APP104871,Sanctioned,Sanctioned,False
+APP104872,Disbursed,Disbursed,False
+APP104874,Rejected,Rejected,False
+APP104875,Documents Pending,Documents Pending,False
+APP104876,Disbursed,Disbursed,False
+APP104877,Rejected,Rejected,False
+APP104878,Withdrawn,Withdrawn,False
+APP104879,Withdrawn,Withdrawn,False
+APP104880,Withdrawn,Withdrawn,False
+APP104881,Disbursed,Disbursed,False
+APP104882,Withdrawn,Withdrawn,False
+APP104883,Withdrawn,Withdrawn,False
+APP104884,Disbursed,Disbursed,False
+APP104885,Disbursed,Disbursed,False
+APP104886,Withdrawn,Withdrawn,False
+APP104887,Withdrawn,Withdrawn,False
+APP104888,Withdrawn,Withdrawn,False
+APP104889,Disbursed,Disbursed,False
+APP104890,Disbursed,Disbursed,False
+APP104891,Disbursed,Disbursed,False
+APP104892,Disbursed,Disbursed,False
+APP104893,Withdrawn,Withdrawn,False
+APP104894,Withdrawn,Withdrawn,False
+APP104895,Rejected,Rejected,False
+APP104896,Disbursed,Disbursed,False
+APP104897,Disbursed,Disbursed,False
+APP104898,Rejected,Rejected,False
+APP104899,Disbursed,Disbursed,False
+APP104900,Rejected,Rejected,False
+APP104901,Disbursed,Disbursed,False
+APP104902,Withdrawn,Withdrawn,False
+APP104903,Rejected,Rejected,False
+APP104904,Disbursed,Disbursed,False
+APP104905,Rejected,Rejected,False
+APP104906,Rejected,Rejected,False
+APP104908,Disbursed,Disbursed,False
+APP104909,Rejected,Rejected,False
+APP104910,Documents Pending,Documents Pending,False
+APP104911,Disbursed,Disbursed,False
+APP104912,Documents Pending,Documents Pending,False
+APP104913,Rejected,Rejected,False
+APP104914,Documents Pending,Documents Pending,False
+APP104915,Withdrawn,Withdrawn,False
+APP104916,Rejected,Rejected,False
+APP104917,Documents Pending,Documents Pending,False
+APP104918,Rejected,Rejected,False
+APP104919,Documents Pending,Documents Pending,False
+APP104920,Disbursed,Disbursed,False
+APP104921,Rejected,Rejected,False
+APP104922,Rejected,Rejected,False
+APP104923,Rejected,Rejected,False
+APP104924,Withdrawn,Withdrawn,False
+APP104925,Rejected,Rejected,False
+APP104926,Disbursed,Disbursed,False
+APP104927,Rejected,Offer Generated,True
+APP104929,Rejected,Rejected,False
+APP104930,Rejected,Rejected,False
+APP104931,Rejected,Rejected,False
+APP104932,Bureau Rejected,Bureau Rejected,False
+APP104933,Withdrawn,Withdrawn,False
+APP104934,Rejected,Rejected,False
+APP104935,Withdrawn,Withdrawn,False
+APP104936,Bureau Rejected,Bureau Rejected,False
+APP104937,Withdrawn,Withdrawn,False
+APP104938,Rejected,Rejected,False
+APP104939,Disbursed,Disbursed,False
+APP104940,Documents Pending,Documents Pending,False
+APP104941,Withdrawn,Withdrawn,False
+APP104942,Withdrawn,Withdrawn,False
+APP104943,Rejected,Rejected,False
+APP104944,Rejected,Rejected,False
+APP104945,Documents Pending,Documents Pending,False
+APP104946,Withdrawn,Withdrawn,False
+APP104947,Disbursed,Disbursed,False
+APP104948,Sanctioned,Sanctioned,False
+APP104949,Rejected,Rejected,False
+APP104950,Disbursed,Disbursed,False
+APP104951,Rejected,Rejected,False
+APP104952,Withdrawn,Withdrawn,False
+APP104953,Rejected,Rejected,False
+APP104954,Disbursed,Disbursed,False
+APP104955,Withdrawn,Withdrawn,False
+APP104956,Disbursed,Disbursed,False
+APP104957,Rejected,Rejected,False
+APP104958,Withdrawn,Withdrawn,False
+APP104959,Rejected,Rejected,False
+APP104960,Rejected,Rejected,False
+APP104961,Withdrawn,Withdrawn,False
+APP104962,Disbursed,Disbursed,False
+APP104963,Bureau Rejected,Bureau Rejected,False
+APP104964,Disbursed,Disbursed,False
+APP104965,Disbursed,Disbursed,False
+APP104966,Withdrawn,Withdrawn,False
+APP104967,Rejected,Rejected,False
+APP104968,Rejected,Rejected,False
+APP104969,Bureau Rejected,Bureau Rejected,False
+APP104970,Rejected,Rejected,False
+APP104971,Withdrawn,Withdrawn,False
+APP104972,Rejected,Rejected,False
+APP104973,Documents Pending,Documents Pending,False
+APP104974,Rejected,Rejected,False
+APP104975,Bureau Rejected,Bureau Rejected,False
+APP104976,Documents Pending,Disbursed,True
+APP104977,Withdrawn,Withdrawn,False
+APP104978,Bureau Rejected,Bureau Rejected,False
+APP104979,Rejected,Rejected,False
+APP104980,Rejected,Rejected,False
+APP104981,Rejected,Rejected,False
+APP104982,Rejected,Rejected,False
+APP104983,Rejected,Rejected,False
+APP104984,Rejected,Rejected,False
+APP104985,Rejected,Rejected,False
+APP104986,Rejected,Rejected,False
+APP104987,Rejected,Rejected,False
+APP104988,Withdrawn,Withdrawn,False
+APP104989,Disbursed,Disbursed,False
+APP104990,Rejected,Rejected,False
+APP104991,Rejected,Rejected,False
+APP104992,Rejected,Rejected,False
+APP104993,Withdrawn,Withdrawn,False
+APP104994,Withdrawn,Withdrawn,False
+APP104995,Bureau Rejected,Bureau Rejected,False
+APP104996,Rejected,Rejected,False
+APP104997,Withdrawn,Withdrawn,False
+APP104998,Bureau Rejected,Bureau Rejected,False
+APP104999,Rejected,Rejected,False
+APP105000,Rejected,Rejected,False
+APP105001,Sanctioned,Sanctioned,False
+APP105002,Disbursed,Disbursed,False
+APP105003,Rejected,Rejected,False
+APP105004,Rejected,Rejected,False
+APP105005,Rejected,Rejected,False
+APP105006,Rejected,Rejected,False
+APP105008,Withdrawn,Withdrawn,False
+APP105009,Disbursed,Disbursed,False
+APP105010,Rejected,Rejected,False
+APP105011,Rejected,Rejected,False
+APP105012,Withdrawn,Withdrawn,False
+APP105013,Rejected,Rejected,False
+APP105014,Disbursed,Disbursed,False
+APP105015,Disbursed,Disbursed,False
+APP105016,Rejected,Rejected,False
+APP105017,Offer Generated,Offer Generated,False
+APP105018,Rejected,Rejected,False
+APP105019,Bureau Rejected,Bureau Rejected,False
+APP105020,Rejected,Rejected,False
+APP105022,Disbursed,Disbursed,False
+APP105023,Bureau Rejected,Bureau Rejected,False
+APP105024,Rejected,Rejected,False
+APP105025,Withdrawn,Withdrawn,False
+APP105026,Rejected,Rejected,False
+APP105027,Rejected,Rejected,False
+APP105028,Rejected,Rejected,False
+APP105029,Bureau Rejected,Bureau Rejected,False
+APP105030,Rejected,Rejected,False
+APP105031,Sanctioned,Sanctioned,False
+APP105032,Withdrawn,Withdrawn,False
+APP105033,Rejected,Rejected,False
+APP105034,Rejected,Rejected,False
+APP105035,Rejected,Rejected,False
+APP105036,Disbursed,Disbursed,False
+APP105037,Rejected,Rejected,False
+APP105038,Bureau Rejected,Bureau Rejected,False
+APP105039,Withdrawn,Withdrawn,False
+APP105040,Disbursed,Disbursed,False
+APP105041,Disbursed,Disbursed,False
+APP105042,Rejected,Rejected,False
+APP105043,Disbursed,Disbursed,False
+APP105044,Rejected,Rejected,False
+APP105045,Withdrawn,Withdrawn,False
+APP105046,Sanctioned,Sanctioned,False
+APP105047,Disbursed,Disbursed,False
+APP105048,Disbursed,Disbursed,False
+APP105049,Disbursed,Disbursed,False
+APP105050,Withdrawn,Withdrawn,False
+APP105051,Withdrawn,Withdrawn,False
+APP105052,Sanctioned,Sanctioned,False
+APP105053,Disbursed,Disbursed,False
+APP105054,Withdrawn,Withdrawn,False
+APP105055,Withdrawn,Withdrawn,False
+APP105056,Rejected,Rejected,False
+APP105057,Sanctioned,Sanctioned,False
+APP105058,Disbursed,Disbursed,False
+APP105059,Rejected,Rejected,False
+APP105060,Rejected,Rejected,False
+APP105061,Bureau Rejected,Bureau Rejected,False
+APP105062,Rejected,Rejected,False
+APP105063,Rejected,Rejected,False
+APP105064,Documents Pending,Documents Pending,False
+APP105065,Withdrawn,Withdrawn,False
+APP105066,Bureau Rejected,Bureau Rejected,False
+APP105067,Withdrawn,Withdrawn,False
+APP105068,Disbursed,Disbursed,False
+APP105070,Withdrawn,Withdrawn,False
+APP105071,Bureau Rejected,Bureau Rejected,False
+APP105072,Rejected,Rejected,False
+APP105073,Rejected,Rejected,False
+APP105074,Disbursed,Disbursed,False
+APP105075,Withdrawn,Withdrawn,False
+APP105076,Bureau Rejected,Bureau Rejected,False
+APP105077,Bureau Rejected,Bureau Rejected,False
+APP105078,Sanctioned,Sanctioned,False
+APP105079,Rejected,Rejected,False
+APP105080,Rejected,Rejected,False
+APP105081,Rejected,Rejected,False
+APP105082,Rejected,Documents Pending,True
+APP105083,Disbursed,Disbursed,False
+APP105084,Withdrawn,Withdrawn,False
+APP105085,Sanctioned,Sanctioned,False
+APP105086,Disbursed,Disbursed,False
+APP105087,Documents Pending,Documents Pending,False
+APP105088,Rejected,Rejected,False
+APP105089,Sanctioned,Sanctioned,False
+APP105090,Disbursed,Disbursed,False
+APP105092,Bureau Rejected,Bureau Rejected,False
+APP105093,Disbursed,Disbursed,False
+APP105094,Withdrawn,Withdrawn,False
+APP105095,Rejected,Rejected,False
+APP105096,Documents Pending,Documents Pending,False
+APP105097,Sanctioned,Sanctioned,False
+APP105098,Rejected,Rejected,False
+APP105099,Rejected,Rejected,False
+APP105100,Documents Pending,Documents Pending,False
+APP105101,Disbursed,Disbursed,False
+APP105102,Rejected,Rejected,False
+APP105103,Rejected,Rejected,False
+APP105104,Withdrawn,Withdrawn,False
+APP105105,Withdrawn,Withdrawn,False
+APP105106,Withdrawn,Withdrawn,False
+APP105107,Rejected,Rejected,False
+APP105108,Withdrawn,Withdrawn,False
+APP105109,Withdrawn,Withdrawn,False
+APP105111,Documents Pending,Documents Pending,False
+APP105112,Rejected,Rejected,False
+APP105113,Rejected,Rejected,False
+APP105114,Offer Generated,Offer Generated,False
+APP105115,Bureau Rejected,Bureau Rejected,False
+APP105116,Sanctioned,Sanctioned,False
+APP105117,Bureau Rejected,Bureau Rejected,False
+APP105118,Rejected,Rejected,False
+APP105119,Sanctioned,Sanctioned,False
+APP105120,Rejected,Rejected,False
+APP105121,Offer Generated,Offer Generated,False
+APP105122,Withdrawn,Withdrawn,False
+APP105123,Rejected,Rejected,False
+APP105124,Documents Pending,Documents Pending,False
+APP105125,Rejected,Rejected,False
+APP105126,Offer Generated,Offer Generated,False
+APP105127,Withdrawn,Withdrawn,False
+APP105128,Rejected,Rejected,False
+APP105129,Rejected,Rejected,False
+APP105130,Sanctioned,Sanctioned,False
+APP105131,Rejected,Rejected,False
+APP105132,Rejected,Rejected,False
+APP105133,Withdrawn,Withdrawn,False
+APP105134,Bureau Rejected,Bureau Rejected,False
+APP105135,Documents Pending,Documents Pending,False
+APP105136,Documents Pending,Documents Pending,False
+APP105137,Rejected,Rejected,False
+APP105138,Offer Generated,Offer Generated,False
+APP105139,Rejected,Rejected,False
+APP105140,Sanctioned,Sanctioned,False
+APP105141,Withdrawn,Withdrawn,False
+APP105142,Sanctioned,Sanctioned,False
+APP105143,Bureau Rejected,Bureau Rejected,False
+APP105144,Withdrawn,Withdrawn,False
+APP105145,Rejected,Rejected,False
+APP105146,Bureau Rejected,Bureau Rejected,False
+APP105147,Rejected,Rejected,False
+APP105148,Rejected,Rejected,False
+APP105150,Under Review,Under Review,False
+APP105151,Documents Pending,Documents Pending,False
+APP105152,Documents Pending,Documents Pending,False
+APP105153,Rejected,Rejected,False
+APP105154,Rejected,Rejected,False
+APP105155,Withdrawn,Withdrawn,False
+APP105156,Documents Pending,Disbursed,True
+APP105157,Bureau Rejected,Bureau Rejected,False
+APP105158,Bureau Rejected,Bureau Rejected,False
+APP105159,Offer Generated,Offer Generated,False
+APP105160,Offer Generated,Offer Generated,False
+APP105161,Documents Pending,Documents Pending,False
+APP105162,Documents Pending,Documents Pending,False
+APP105163,Documents Pending,Documents Pending,False
+APP105164,Under Review,Under Review,False
+APP105165,Rejected,Rejected,False
+APP105166,Documents Pending,Documents Pending,False
+APP105167,Documents Pending,Documents Pending,False
+APP105168,Documents Pending,Documents Pending,False
+APP105169,Offer Generated,Offer Generated,False
+APP105170,Rejected,Rejected,False
+APP105171,Documents Pending,Documents Pending,False
+APP105172,Rejected,Rejected,False
+APP105173,Documents Pending,Documents Pending,False
+APP105174,Documents Pending,Documents Pending,False
+APP105175,Submitted,Submitted,False
+APP105176,Documents Pending,Documents Pending,False
+APP105177,Withdrawn,Sanctioned,True
+APP105178,Documents Pending,Documents Pending,False
+APP105179,Documents Pending,Documents Pending,False
+APP105180,Documents Pending,Documents Pending,False
+APP105182,Submitted,Submitted,False
+APP105183,Documents Pending,Documents Pending,False
+APP105184,Submitted,Submitted,False
+APP105185,Submitted,Submitted,False
+APP105186,Application Started,Application Started,False
+APP105187,Application Started,Application Started,False
+APP105188,Application Started,Application Started,False
+APP105189,Application Started,Application Started,False
+APP105190,Application Started,Application Started,False
+APP105191,Application Started,Application Started,False
+APP105192,Application Started,Application Started,False
+APP105193,Application Started,Application Started,False
+APP105194,Application Started,Application Started,False
+APP105195,Application Started,Application Started,False
+APP105196,Application Started,Application Started,False
+APP105197,Application Started,Application Started,False

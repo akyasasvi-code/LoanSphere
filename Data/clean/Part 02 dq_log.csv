@@ -1,0 +1,48 @@
+rule_id,table,defect_type,description,records_checked,records_affected,pct_affected,action,handling
+R01a,applications,Inconsistent category labels,Standardise 'employment_type' (case/spacing/abbreviation variants),5200,635,12.21,Mapped variants to canonical values,AUTO
+R01b,applications,Inconsistent category labels,Standardise 'city' (case/spacing/abbreviation variants),5200,149,2.87,Mapped variants to canonical values,AUTO
+R01c,applications,Inconsistent category labels,Standardise 'rera_status' (case/spacing/abbreviation variants),1563,152,9.72,Mapped variants to canonical values,AUTO
+R01d,applications,Inconsistent category labels,Standardise 'approval_status' (case/spacing/abbreviation variants),1563,200,12.8,Mapped variants to canonical values,AUTO
+R01e,applications,Inconsistent category labels,Standardise 'co_applicant_present' (case/spacing/abbreviation variants),3637,418,11.49,Mapped variants to canonical values,AUTO
+R02a,applications,Inconsistent date formats,created_date: parse YYYY-MM-DD / DD/MM/YYYY (day-first) / DD-Mon-YYYY to ISO,5200,1579,30.37,Converted to ISO date,AUTO
+R02b,applications,Inconsistent date formats,dob: same parsing rules,5200,1460,28.08,Converted to ISO date,AUTO
+R02c,applications,Invalid dates,created_date unparseable or in the future,5200,3,0.06,Flagged,FLAG
+R03a,applications,Inconsistent units,Amount columns stored in INR / Lakh / Cr by source; normalise to INR,5200,506,9.73,Multiplied by unit factor,AUTO
+R03b,applications,Missing unit,amount_unit blank: infer from plausible magnitude of property value / project cost,113,112,99.12,Unit inferred (unique plausible factor),AUTO
+R03c,applications,Missing unit,Unit could not be inferred uniquely,5200,1,0.02,Left null + flagged,FLAG
+R03d,applications,Implausible amounts,Post-conversion property value / project cost outside plausible range,5200,0,0.0,Flagged,FLAG
+R04,applications,Inconsistent units,Income stated annually vs monthly (income_period); normalise to monthly INR,3637,337,9.27,Annual / 12,AUTO
+R05a,applications,Inconsistent units,Tenure stored in years or months; normalise to months,5200,801,15.4,Years x 12,AUTO
+R05b,applications,Implausible values,Tenure outside 12-360 months,5200,0,0.0,Flagged,FLAG
+R06,applications,Inconsistent units,"ROI as 8.75, '8.75%' or 0.0875; normalise to percentage points",5200,299,5.75,Stripped % / x100 for fractions,AUTO
+R07a,applications,Inconsistent formats,Mobile with +91 / spaces / leading 0; normalise to 10 digits,5200,1468,28.23,Stripped to 10 digits,AUTO
+R07b,applications,Invalid values,Mobile not a valid 10-digit Indian number,5200,124,2.38,Nulled,FLAG
+R07c,applications,Missing values,PAN missing,5200,148,2.85,Flagged; KYC re-capture,FLAG
+R07d,applications,Invalid values,PAN fails format AAAAA9999A,5200,0,0.0,Flagged,FLAG
+R07e,applications,Missing values,Applicant name missing,5200,35,0.67,Flagged,FLAG
+R08a,applications,Coded values,Bureau score -1 / 0 = no history (NTC); separate status from score,5200,575,11.06,"cibil_status = NTC, score null",AUTO
+R08b,applications,Invalid values,Bureau score outside 300-900 (e.g. 9999),5200,67,1.29,Nulled; cibil_status = Invalid,FLAG
+R09a,applications,Missing co-applicant link,"Form says no co-applicant, but co-applicant name / income were captured",1960,47,2.4,Relationship repaired: co_applicant_present set to Y; Co-applicant KYC added to checklist (R09b),AUTO
+R09,applications,Missing co-applicant record,Co-applicant flagged present but income missing,1724,93,5.39,Not imputed; income treated as 0 (conservative) until captured; flagged,FLAG
+R10a,applications,OCR vs form mismatch,Income: OCR ~12x or 1/12 of form value (annual/monthly confusion),3637,153,4.21,Auto-resolved; form value retained,AUTO
+R10b,applications,OCR vs form mismatch,Income: OCR within 10-25% of form value,3637,114,3.13,Conservative: lower of form/OCR used,AUTO
+R10c,applications,OCR vs form mismatch,"Income: >25% mismatch resolved using BSA average credits (candidate closest to BSA, within 25%)",3637,208,5.72,BSA-corroborated value used,AUTO
+R10d,applications,OCR vs form mismatch,"Income: >25% mismatch, no BSA to arbitrate",3637,51,1.4,Lower of form/OCR used; sent to manual review,FLAG
+R10e,applications,OCR vs form mismatch,"PAN: OCR differs only by confusable character (O/0, I/1, S/5, B/8)",250,223,89.2,Form PAN trusted (if format-valid); OCR typo logged,AUTO
+R10f,applications,OCR vs form mismatch,PAN: OCR and form differ beyond OCR confusion,250,27,10.8,Flagged for manual KYC,FLAG
+R10g,applications,OCR vs form mismatch,Name: fuzzy similarity form vs OCR < 0.80,5200,389,7.48,Flagged for manual KYC,FLAG
+R11a,applications,Attribution gap,Channel says DSA/Fintech but partner_id missing (commission leakage risk),3328,45,1.35,channel_clean = Unattributed; flagged,FLAG
+R11b,applications,Attribution conflict,Channel = Direct Digital but a partner_id is tagged,1322,20,1.51,Channel re-derived from partner master,AUTO
+R12a,applications,Duplicate leads,"Same PAN (or mobile+DOB when PAN missing), same product, within 90 days of the first lead",5200,198,3.81,Earliest lead = master; later leads marked is_duplicate & excluded from funnel/commission,EXCLUDE
+R12b,applications,Channel conflict,Duplicate lead submitted via a different partner than the master lead,198,108,54.55,Flagged; commission goes to master lead's partner only,FLAG
+R13a,applications,Impossible values,Computed LTV missing / <=0 / >100%,3637,1,0.03,Flagged,FLAG
+R13b,applications,Form vs computed mismatch,Declared LTV differs from loan/property value by >3 pts,3637,220,6.05,Computed LTV is the system of record,AUTO
+R13c,applications,Inconsistent values,CF: loan + promoter equity exceeds project cost by >2%,1563,0,0.0,Flagged,FLAG
+R13d,applications,Missing values,CF: RERA status 'Registered' but registration number missing,1073,50,4.66,rera_verified = False (lenders requiring RERA will reject until number captured),FLAG
+R14,applications,Missing integration data,Bank Statement Analyzer failed / not initiated (income cannot be corroborated),3637,557,15.31,Flagged; fallback to manual statement upload,FLAG
+R18,applications,Statistical outliers,"Isolation Forest (300 trees, 2% contamination, fixed seed) per product on income, loan, LTV, FOIR, bureau, tenure, OCR ratio (housing) / cost, LTC, equity, DSCR, cover (CF)",5002,100,2.0,Flagged for review; values unchanged; not counted as a major error,FLAG
+R15,dsa_partners,Inconsistent formats,Commission stored as '0.60%' text vs 0.60 number; onboarding_date mixed formats,20,4,20.0,Converted to numeric percentage points; ISO dates,AUTO
+R09b,document_checklist,Checklist completeness,Co-applicant KYC missing from the checklist because the co-applicant link was lost,5200,47,0.9,Required 'Co-applicant KYC' row added with status Pending (blocking gap),AUTO
+R16a,document_checklist,Document gaps,Required document Pending / Rejected / Expired (blocks credit processing),29287,1861,6.35,Flagged as blocking gap; drives funnel stall analysis,FLAG
+R16b,document_checklist,Low OCR/IDP confidence,Received document with IDP confidence < 0.80,28958,1166,4.03,Flagged for maker-checker,FLAG
+R17,cf_stage_plan,Inconsistent totals,Stage-wise disbursement plan does not sum to 100%,1563,140,8.96,Rescaled proportionally to 100%,AUTO
