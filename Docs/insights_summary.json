@@ -1,0 +1,196 @@
+{
+  "unique_leads": 5002,
+  "duplicates_removed": 198,
+  "status_counts": {
+    "Dropped": 3724,
+    "Disbursed": 1223,
+    "In Progress": 55
+  },
+  "overall_conversion_pct_of_decided": 24.7,
+  "conversion_by_product_pct": {
+    "Construction Finance": 8.3,
+    "Housing Loan": 31.8
+  },
+  "conversion_by_channel_pct": {
+    "Bank Referral": 26.5,
+    "DSA": 25.9,
+    "Direct Digital": 22.0,
+    "Fintech": 24.6,
+    "Unattributed": 19.5
+  },
+  "drops_by_stage": {
+    "Offer Generated": 1380,
+    "Sanctioned": 743,
+    "Application Submitted": 602,
+    "Bureau Pulled": 313,
+    "Documents Complete": 264,
+    "KYC Completed": 256,
+    "Disbursed": 166
+  },
+  "drops_by_reason_group_pct": {
+    "Eligibility (BRE)": 37.1,
+    "Customer / Journey": 33.1,
+    "Bureau": 8.4,
+    "Credit decision": 7.6,
+    "Document checklist": 7.1,
+    "KYC data quality": 3.9,
+    "Post-sanction": 2.8
+  },
+  "top_drop_reasons": {
+    "Applicant abandoned journey": 602,
+    "BRE: no eligible lender (CIBIL_BELOW_MIN)": 458,
+    "Customer declined reduced amount": 322,
+    "BRE: no eligible lender (BUREAU_DATA_INVALID)": 272,
+    "BRE: no eligible lender (RERA_NOT_ELIGIBLE)": 226,
+    "Bureau: no/thin file (NTC)": 197,
+    "Document gap (any)": 183,
+    "Valuation/legal failure": 169
+  },
+  "top_doc_gap_types": {
+    "Document gap: KYC - PAN": 29,
+    "Document gap: Property Documents": 28,
+    "Document gap: KYC - Aadhaar": 23,
+    "Document gap: Income Proof (Payslip/ITR)": 21,
+    "Document gap: Bank Statement (6M)": 19
+  },
+  "bre_no_offer_reasons": {
+    "CIBIL_BELOW_MIN": 458,
+    "BUREAU_DATA_INVALID": 272,
+    "RERA_NOT_ELIGIBLE": 226,
+    "APPROVALS_NOT_ELIGIBLE": 139,
+    "FOIR_EXCEEDED": 96,
+    "DSCR_BELOW_MIN": 58
+  },
+  "manual_review_share_pct": 18.7,
+  "tat_days_disbursed_clean_vs_manual": {
+    "no_manual_review": 12.5,
+    "manual_review": 15.3
+  },
+  "conv_pct_clean_vs_manual": {
+    "no_manual_review": 26.8,
+    "manual_review": 15.6
+  },
+  "rework_hours_total": 123456.0,
+  "partner_error_rate_range_pct": [
+    10.6,
+    34.8
+  ],
+  "partner_quality_band_counts": {
+    "C - High error": 11,
+    "B - Watch": 9
+  },
+  "band_C_partners": 11,
+  "band_C_share_of_leads_pct": 55.2,
+  "conversion_by_partner_band_pct_weighted": {
+    "B - Watch": 27.3,
+    "C - High error": 24.2
+  },
+  "tat_days_by_partner_band": {
+    "B - Watch": 12.4,
+    "C - High error": 13.4
+  },
+  "manual_review_rate_by_partner_band_pct": {
+    "B - Watch": 14.4,
+    "C - High error": 25.5
+  },
+  "duplicate_channel_conflicts": 108,
+  "unattributed_leads": 41,
+  "unattributed_commission_at_risk_inr": 143622.0,
+  "total_commission_earned_lakh": 404.4,
+  "total_disbursed_cr": 1175.9,
+  "lender_routing_share_housing": {
+    "Evergreen Commercial Credit": 42.7,
+    "Aarohan Bank": 13.4,
+    "Crestline Housing Finance": 13.3,
+    "Dakshin Capital": 12.8,
+    "Bharat Urban Finance": 11.6,
+    "Finbridge Lending": 6.1
+  },
+  "scenario_doc_gap_30pct_recovery": {
+    "doc_gap_drops": 264,
+    "extra_disbursals": 28.0,
+    "downstream_conv_used": 0.348,
+    "avg_ticket_lakh": 96.1,
+    "extra_disbursed_cr": 26.5
+  },
+  "partner_risk_segments": {
+    "Low risk": 9,
+    "High risk": 6,
+    "Medium risk": 5
+  },
+  "segmentation_silhouette": 0.278,
+  "segment_profile": {
+    "High risk": {
+      "error_rate_pct": 28.5,
+      "doc_gap_rate_pct": 41.5,
+      "avg_rework_hours": 39.2,
+      "duplicate_rate_pct": 4.1,
+      "conversion_rate_pct": 26.4
+    },
+    "Low risk": {
+      "error_rate_pct": 15.9,
+      "doc_gap_rate_pct": 26.2,
+      "avg_rework_hours": 21.8,
+      "duplicate_rate_pct": 5.5,
+      "conversion_rate_pct": 26.1
+    },
+    "Medium risk": {
+      "error_rate_pct": 21.8,
+      "doc_gap_rate_pct": 36.5,
+      "avg_rework_hours": 27.9,
+      "duplicate_rate_pct": 9.0,
+      "conversion_rate_pct": 21.5
+    }
+  },
+  "statistical_tests": [
+    {
+      "test_id": "T1",
+      "question": "Does conversion differ between applications needing manual review and clean ones?",
+      "p_value": 1.39e-12,
+      "effect_size_name": "Cramer's V",
+      "effect_size": 0.101,
+      "detail": "Clean: 26.8%, Manual review: 15.6%"
+    },
+    {
+      "test_id": "T2",
+      "question": "Is turnaround time longer for disbursed applications that needed manual review?",
+      "p_value": 9.95e-22,
+      "effect_size_name": "Rank-biserial r",
+      "effect_size": 0.489,
+      "detail": "Median TAT days: manual review 14.8 vs clean 11.6"
+    },
+    {
+      "test_id": "T3",
+      "question": "Does conversion differ between sourcing channels?",
+      "p_value": 0.0489,
+      "effect_size_name": "Cramer's V",
+      "effect_size": 0.04,
+      "detail": "Bank Referral: 26.5%, DSA: 25.9%, Direct Digital: 22.0%, Fintech: 24.6%"
+    },
+    {
+      "test_id": "T4",
+      "question": "Does conversion differ between partner quality bands?",
+      "p_value": 0.0501,
+      "effect_size_name": "Cramer's V",
+      "effect_size": 0.035,
+      "detail": "B - Watch: 27.3%, C - High error: 24.2%"
+    },
+    {
+      "test_id": "T5",
+      "question": "Does rework time differ between partner risk segments?",
+      "p_value": 7.78e-36,
+      "effect_size_name": "Epsilon-squared",
+      "effect_size": 0.051,
+      "detail": "Mean rework hours: High risk: 39.3, Low risk: 21.2, Medium risk: 28.2"
+    },
+    {
+      "test_id": "T6",
+      "question": "Do partners with higher error rates convert less?",
+      "p_value": 0.582,
+      "effect_size_name": "Spearman rho",
+      "effect_size": -0.131,
+      "detail": "20 partners"
+    }
+  ],
+  "statistical_outliers_flagged": 100
+}

@@ -1,0 +1,9 @@
+check,correct,total,pct
+journey events: all events within 5 min of truth,29405,29413,99.97
+journey events: rows with injected D1-D3 defects repaired within 5 min,1216,1220,99.67
+journey events: missing stage events re-inserted (present after repair),50,50,100.0
+journey events: missing stage events inserted within 5 min of truth,46,50,92.0
+application status: corrupted statuses restored to truth,150,150,100.0
+application status: all statuses equal to truth after repair,5002,5002,100.0
+duplicate leads: recall (injected duplicates detected),198,200,99.0
+duplicate leads: precision (detected that are truly duplicates),198,198,100.0
