@@ -1,0 +1,7 @@
+lender_id,lender_name,lender_type,supports_housing,supports_construction_finance,policy_note,source_type,created_at
+L001,Aarohan Bank,Bank,true,true,Illustrative synthetic policy; not the policy of any real institution. See bre_policy_config.,SYNTHETIC,2026-12-10 00:00:00
+L002,Bharat Urban Finance,NBFC,true,true,Illustrative synthetic policy; not the policy of any real institution. See bre_policy_config.,SYNTHETIC,2026-12-10 00:00:00
+L003,Crestline Housing Finance,HFC,true,false,Illustrative synthetic policy; not the policy of any real institution. See bre_policy_config.,SYNTHETIC,2026-12-10 00:00:00
+L004,Dakshin Capital,NBFC,true,true,Illustrative synthetic policy; not the policy of any real institution. See bre_policy_config.,SYNTHETIC,2026-12-10 00:00:00
+L005,Evergreen Commercial Credit,Bank,true,true,Illustrative synthetic policy; not the policy of any real institution. See bre_policy_config.,SYNTHETIC,2026-12-10 00:00:00
+L006,Finbridge Lending,NBFC,true,true,Illustrative synthetic policy; not the policy of any real institution. See bre_policy_config.,SYNTHETIC,2026-12-10 00:00:00

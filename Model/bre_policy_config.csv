@@ -1,0 +1,146 @@
+policy_row_id,policy_id,lender_id,loan_type,rule_code,parameter_name,slab_min,slab_max,parameter_value,parameter_text,config_ref
+PR00001,POL_GLOBAL,,,LTV_SLAB,max_ltv,,3000000.0,0.9,,ltv_slabs[0]
+PR00002,POL_GLOBAL,,,LTV_SLAB,max_ltv,,7500000.0,0.8,,ltv_slabs[1]
+PR00003,POL_GLOBAL,,,LTV_SLAB,max_ltv,,,0.75,,ltv_slabs[2]
+PR00004,POL_GLOBAL,,,FOIR_SLAB,max_foir,,50000.0,0.5,,foir_slabs[0]
+PR00005,POL_GLOBAL,,,FOIR_SLAB,max_foir,,100000.0,0.55,,foir_slabs[1]
+PR00006,POL_GLOBAL,,,FOIR_SLAB,max_foir,,,0.6,,foir_slabs[2]
+PR00007,POL_GLOBAL,,,ROI_SPREAD_CIBIL,spread_pct,800.0,,0.35,,cibil_roi_spread_pct[0]
+PR00008,POL_GLOBAL,,,ROI_SPREAD_CIBIL,spread_pct,750.0,,0.6,,cibil_roi_spread_pct[1]
+PR00009,POL_GLOBAL,,,ROI_SPREAD_CIBIL,spread_pct,700.0,,0.9,,cibil_roi_spread_pct[2]
+PR00010,POL_GLOBAL,,,ROI_SPREAD_CIBIL,spread_pct,650.0,,1.25,,cibil_roi_spread_pct[3]
+PR00011,POL_GLOBAL,,,ROI_SPREAD_CIBIL,spread_pct,300.0,,1.75,,cibil_roi_spread_pct[4]
+PR00012,POL_GLOBAL,,,REQUIRE_VALID_PAN,require_valid_pan,,,,true,common.require_valid_pan
+PR00013,POL_GLOBAL,,,NTC_SPREAD_PCT,ntc_spread_pct,,,2.25,,common.ntc_spread_pct
+PR00014,POL_GLOBAL,,,SELF_EMPLOYED_ROI_PREMIUM_PCT,self_employed_roi_premium_pct,,,0.5,,common.self_employed_roi_premium_pct
+PR00015,POL_GLOBAL,,,BUREAU_HARD_FLOOR,bureau_hard_floor,,,550.0,,common.bureau_hard_floor
+PR00016,POL_GLOBAL,,,ROUTING_POLICY,routing_policy,,,,lowest_roi,meta.routing_policy
+PR00017,POL_GLOBAL,,,REFERENCE_ROI_PCT,reference_roi_pct,,,8.75,,meta.reference_roi_pct
+PR00018,POL_GLOBAL,,,MIN_FULFILMENT_RATIO,min_fulfilment_ratio,,,0.6,,meta.min_fulfilment_ratio
+PR00019,POL_L001_HL,L001,Housing Loan,MIN_CIBIL,min_cibil,,,700.0,,lenders.L001.housing.min_cibil
+PR00020,POL_L001_HL,L001,Housing Loan,ALLOW_NTC,allow_ntc,,,,false,lenders.L001.housing.allow_ntc
+PR00021,POL_L001_HL,L001,Housing Loan,MIN_HOUSEHOLD_INCOME,min_household_income,,,30000.0,,lenders.L001.housing.min_household_income
+PR00022,POL_L001_HL,L001,Housing Loan,MAX_AGE_AT_MATURITY,max_age_at_maturity,,,70.0,,lenders.L001.housing.max_age_at_maturity
+PR00023,POL_L001_HL,L001,Housing Loan,MAX_TENURE_MONTHS,max_tenure_months,,,360.0,,lenders.L001.housing.max_tenure_months
+PR00024,POL_L001_HL,L001,Housing Loan,BASE_ROI,base_roi,,,8.4,,lenders.L001.housing.base_roi
+PR00025,POL_L001_HL,L001,Housing Loan,LTV_DELTA,ltv_delta,,,0.0,,lenders.L001.housing.ltv_delta
+PR00026,POL_L001_HL,L001,Housing Loan,FOIR_DELTA,foir_delta,,,0.0,,lenders.L001.housing.foir_delta
+PR00027,POL_L001_HL,L001,Housing Loan,CO_INCOME_WEIGHT,co_income_weight,,,1.0,,lenders.L001.housing.co_income_weight
+PR00028,POL_L001_HL,L001,Housing Loan,SE_INCOME_HAIRCUT,se_income_haircut,,,0.85,,lenders.L001.housing.se_income_haircut
+PR00029,POL_L001_HL,L001,Housing Loan,PROCESSING_FEE_PCT,processing_fee_pct,,,0.5,,lenders.L001.housing.processing_fee_pct
+PR00030,POL_L001_CF,L001,Construction Finance,ENABLED,enabled,,,,true,lenders.L001.cf.enabled
+PR00031,POL_L001_CF,L001,Construction Finance,MIN_CIBIL,min_cibil,,,700.0,,lenders.L001.cf.min_cibil
+PR00032,POL_L001_CF,L001,Construction Finance,ALLOW_NTC,allow_ntc,,,,false,lenders.L001.cf.allow_ntc
+PR00033,POL_L001_CF,L001,Construction Finance,RERA_ALLOWED,rera_allowed,,,,Registered,lenders.L001.cf.rera_allowed
+PR00034,POL_L001_CF,L001,Construction Finance,APPROVALS_ALLOWED,approvals_allowed,,,,Approved,lenders.L001.cf.approvals_allowed
+PR00035,POL_L001_CF,L001,Construction Finance,MIN_DSCR,min_dscr,,,1.25,,lenders.L001.cf.min_dscr
+PR00036,POL_L001_CF,L001,Construction Finance,MIN_PROMOTER_EQUITY_PCT,min_promoter_equity_pct,,,0.25,,lenders.L001.cf.min_promoter_equity_pct
+PR00037,POL_L001_CF,L001,Construction Finance,MIN_COLLATERAL_COVER,min_collateral_cover,,,1.25,,lenders.L001.cf.min_collateral_cover
+PR00038,POL_L001_CF,L001,Construction Finance,MAX_TICKET_CR,max_ticket_cr,,,25.0,,lenders.L001.cf.max_ticket_cr
+PR00039,POL_L001_CF,L001,Construction Finance,MAX_LTC,max_ltc,,,0.7,,lenders.L001.cf.max_ltc
+PR00040,POL_L001_CF,L001,Construction Finance,MAX_TENURE_MONTHS,max_tenure_months,,,180.0,,lenders.L001.cf.max_tenure_months
+PR00041,POL_L001_CF,L001,Construction Finance,BASE_ROI,base_roi,,,10.25,,lenders.L001.cf.base_roi
+PR00042,POL_L002_HL,L002,Housing Loan,MIN_CIBIL,min_cibil,,,680.0,,lenders.L002.housing.min_cibil
+PR00043,POL_L002_HL,L002,Housing Loan,ALLOW_NTC,allow_ntc,,,,true,lenders.L002.housing.allow_ntc
+PR00044,POL_L002_HL,L002,Housing Loan,MIN_HOUSEHOLD_INCOME,min_household_income,,,25000.0,,lenders.L002.housing.min_household_income
+PR00045,POL_L002_HL,L002,Housing Loan,MAX_AGE_AT_MATURITY,max_age_at_maturity,,,70.0,,lenders.L002.housing.max_age_at_maturity
+PR00046,POL_L002_HL,L002,Housing Loan,MAX_TENURE_MONTHS,max_tenure_months,,,300.0,,lenders.L002.housing.max_tenure_months
+PR00047,POL_L002_HL,L002,Housing Loan,BASE_ROI,base_roi,,,9.1,,lenders.L002.housing.base_roi
+PR00048,POL_L002_HL,L002,Housing Loan,LTV_DELTA,ltv_delta,,,-0.02,,lenders.L002.housing.ltv_delta
+PR00049,POL_L002_HL,L002,Housing Loan,FOIR_DELTA,foir_delta,,,0.02,,lenders.L002.housing.foir_delta
+PR00050,POL_L002_HL,L002,Housing Loan,CO_INCOME_WEIGHT,co_income_weight,,,0.9,,lenders.L002.housing.co_income_weight
+PR00051,POL_L002_HL,L002,Housing Loan,SE_INCOME_HAIRCUT,se_income_haircut,,,0.8,,lenders.L002.housing.se_income_haircut
+PR00052,POL_L002_HL,L002,Housing Loan,PROCESSING_FEE_PCT,processing_fee_pct,,,0.75,,lenders.L002.housing.processing_fee_pct
+PR00053,POL_L002_CF,L002,Construction Finance,ENABLED,enabled,,,,true,lenders.L002.cf.enabled
+PR00054,POL_L002_CF,L002,Construction Finance,MIN_CIBIL,min_cibil,,,680.0,,lenders.L002.cf.min_cibil
+PR00055,POL_L002_CF,L002,Construction Finance,ALLOW_NTC,allow_ntc,,,,true,lenders.L002.cf.allow_ntc
+PR00056,POL_L002_CF,L002,Construction Finance,RERA_ALLOWED,rera_allowed,,,,Registered|Not Required,lenders.L002.cf.rera_allowed
+PR00057,POL_L002_CF,L002,Construction Finance,APPROVALS_ALLOWED,approvals_allowed,,,,Approved,lenders.L002.cf.approvals_allowed
+PR00058,POL_L002_CF,L002,Construction Finance,MIN_DSCR,min_dscr,,,1.2,,lenders.L002.cf.min_dscr
+PR00059,POL_L002_CF,L002,Construction Finance,MIN_PROMOTER_EQUITY_PCT,min_promoter_equity_pct,,,0.2,,lenders.L002.cf.min_promoter_equity_pct
+PR00060,POL_L002_CF,L002,Construction Finance,MIN_COLLATERAL_COVER,min_collateral_cover,,,1.2,,lenders.L002.cf.min_collateral_cover
+PR00061,POL_L002_CF,L002,Construction Finance,MAX_TICKET_CR,max_ticket_cr,,,30.0,,lenders.L002.cf.max_ticket_cr
+PR00062,POL_L002_CF,L002,Construction Finance,MAX_LTC,max_ltc,,,0.72,,lenders.L002.cf.max_ltc
+PR00063,POL_L002_CF,L002,Construction Finance,MAX_TENURE_MONTHS,max_tenure_months,,,180.0,,lenders.L002.cf.max_tenure_months
+PR00064,POL_L002_CF,L002,Construction Finance,BASE_ROI,base_roi,,,10.75,,lenders.L002.cf.base_roi
+PR00065,POL_L003_HL,L003,Housing Loan,MIN_CIBIL,min_cibil,,,720.0,,lenders.L003.housing.min_cibil
+PR00066,POL_L003_HL,L003,Housing Loan,ALLOW_NTC,allow_ntc,,,,false,lenders.L003.housing.allow_ntc
+PR00067,POL_L003_HL,L003,Housing Loan,MIN_HOUSEHOLD_INCOME,min_household_income,,,35000.0,,lenders.L003.housing.min_household_income
+PR00068,POL_L003_HL,L003,Housing Loan,MAX_AGE_AT_MATURITY,max_age_at_maturity,,,68.0,,lenders.L003.housing.max_age_at_maturity
+PR00069,POL_L003_HL,L003,Housing Loan,MAX_TENURE_MONTHS,max_tenure_months,,,360.0,,lenders.L003.housing.max_tenure_months
+PR00070,POL_L003_HL,L003,Housing Loan,BASE_ROI,base_roi,,,8.25,,lenders.L003.housing.base_roi
+PR00071,POL_L003_HL,L003,Housing Loan,LTV_DELTA,ltv_delta,,,0.02,,lenders.L003.housing.ltv_delta
+PR00072,POL_L003_HL,L003,Housing Loan,FOIR_DELTA,foir_delta,,,-0.02,,lenders.L003.housing.foir_delta
+PR00073,POL_L003_HL,L003,Housing Loan,CO_INCOME_WEIGHT,co_income_weight,,,1.0,,lenders.L003.housing.co_income_weight
+PR00074,POL_L003_HL,L003,Housing Loan,SE_INCOME_HAIRCUT,se_income_haircut,,,0.85,,lenders.L003.housing.se_income_haircut
+PR00075,POL_L003_HL,L003,Housing Loan,PROCESSING_FEE_PCT,processing_fee_pct,,,0.5,,lenders.L003.housing.processing_fee_pct
+PR00076,POL_L003_CF,L003,Construction Finance,ENABLED,enabled,,,,false,lenders.L003.cf.enabled
+PR00077,POL_L004_HL,L004,Housing Loan,MIN_CIBIL,min_cibil,,,650.0,,lenders.L004.housing.min_cibil
+PR00078,POL_L004_HL,L004,Housing Loan,ALLOW_NTC,allow_ntc,,,,true,lenders.L004.housing.allow_ntc
+PR00079,POL_L004_HL,L004,Housing Loan,MIN_HOUSEHOLD_INCOME,min_household_income,,,22000.0,,lenders.L004.housing.min_household_income
+PR00080,POL_L004_HL,L004,Housing Loan,MAX_AGE_AT_MATURITY,max_age_at_maturity,,,70.0,,lenders.L004.housing.max_age_at_maturity
+PR00081,POL_L004_HL,L004,Housing Loan,MAX_TENURE_MONTHS,max_tenure_months,,,300.0,,lenders.L004.housing.max_tenure_months
+PR00082,POL_L004_HL,L004,Housing Loan,BASE_ROI,base_roi,,,9.5,,lenders.L004.housing.base_roi
+PR00083,POL_L004_HL,L004,Housing Loan,LTV_DELTA,ltv_delta,,,-0.03,,lenders.L004.housing.ltv_delta
+PR00084,POL_L004_HL,L004,Housing Loan,FOIR_DELTA,foir_delta,,,0.03,,lenders.L004.housing.foir_delta
+PR00085,POL_L004_HL,L004,Housing Loan,CO_INCOME_WEIGHT,co_income_weight,,,0.8,,lenders.L004.housing.co_income_weight
+PR00086,POL_L004_HL,L004,Housing Loan,SE_INCOME_HAIRCUT,se_income_haircut,,,0.75,,lenders.L004.housing.se_income_haircut
+PR00087,POL_L004_HL,L004,Housing Loan,PROCESSING_FEE_PCT,processing_fee_pct,,,1.0,,lenders.L004.housing.processing_fee_pct
+PR00088,POL_L004_CF,L004,Construction Finance,ENABLED,enabled,,,,true,lenders.L004.cf.enabled
+PR00089,POL_L004_CF,L004,Construction Finance,MIN_CIBIL,min_cibil,,,650.0,,lenders.L004.cf.min_cibil
+PR00090,POL_L004_CF,L004,Construction Finance,ALLOW_NTC,allow_ntc,,,,true,lenders.L004.cf.allow_ntc
+PR00091,POL_L004_CF,L004,Construction Finance,RERA_ALLOWED,rera_allowed,,,,Registered|Not Required,lenders.L004.cf.rera_allowed
+PR00092,POL_L004_CF,L004,Construction Finance,APPROVALS_ALLOWED,approvals_allowed,,,,Approved|In Progress,lenders.L004.cf.approvals_allowed
+PR00093,POL_L004_CF,L004,Construction Finance,MIN_DSCR,min_dscr,,,1.15,,lenders.L004.cf.min_dscr
+PR00094,POL_L004_CF,L004,Construction Finance,MIN_PROMOTER_EQUITY_PCT,min_promoter_equity_pct,,,0.2,,lenders.L004.cf.min_promoter_equity_pct
+PR00095,POL_L004_CF,L004,Construction Finance,MIN_COLLATERAL_COVER,min_collateral_cover,,,1.1,,lenders.L004.cf.min_collateral_cover
+PR00096,POL_L004_CF,L004,Construction Finance,MAX_TICKET_CR,max_ticket_cr,,,20.0,,lenders.L004.cf.max_ticket_cr
+PR00097,POL_L004_CF,L004,Construction Finance,MAX_LTC,max_ltc,,,0.75,,lenders.L004.cf.max_ltc
+PR00098,POL_L004_CF,L004,Construction Finance,MAX_TENURE_MONTHS,max_tenure_months,,,144.0,,lenders.L004.cf.max_tenure_months
+PR00099,POL_L004_CF,L004,Construction Finance,BASE_ROI,base_roi,,,11.25,,lenders.L004.cf.base_roi
+PR00100,POL_L005_HL,L005,Housing Loan,MIN_CIBIL,min_cibil,,,740.0,,lenders.L005.housing.min_cibil
+PR00101,POL_L005_HL,L005,Housing Loan,ALLOW_NTC,allow_ntc,,,,false,lenders.L005.housing.allow_ntc
+PR00102,POL_L005_HL,L005,Housing Loan,MIN_HOUSEHOLD_INCOME,min_household_income,,,40000.0,,lenders.L005.housing.min_household_income
+PR00103,POL_L005_HL,L005,Housing Loan,MAX_AGE_AT_MATURITY,max_age_at_maturity,,,65.0,,lenders.L005.housing.max_age_at_maturity
+PR00104,POL_L005_HL,L005,Housing Loan,MAX_TENURE_MONTHS,max_tenure_months,,,240.0,,lenders.L005.housing.max_tenure_months
+PR00105,POL_L005_HL,L005,Housing Loan,BASE_ROI,base_roi,,,8.15,,lenders.L005.housing.base_roi
+PR00106,POL_L005_HL,L005,Housing Loan,LTV_DELTA,ltv_delta,,,0.0,,lenders.L005.housing.ltv_delta
+PR00107,POL_L005_HL,L005,Housing Loan,FOIR_DELTA,foir_delta,,,-0.03,,lenders.L005.housing.foir_delta
+PR00108,POL_L005_HL,L005,Housing Loan,CO_INCOME_WEIGHT,co_income_weight,,,1.0,,lenders.L005.housing.co_income_weight
+PR00109,POL_L005_HL,L005,Housing Loan,SE_INCOME_HAIRCUT,se_income_haircut,,,0.9,,lenders.L005.housing.se_income_haircut
+PR00110,POL_L005_HL,L005,Housing Loan,PROCESSING_FEE_PCT,processing_fee_pct,,,0.4,,lenders.L005.housing.processing_fee_pct
+PR00111,POL_L005_CF,L005,Construction Finance,ENABLED,enabled,,,,true,lenders.L005.cf.enabled
+PR00112,POL_L005_CF,L005,Construction Finance,MIN_CIBIL,min_cibil,,,740.0,,lenders.L005.cf.min_cibil
+PR00113,POL_L005_CF,L005,Construction Finance,ALLOW_NTC,allow_ntc,,,,false,lenders.L005.cf.allow_ntc
+PR00114,POL_L005_CF,L005,Construction Finance,RERA_ALLOWED,rera_allowed,,,,Registered,lenders.L005.cf.rera_allowed
+PR00115,POL_L005_CF,L005,Construction Finance,APPROVALS_ALLOWED,approvals_allowed,,,,Approved,lenders.L005.cf.approvals_allowed
+PR00116,POL_L005_CF,L005,Construction Finance,MIN_DSCR,min_dscr,,,1.35,,lenders.L005.cf.min_dscr
+PR00117,POL_L005_CF,L005,Construction Finance,MIN_PROMOTER_EQUITY_PCT,min_promoter_equity_pct,,,0.3,,lenders.L005.cf.min_promoter_equity_pct
+PR00118,POL_L005_CF,L005,Construction Finance,MIN_COLLATERAL_COVER,min_collateral_cover,,,1.35,,lenders.L005.cf.min_collateral_cover
+PR00119,POL_L005_CF,L005,Construction Finance,MAX_TICKET_CR,max_ticket_cr,,,15.0,,lenders.L005.cf.max_ticket_cr
+PR00120,POL_L005_CF,L005,Construction Finance,MAX_LTC,max_ltc,,,0.65,,lenders.L005.cf.max_ltc
+PR00121,POL_L005_CF,L005,Construction Finance,MAX_TENURE_MONTHS,max_tenure_months,,,120.0,,lenders.L005.cf.max_tenure_months
+PR00122,POL_L005_CF,L005,Construction Finance,BASE_ROI,base_roi,,,9.9,,lenders.L005.cf.base_roi
+PR00123,POL_L006_HL,L006,Housing Loan,MIN_CIBIL,min_cibil,,,630.0,,lenders.L006.housing.min_cibil
+PR00124,POL_L006_HL,L006,Housing Loan,ALLOW_NTC,allow_ntc,,,,true,lenders.L006.housing.allow_ntc
+PR00125,POL_L006_HL,L006,Housing Loan,MIN_HOUSEHOLD_INCOME,min_household_income,,,20000.0,,lenders.L006.housing.min_household_income
+PR00126,POL_L006_HL,L006,Housing Loan,MAX_AGE_AT_MATURITY,max_age_at_maturity,,,70.0,,lenders.L006.housing.max_age_at_maturity
+PR00127,POL_L006_HL,L006,Housing Loan,MAX_TENURE_MONTHS,max_tenure_months,,,300.0,,lenders.L006.housing.max_tenure_months
+PR00128,POL_L006_HL,L006,Housing Loan,BASE_ROI,base_roi,,,10.1,,lenders.L006.housing.base_roi
+PR00129,POL_L006_HL,L006,Housing Loan,LTV_DELTA,ltv_delta,,,-0.04,,lenders.L006.housing.ltv_delta
+PR00130,POL_L006_HL,L006,Housing Loan,FOIR_DELTA,foir_delta,,,0.04,,lenders.L006.housing.foir_delta
+PR00131,POL_L006_HL,L006,Housing Loan,CO_INCOME_WEIGHT,co_income_weight,,,0.75,,lenders.L006.housing.co_income_weight
+PR00132,POL_L006_HL,L006,Housing Loan,SE_INCOME_HAIRCUT,se_income_haircut,,,0.75,,lenders.L006.housing.se_income_haircut
+PR00133,POL_L006_HL,L006,Housing Loan,PROCESSING_FEE_PCT,processing_fee_pct,,,1.25,,lenders.L006.housing.processing_fee_pct
+PR00134,POL_L006_CF,L006,Construction Finance,ENABLED,enabled,,,,true,lenders.L006.cf.enabled
+PR00135,POL_L006_CF,L006,Construction Finance,MIN_CIBIL,min_cibil,,,630.0,,lenders.L006.cf.min_cibil
+PR00136,POL_L006_CF,L006,Construction Finance,ALLOW_NTC,allow_ntc,,,,true,lenders.L006.cf.allow_ntc
+PR00137,POL_L006_CF,L006,Construction Finance,RERA_ALLOWED,rera_allowed,,,,Registered|Not Required|Not Applicable,lenders.L006.cf.rera_allowed
+PR00138,POL_L006_CF,L006,Construction Finance,APPROVALS_ALLOWED,approvals_allowed,,,,Approved|In Progress|Not Required,lenders.L006.cf.approvals_allowed
+PR00139,POL_L006_CF,L006,Construction Finance,MIN_DSCR,min_dscr,,,1.1,,lenders.L006.cf.min_dscr
+PR00140,POL_L006_CF,L006,Construction Finance,MIN_PROMOTER_EQUITY_PCT,min_promoter_equity_pct,,,0.15,,lenders.L006.cf.min_promoter_equity_pct
+PR00141,POL_L006_CF,L006,Construction Finance,MIN_COLLATERAL_COVER,min_collateral_cover,,,1.0,,lenders.L006.cf.min_collateral_cover
+PR00142,POL_L006_CF,L006,Construction Finance,MAX_TICKET_CR,max_ticket_cr,,,35.0,,lenders.L006.cf.max_ticket_cr
+PR00143,POL_L006_CF,L006,Construction Finance,MAX_LTC,max_ltc,,,0.78,,lenders.L006.cf.max_ltc
+PR00144,POL_L006_CF,L006,Construction Finance,MAX_TENURE_MONTHS,max_tenure_months,,,180.0,,lenders.L006.cf.max_tenure_months
+PR00145,POL_L006_CF,L006,Construction Finance,BASE_ROI,base_roi,,,11.75,,lenders.L006.cf.base_roi
