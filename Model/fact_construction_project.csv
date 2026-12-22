@@ -1,0 +1,1502 @@
+project_id,application_id,project_name,city,project_cost_inr,project_duration_months,project_type,current_stage,completion_pct
+PRJ000001,APP100006,Harmony Meadows,Mumbai,263328000.0,30,Residential,Land,2.5
+PRJ000002,APP100008,Royal Park,Hyderabad,809341930.0,37,Residential,Foundation,10.9
+PRJ000003,APP100009,Emerald Gardens,Pune,118801000.0,39,Residential,Land,7.2
+PRJ000004,APP100010,Green Meadows,Jaipur,783212000.0,46,Residential,Land,3.9
+PRJ000005,APP100014,Sunrise Square,Mumbai,215601000.0,32,Commercial,Land,5.7
+PRJ000006,APP100016,Silver Heights,Mumbai,508730000.0,32,Residential,Land,7.2
+PRJ000007,APP100022,Harmony Gardens,Pune,754671000.0,41,Residential,Land,5.6
+PRJ000008,APP100025,Heritage Enclave,Mumbai,227103000.0,31,Residential,Land,3.7
+PRJ000009,APP100026,Urban Square,Mumbai,805505000.0,35,Residential,Land,6.2
+PRJ000010,APP100029,Sunrise Park,Bengaluru,458406000.0,41,Residential,Land,6.5
+PRJ000011,APP100031,Green Greens,Pune,1618236000.0,29,Residential,Foundation,10.3
+PRJ000012,APP100032,Royal Greens,Delhi NCR,1460825000.0,28,Mixed Use,Land,3.0
+PRJ000013,APP100036,Heritage Greens,Ahmedabad,214102000.0,27,Residential,Land,0.7
+PRJ000014,APP100038,Green Meadows,Pune,393974000.0,40,Mixed Use,Foundation,12.5
+PRJ000015,APP100042,Lakeview Residency,Bengaluru,247255000.0,32,Residential,Land,1.0
+PRJ000016,APP100045,Skyline Square,Mumbai,285464000.0,48,Residential,Land,9.5
+PRJ000017,APP100046,Heritage Heights,Bengaluru,311016000.0,43,Mixed Use,Land,8.2
+PRJ000018,APP100048,Royal Plaza,Mumbai,344177453.75,35,Residential,Foundation,14.6
+PRJ000019,APP100049,Orchid Enclave,Ahmedabad,843445000.0,32,Residential,Land,2.8
+PRJ000020,APP100052,Heritage Towers,Delhi NCR,133384350.0,36,Residential,Foundation,13.3
+PRJ000021,APP100053,Green Heights,Ahmedabad,545267000.0,30,Commercial,Land,2.0
+PRJ000022,APP100055,Royal Greens,Bengaluru,489103000.0,32,Mixed Use,Land,2.6
+PRJ000023,APP100057,Royal Greens,Hyderabad,86282000.0,36,Residential,Structure,73.0
+PRJ000024,APP100060,Harmony Residency,Pune,1633779120.0,44,Residential,Land,2.5
+PRJ000025,APP100062,Sunrise Park,Chennai,255018000.0,45,Residential,Land,8.8
+PRJ000026,APP100067,Royal Heights,Hyderabad,1051797000.0,32,Residential,Foundation,10.1
+PRJ000027,APP100073,Sunrise Square,Ahmedabad,628768000.0,45,Residential,Land,1.9
+PRJ000028,APP100077,Skyline Gardens,Nagpur,856782060.0,32,Residential,Foundation,11.9
+PRJ000029,APP100082,Silver Square,Bengaluru,313838000.0,26,Commercial,Land,6.3
+PRJ000030,APP100085,Silver Residency,Bengaluru,170856000.0,35,Residential,Foundation,14.5
+PRJ000031,APP100088,Orchid Park,Mumbai,382688000.0,32,Residential,Land,0.2
+PRJ000032,APP100090,Green Park,Pune,1539000000.0,41,Residential,Land,1.2
+PRJ000033,APP100097,Silver Greens,Pune,220769000.0,43,Residential,Land,9.3
+PRJ000034,APP100103,Harmony Enclave,Mumbai,662685370.0,35,Residential,Land,3.9
+PRJ000035,APP100110,Green Towers,Ahmedabad,222759000.0,24,Mixed Use,Land,6.0
+PRJ000036,APP100112,Silver Gardens,Nagpur,251609000.0,48,Residential,Structure,60.6
+PRJ000037,APP100114,Harmony Square,Chennai,186707000.0,40,Residential,Land,5.2
+PRJ000038,APP100122,Skyline Park,Hyderabad,387766000.0,35,Residential,Land,0.8
+PRJ000039,APP100125,Skyline Enclave,Ahmedabad,729458000.0,37,Residential,Structure,61.4
+PRJ000040,APP100128,Orchid Square,Mumbai,1059150000.0,47,Mixed Use,Land,8.3
+PRJ000041,APP100129,Sunrise Square,Pune,713602000.0,32,Residential,Foundation,11.6
+PRJ000042,APP100136,Orchid Gardens,Pune,915562000.0,45,Mixed Use,Foundation,11.4
+PRJ000043,APP100138,Royal Park,Bengaluru,277445000.0,32,Residential,Land,7.1
+PRJ000044,APP100139,Maple Meadows,Chennai,853593000.0,42,Residential,Land,3.6
+PRJ000045,APP100143,Maple Towers,Pune,340970000.0,32,Commercial,Land,1.9
+PRJ000046,APP100145,Harmony Towers,Nagpur,331495000.0,31,Commercial,Finishing,75.5
+PRJ000047,APP100149,Emerald Park,Hyderabad,167414000.0,37,Residential,Land,3.0
+PRJ000048,APP100150,Green Plaza,Chennai,374904000.0,43,Residential,Foundation,13.6
+PRJ000049,APP100160,Sunrise Meadows,Nashik,503129000.0,36,Mixed Use,Land,6.1
+PRJ000050,APP100162,Emerald Square,Pune,155116000.0,28,Residential,Land,1.8
+PRJ000051,APP100163,Silver Gardens,Mumbai,317545000.0,31,Residential,Land,9.6
+PRJ000052,APP100164,Urban Greens,Mumbai,419191000.0,42,Residential,Land,6.9
+PRJ000053,APP100171,Skyline Heights,Bengaluru,1227111000.0,39,Residential,Land,0.4
+PRJ000054,APP100172,Urban Square,Pune,100035000.0,41,Residential,Foundation,14.7
+PRJ000055,APP100174,Orchid Greens,Delhi NCR,195471690.0,39,Residential,Foundation,14.2
+PRJ000056,APP100178,Royal Plaza,Pune,438587000.0,47,Residential,Land,3.9
+PRJ000057,APP100189,Heritage Enclave,Delhi NCR,450908000.0,47,Mixed Use,Foundation,12.5
+PRJ000058,APP100195,Orchid Enclave,Hyderabad,223122000.0,42,Residential,Structure,59.4
+PRJ000059,APP100196,Silver Greens,Pune,402775000.0,46,Residential,Foundation,10.1
+PRJ000060,APP100203,Harmony Plaza,Hyderabad,640577000.0,41,Residential,Land,9.8
+PRJ000061,APP100208,Silver Towers,Bengaluru,980699000.0,47,Residential,Foundation,11.0
+PRJ000062,APP100219,Orchid Greens,Nashik,189821000.0,48,Residential,Structure,52.2
+PRJ000063,APP100220,Green Residency,Hyderabad,653271000.0,34,Residential,Land,2.2
+PRJ000064,APP100221,Maple Heights,Pune,125680000.0,48,Residential,Structure,57.3
+PRJ000065,APP100226,Maple Heights,Bengaluru,256187000.0,47,Residential,Structure,53.4
+PRJ000066,APP100227,Silver Heights,Chennai,791663000.0,28,Residential,Land,6.6
+PRJ000067,APP100238,Skyline Heights,Hyderabad,307041000.0,45,Residential,Foundation,11.4
+PRJ000068,APP100243,Maple Towers,Pune,826754000.0,41,Residential,Foundation,10.3
+PRJ000069,APP100245,Maple Towers,Nashik,431478000.0,24,Residential,Foundation,14.8
+PRJ000070,APP100247,Orchid Plaza,Nagpur,259427000.0,25,Residential,Land,5.8
+PRJ000071,APP100249,Lakeview Greens,Bengaluru,329838000.0,24,Commercial,Land,9.5
+PRJ000072,APP100251,Lakeview Residency,Mumbai,147396000.0,25,Residential,Land,1.3
+PRJ000073,APP100252,Emerald Residency,Mumbai,304160290.0,27,Residential,Land,1.7
+PRJ000074,APP100253,Green Square,Ahmedabad,533484000.0,40,Mixed Use,Land,3.8
+PRJ000075,APP100257,Royal Square,Ahmedabad,547522000.0,39,Commercial,Land,4.2
+PRJ000076,APP100267,Maple Enclave,Pune,839441000.0,41,Residential,Land,6.7
+PRJ000077,APP100271,Maple Enclave,Chennai,349089000.0,39,Residential,Land,3.4
+PRJ000078,APP100273,Silver Park,Pune,483593229.83,36,Residential,Structure,74.4
+PRJ000079,APP100274,Orchid Enclave,Hyderabad,191206000.0,42,Commercial,Land,6.4
+PRJ000080,APP100276,Maple Park,Delhi NCR,624038000.0,32,Commercial,Land,5.7
+PRJ000081,APP100281,Skyline Heights,Mumbai,446712000.0,45,Residential,Foundation,13.5
+PRJ000082,APP100283,Orchid Residency,Pune,788239000.0,44,Residential,Foundation,11.9
+PRJ000083,APP100307,Emerald Residency,Nagpur,267514000.0,27,Residential,Foundation,11.6
+PRJ000084,APP100311,Harmony Gardens,Hyderabad,355877000.0,43,Residential,Foundation,13.7
+PRJ000085,APP100312,Lakeview Gardens,Jaipur,531288000.0,31,Residential,Foundation,11.0
+PRJ000086,APP100313,Royal Greens,Jaipur,197336000.0,38,Commercial,Land,4.6
+PRJ000087,APP100316,Silver Greens,Delhi NCR,183338000.0,38,Mixed Use,Foundation,14.4
+PRJ000088,APP100317,Maple Greens,Pune,100075000.0,46,Residential,Land,0.4
+PRJ000089,APP100318,Heritage Meadows,Hyderabad,833595000.0,36,Residential,Foundation,13.5
+PRJ000090,APP100321,Green Heights,Pune,237559000.0,34,Commercial,Land,6.3
+PRJ000091,APP100322,Emerald Greens,Mumbai,457739000.0,25,Residential,Land,5.1
+PRJ000092,APP100325,Emerald Plaza,Nagpur,372207000.0,24,Residential,Land,7.1
+PRJ000093,APP100327,Green Heights,Mumbai,1953832000.0,40,Commercial,Land,6.0
+PRJ000094,APP100337,Silver Heights,Hyderabad,768820000.0,28,Commercial,Foundation,12.9
+PRJ000095,APP100339,Harmony Residency,Mumbai,784619000.0,29,Residential,Foundation,12.1
+PRJ000096,APP100340,Royal Meadows,Pune,356348000.0,27,Residential,Foundation,11.2
+PRJ000097,APP100342,Emerald Park,Hyderabad,498555000.0,43,Mixed Use,Land,3.5
+PRJ000098,APP100347,Sunrise Enclave,Nagpur,585902000.0,32,Commercial,Land,6.6
+PRJ000099,APP100348,Silver Square,Bengaluru,355080000.0,32,Residential,Land,1.1
+PRJ000100,APP100355,Maple Greens,Delhi NCR,799134000.0,45,Mixed Use,Foundation,11.1
+PRJ000101,APP100356,Lakeview Residency,Ahmedabad,540876000.0,33,Residential,Land,0.6
+PRJ000102,APP100365,Emerald Meadows,Ahmedabad,280489000.0,25,Residential,Land,5.9
+PRJ000103,APP100368,Heritage Plaza,Jaipur,596116000.0,25,Residential,Land,2.3
+PRJ000104,APP100369,Maple Gardens,Delhi NCR,286903000.0,37,Residential,Foundation,12.8
+PRJ000105,APP100372,Emerald Enclave,Jaipur,1033445000.0,24,Residential,Foundation,13.8
+PRJ000106,APP100373,Orchid Gardens,Ahmedabad,472379000.0,38,Commercial,Land,4.3
+PRJ000107,APP100378,Lakeview Gardens,Mumbai,155402000.0,30,Residential,Foundation,13.1
+PRJ000108,APP100379,Heritage Park,Pune,391995000.0,40,Commercial,Land,2.7
+PRJ000109,APP100384,Maple Greens,Delhi NCR,1374588000.0,27,Residential,Foundation,10.7
+PRJ000110,APP100398,Harmony Square,Pune,161087000.0,36,Residential,Structure,62.0
+PRJ000111,APP100401,Silver Square,Pune,936364000.0,37,Residential,Land,6.7
+PRJ000112,APP100407,Lakeview Gardens,Chennai,483121000.0,27,Residential,Land,9.2
+PRJ000113,APP100413,Sunrise Towers,Nashik,558633000.0,39,Residential,Land,5.3
+PRJ000114,APP100415,Skyline Park,Delhi NCR,275398000.0,46,Residential,Land,3.0
+PRJ000115,APP100418,Lakeview Residency,Mumbai,458311310.0,40,Residential,Land,8.8
+PRJ000116,APP100423,Skyline Towers,Bengaluru,226096000.0,43,Commercial,Foundation,11.9
+PRJ000117,APP100426,Orchid Meadows,Mumbai,194869000.0,34,Residential,Foundation,14.9
+PRJ000118,APP100429,Royal Gardens,Bengaluru,1315231170.0,32,Residential,Land,4.8
+PRJ000119,APP100430,Emerald Greens,Mumbai,260382000.0,35,Commercial,Land,3.9
+PRJ000120,APP100436,Green Meadows,Ahmedabad,1945320000.0,36,Residential,Land,1.1
+PRJ000121,APP100437,Skyline Square,Delhi NCR,600054000.0,42,Commercial,Land,3.1
+PRJ000122,APP100439,Maple Enclave,Ahmedabad,183277000.0,42,Residential,Structure,49.8
+PRJ000123,APP100441,Sunrise Enclave,Pune,354391000.0,37,Residential,Land,3.7
+PRJ000124,APP100446,Royal Plaza,Pune,347248320.0,45,Residential,Foundation,10.9
+PRJ000125,APP100447,Harmony Square,Bengaluru,778852000.0,44,Residential,Land,1.7
+PRJ000126,APP100449,Green Heights,Delhi NCR,548953000.0,41,Commercial,Structure,60.3
+PRJ000127,APP100458,Lakeview Greens,Ahmedabad,729924000.0,38,Residential,Land,4.4
+PRJ000128,APP100465,Maple Gardens,Chennai,975973000.0,37,Commercial,Land,3.4
+PRJ000129,APP100473,Urban Plaza,Ahmedabad,316731000.0,43,Commercial,Land,7.3
+PRJ000130,APP100475,Green Residency,Pune,682052000.0,45,Commercial,Land,6.5
+PRJ000131,APP100479,Orchid Plaza,Ahmedabad,239858000.0,48,Residential,Land,6.7
+PRJ000132,APP100481,Sunrise Square,Mumbai,280371000.0,46,Commercial,Land,1.8
+PRJ000133,APP100482,Skyline Square,Ahmedabad,158756000.0,41,Residential,Land,8.5
+PRJ000134,APP100484,Maple Enclave,Chennai,693938000.0,48,Residential,Foundation,13.5
+PRJ000135,APP100489,Royal Plaza,Nagpur,355363000.0,32,Residential,Structure,65.7
+PRJ000136,APP100490,Maple Greens,Mumbai,545771000.0,44,Commercial,Land,1.2
+PRJ000137,APP100491,Maple Gardens,Nashik,430811000.0,47,Residential,Land,8.8
+PRJ000138,APP100493,Sunrise Meadows,Delhi NCR,201731270.0,48,Commercial,Land,4.8
+PRJ000139,APP100500,Green Meadows,Pune,381917664.79,34,Residential,Land,3.8
+PRJ000140,APP100505,Orchid Enclave,Mumbai,600401000.0,37,Residential,Foundation,14.8
+PRJ000141,APP100507,Silver Residency,Delhi NCR,186898000.0,44,Residential,Land,4.6
+PRJ000142,APP100512,Sunrise Towers,Nashik,1111318220.0,24,Commercial,Foundation,13.8
+PRJ000143,APP100514,Skyline Square,Mumbai,694958000.0,35,Commercial,Land,9.3
+PRJ000144,APP100515,Heritage Park,Chennai,80000000.0,28,Mixed Use,Land,0.5
+PRJ000145,APP100517,Silver Plaza,Ahmedabad,575601000.0,41,Residential,Land,4.0
+PRJ000146,APP100519,Skyline Residency,Chennai,336515579.96,44,Residential,Land,1.1
+PRJ000147,APP100520,Sunrise Meadows,Pune,742545000.0,45,Residential,Land,8.1
+PRJ000148,APP100525,Lakeview Residency,Mumbai,346725000.0,37,Residential,Foundation,13.6
+PRJ000149,APP100529,Sunrise Square,Bengaluru,1019852000.0,27,Residential,Land,0.8
+PRJ000150,APP100532,Harmony Meadows,Bengaluru,150740000.0,45,Residential,Land,0.4
+PRJ000151,APP100538,Harmony Meadows,Delhi NCR,434650000.0,34,Residential,Structure,61.0
+PRJ000152,APP100542,Green Heights,Mumbai,173097362.61,24,Residential,Land,4.1
+PRJ000153,APP100549,Heritage Park,Pune,681926000.0,36,Commercial,Land,2.5
+PRJ000154,APP100550,Emerald Plaza,Chennai,252409000.0,37,Residential,Foundation,14.5
+PRJ000155,APP100551,Maple Residency,Mumbai,303917000.0,26,Commercial,Foundation,11.6
+PRJ000156,APP100556,Emerald Enclave,Jaipur,355462000.0,41,Residential,Structure,63.9
+PRJ000157,APP100561,Emerald Park,Pune,684898000.0,32,Mixed Use,Structure,72.7
+PRJ000158,APP100564,Harmony Greens,Jaipur,898031000.0,46,Residential,Foundation,12.3
+PRJ000159,APP100566,Silver Meadows,Chennai,704196000.0,45,Residential,Foundation,10.6
+PRJ000160,APP100571,Maple Heights,Mumbai,397259000.0,24,Mixed Use,Land,4.4
+PRJ000161,APP100574,Heritage Park,Mumbai,230995000.0,42,Residential,Land,9.8
+PRJ000162,APP100576,Royal Park,Bengaluru,790374000.0,35,Commercial,Land,4.3
+PRJ000163,APP100584,Harmony Meadows,Pune,306464000.0,26,Residential,Finishing,85.7
+PRJ000164,APP100586,Silver Plaza,Delhi NCR,834828000.0,47,Residential,Foundation,12.3
+PRJ000165,APP100595,Harmony Park,Pune,99449000.0,36,Residential,Land,3.3
+PRJ000166,APP100607,Skyline Gardens,Mumbai,444879000.0,28,Residential,Land,2.6
+PRJ000167,APP100610,Emerald Gardens,Chennai,541519000.0,27,Residential,Foundation,12.8
+PRJ000168,APP100612,Urban Heights,Pune,258296820.0,30,Residential,Land,6.9
+PRJ000169,APP100614,Lakeview Plaza,Bengaluru,1941904000.0,31,Residential,Land,2.6
+PRJ000170,APP100618,Heritage Plaza,Mumbai,237715000.0,37,Commercial,Land,4.8
+PRJ000171,APP100620,Skyline Residency,Mumbai,196378000.0,28,Residential,Land,4.2
+PRJ000172,APP100625,Orchid Park,Delhi NCR,516542000.0,37,Residential,Foundation,13.4
+PRJ000173,APP100633,Orchid Gardens,Hyderabad,1159428000.0,33,Mixed Use,Land,7.1
+PRJ000174,APP100634,Green Meadows,Chennai,551996000.0,41,Residential,Foundation,13.8
+PRJ000175,APP100635,Emerald Gardens,Pune,329508000.0,25,Residential,Land,7.1
+PRJ000176,APP100643,Heritage Residency,Jaipur,965333000.0,36,Residential,Foundation,14.1
+PRJ000177,APP100661,Sunrise Meadows,Mumbai,124703000.0,27,Residential,Foundation,13.7
+PRJ000178,APP100662,Skyline Meadows,Hyderabad,339566000.0,48,Residential,Land,8.5
+PRJ000179,APP100663,Sunrise Square,Jaipur,168415000.0,29,Residential,Foundation,11.8
+PRJ000180,APP100665,Orchid Gardens,Hyderabad,514042000.0,42,Commercial,Land,4.3
+PRJ000181,APP100668,Lakeview Heights,Delhi NCR,2698817000.0,48,Residential,Land,1.7
+PRJ000182,APP100673,Royal Towers,Pune,1308761000.0,28,Commercial,Land,9.1
+PRJ000183,APP100674,Orchid Meadows,Delhi NCR,461036000.0,36,Mixed Use,Land,0.8
+PRJ000184,APP100677,Harmony Meadows,Hyderabad,418640190.0,47,Residential,Land,7.0
+PRJ000185,APP100678,Lakeview Park,Pune,265786000.0,44,Residential,Land,9.3
+PRJ000186,APP100681,Emerald Greens,Chennai,825747000.0,26,Mixed Use,Foundation,11.5
+PRJ000187,APP100687,Green Plaza,Nagpur,1189429000.0,34,Residential,Foundation,13.4
+PRJ000188,APP100688,Royal Plaza,Mumbai,463099000.0,43,Residential,Structure,49.7
+PRJ000189,APP100690,Skyline Enclave,Mumbai,1067078000.0,45,Residential,Foundation,13.0
+PRJ000190,APP100692,Emerald Gardens,Chennai,228003000.0,29,Residential,Land,7.4
+PRJ000191,APP100695,Heritage Square,Mumbai,489642000.0,42,Commercial,Land,9.3
+PRJ000192,APP100696,Skyline Gardens,Delhi NCR,138928000.0,37,Residential,Land,6.9
+PRJ000193,APP100698,Orchid Heights,Ahmedabad,284445790.0,47,Commercial,Foundation,12.7
+PRJ000194,APP100700,Lakeview Residency,Delhi NCR,266193000.0,26,Residential,Finishing,81.6
+PRJ000195,APP100701,Heritage Park,Pune,144637000.0,24,Residential,Land,0.1
+PRJ000196,APP100704,Sunrise Park,Mumbai,156083000.0,40,Mixed Use,Structure,62.4
+PRJ000197,APP100708,Orchid Meadows,Pune,191740000.0,33,Mixed Use,Land,9.9
+PRJ000198,APP100710,Silver Residency,Pune,564819000.0,43,Residential,Structure,56.7
+PRJ000199,APP100712,Urban Gardens,Pune,791036000.0,47,Residential,Land,1.9
+PRJ000200,APP100716,Royal Greens,Chennai,243412000.0,39,Residential,Structure,53.3
+PRJ000201,APP100718,Green Heights,Hyderabad,344773000.0,37,Residential,Land,9.4
+PRJ000202,APP100720,Sunrise Square,Nagpur,591683000.0,28,Residential,Foundation,11.2
+PRJ000203,APP100722,Silver Towers,Jaipur,256286000.0,30,Residential,Finishing,75.7
+PRJ000204,APP100726,Royal Towers,Chennai,748528000.0,43,Residential,Land,8.9
+PRJ000205,APP100728,Royal Enclave,Pune,453960000.0,29,Residential,Land,9.8
+PRJ000206,APP100730,Heritage Residency,Nashik,484277000.0,38,Residential,Land,2.2
+PRJ000207,APP100731,Lakeview Park,Hyderabad,251231000.0,33,Residential,Land,6.8
+PRJ000208,APP100732,Emerald Heights,Bengaluru,135056000.0,41,Residential,Land,4.9
+PRJ000209,APP100735,Emerald Enclave,Chennai,261267000.0,28,Residential,Finishing,81.8
+PRJ000210,APP100736,Harmony Square,Pune,495768000.0,48,Residential,Structure,49.4
+PRJ000211,APP100742,Harmony Greens,Mumbai,399815000.0,29,Commercial,Foundation,10.8
+PRJ000212,APP100747,Harmony Gardens,Bengaluru,315979000.0,33,Residential,Foundation,10.4
+PRJ000213,APP100751,Orchid Residency,Bengaluru,976673000.0,29,Residential,Foundation,13.6
+PRJ000214,APP100755,Orchid Greens,Chennai,296860000.0,35,Residential,Structure,66.9
+PRJ000215,APP100762,Green Plaza,Pune,551142000.0,47,Residential,Land,0.8
+PRJ000216,APP100770,Harmony Heights,Nashik,263695000.0,27,Residential,Land,10.0
+PRJ000217,APP100771,Harmony Plaza,Pune,351883000.0,45,Residential,Land,5.6
+PRJ000218,APP100774,Maple Square,Pune,342438000.0,43,Residential,Land,1.5
+PRJ000219,APP100778,Urban Gardens,Hyderabad,398613000.0,36,Residential,Land,7.2
+PRJ000220,APP100788,Urban Meadows,Mumbai,367032000.0,38,Residential,Foundation,12.6
+PRJ000221,APP100792,Silver Residency,Chennai,389501000.0,40,Commercial,Foundation,11.9
+PRJ000222,APP100793,Orchid Square,Bengaluru,776139000.0,33,Residential,Land,1.6
+PRJ000223,APP100794,Maple Greens,Nagpur,559474000.0,29,Commercial,Land,3.0
+PRJ000224,APP100805,Emerald Heights,Jaipur,377852000.0,37,Residential,Foundation,10.4
+PRJ000225,APP100808,Orchid Gardens,Nagpur,323168000.0,40,Residential,Foundation,14.5
+PRJ000226,APP100817,Skyline Square,Pune,122338000.0,46,Mixed Use,Structure,42.5
+PRJ000227,APP100819,Urban Plaza,Bengaluru,158041000.0,32,Residential,Land,1.3
+PRJ000228,APP100824,Silver Heights,Mumbai,281147000.0,36,Residential,Foundation,10.4
+PRJ000229,APP100826,Maple Meadows,Nashik,165990000.0,27,Commercial,Land,9.2
+PRJ000230,APP100829,Sunrise Residency,Pune,203648000.0,34,Commercial,Foundation,12.2
+PRJ000231,APP100830,Skyline Meadows,Nashik,957155000.0,36,Residential,Land,3.0
+PRJ000232,APP100832,Urban Plaza,Bengaluru,1140745000.0,29,Residential,Land,7.4
+PRJ000233,APP100841,Orchid Residency,Nashik,609654000.0,24,Residential,Foundation,12.0
+PRJ000234,APP100843,Sunrise Meadows,Mumbai,639633000.0,39,Residential,Land,5.7
+PRJ000235,APP100844,Lakeview Greens,Hyderabad,473299000.0,36,Mixed Use,Land,6.0
+PRJ000236,APP100847,Urban Park,Nagpur,463945000.0,40,Residential,Land,0.5
+PRJ000237,APP100850,Maple Plaza,Pune,616639000.0,40,Residential,Foundation,12.0
+PRJ000238,APP100852,Maple Residency,Ahmedabad,251328240.0,36,Commercial,Land,6.7
+PRJ000239,APP100854,Silver Heights,Hyderabad,174098690.0,28,Mixed Use,Land,5.7
+PRJ000240,APP100855,Sunrise Towers,Nashik,241475000.0,31,Residential,Land,9.8
+PRJ000241,APP100873,Silver Enclave,Hyderabad,419037000.0,47,Residential,Foundation,12.8
+PRJ000242,APP100878,Sunrise Square,Bengaluru,456708000.0,26,Residential,Foundation,13.0
+PRJ000243,APP100880,Emerald Residency,Delhi NCR,233229330.0,37,Residential,Land,5.1
+PRJ000244,APP100882,Emerald Square,Chennai,226141740.0,29,Residential,Structure,74.0
+PRJ000245,APP100889,Sunrise Towers,Nashik,324163000.0,37,Residential,Land,5.8
+PRJ000246,APP100891,Skyline Plaza,Mumbai,181771000.0,47,Residential,Foundation,12.6
+PRJ000247,APP100902,Silver Gardens,Mumbai,710353330.0,35,Commercial,Foundation,11.9
+PRJ000248,APP100906,Maple Residency,Bengaluru,470924000.0,37,Residential,Structure,60.6
+PRJ000249,APP100907,Green Greens,Mumbai,478932000.0,32,Residential,Foundation,12.4
+PRJ000250,APP100915,Urban Enclave,Pune,236791000.0,33,Residential,Land,7.6
+PRJ000251,APP100918,Harmony Park,Bengaluru,477138000.0,46,Residential,Land,8.6
+PRJ000252,APP100920,Sunrise Gardens,Bengaluru,468016000.0,28,Mixed Use,Land,2.4
+PRJ000253,APP100923,Urban Greens,Ahmedabad,283573000.0,30,Residential,Foundation,10.6
+PRJ000254,APP100924,Urban Towers,Mumbai,397196000.0,33,Residential,Land,4.3
+PRJ000255,APP100925,Royal Plaza,Delhi NCR,283358000.0,42,Residential,Land,8.4
+PRJ000256,APP100926,Orchid Heights,Chennai,308741000.0,41,Mixed Use,Land,0.0
+PRJ000257,APP100930,Green Meadows,Jaipur,524214000.0,48,Commercial,Land,6.0
+PRJ000258,APP100937,Lakeview Residency,Bengaluru,511833000.0,47,Commercial,Land,9.2
+PRJ000259,APP100944,Lakeview Plaza,Bengaluru,131808000.0,30,Commercial,Land,9.5
+PRJ000260,APP100945,Skyline Heights,Ahmedabad,1420821000.0,32,Residential,Land,8.5
+PRJ000261,APP100951,Maple Towers,Mumbai,756352000.0,32,Residential,Land,3.8
+PRJ000262,APP100953,Orchid Meadows,Mumbai,1233658000.0,30,Mixed Use,Land,9.8
+PRJ000263,APP100959,Green Heights,Pune,322425820.0,33,Residential,Land,9.9
+PRJ000264,APP100961,Silver Plaza,Mumbai,424092277.56,46,Mixed Use,Land,8.8
+PRJ000265,APP100964,Orchid Park,Mumbai,546621740.0,48,Commercial,Structure,44.8
+PRJ000266,APP100968,Silver Gardens,Bengaluru,1002380000.0,28,Residential,Land,2.3
+PRJ000267,APP100971,Silver Enclave,Jaipur,364866000.0,42,Residential,Land,8.3
+PRJ000268,APP100974,Lakeview Residency,Delhi NCR,477109000.0,44,Residential,Land,0.8
+PRJ000269,APP100976,Emerald Residency,Mumbai,773342000.0,36,Residential,Foundation,13.7
+PRJ000270,APP100977,Green Enclave,Bengaluru,215848000.0,32,Residential,Land,5.3
+PRJ000271,APP100979,Sunrise Square,Hyderabad,108270000.0,28,Residential,Land,4.2
+PRJ000272,APP100981,Maple Greens,Bengaluru,454388000.0,25,Residential,Land,6.8
+PRJ000273,APP100982,Lakeview Towers,Hyderabad,379218000.0,35,Mixed Use,Land,1.6
+PRJ000274,APP100983,Lakeview Greens,Bengaluru,1468876000.0,25,Residential,Foundation,13.3
+PRJ000275,APP100985,Royal Square,Pune,1474879790.0,27,Residential,Foundation,14.7
+PRJ000276,APP100991,Heritage Residency,Bengaluru,543557000.0,34,Commercial,Foundation,12.3
+PRJ000277,APP100993,Sunrise Heights,Hyderabad,1804307000.0,47,Commercial,Land,8.6
+PRJ000278,APP100998,Emerald Heights,Hyderabad,358925000.0,31,Mixed Use,Foundation,14.1
+PRJ000279,APP100999,Lakeview Plaza,Bengaluru,886412490.0,46,Commercial,Land,5.0
+PRJ000280,APP101002,Maple Towers,Pune,379071000.0,39,Residential,Land,7.0
+PRJ000281,APP101004,Skyline Heights,Mumbai,509847000.0,33,Commercial,Land,2.6
+PRJ000282,APP101006,Urban Square,Hyderabad,118036000.0,48,Residential,Land,6.4
+PRJ000283,APP101007,Green Towers,Pune,806906000.0,35,Commercial,Foundation,13.9
+PRJ000284,APP101009,Silver Plaza,Mumbai,467036000.0,29,Residential,Land,10.0
+PRJ000285,APP101010,Skyline Square,Pune,297612000.0,43,Mixed Use,Land,8.2
+PRJ000286,APP101012,Orchid Greens,Mumbai,279243000.0,31,Mixed Use,Land,8.0
+PRJ000287,APP101014,Maple Square,Delhi NCR,685194000.0,44,Residential,Land,9.5
+PRJ000288,APP101015,Sunrise Park,Chennai,585692720.0,27,Mixed Use,Land,9.1
+PRJ000289,APP101016,Lakeview Enclave,Mumbai,539163000.0,37,Residential,Land,6.8
+PRJ000290,APP101018,Emerald Enclave,Nashik,318206000.0,42,Residential,Land,7.7
+PRJ000291,APP101019,Heritage Park,Hyderabad,338946000.0,25,Residential,Land,1.5
+PRJ000292,APP101023,Heritage Residency,Hyderabad,273141000.0,35,Residential,Land,6.7
+PRJ000293,APP101024,Urban Heights,Delhi NCR,1970579000.0,40,Residential,Foundation,10.1
+PRJ000294,APP101026,Royal Plaza,Mumbai,247695000.0,44,Mixed Use,Land,3.4
+PRJ000295,APP101033,Orchid Meadows,Mumbai,559367000.0,41,Residential,Land,4.2
+PRJ000296,APP101034,Sunrise Gardens,Ahmedabad,1027342000.0,37,Commercial,Foundation,12.1
+PRJ000297,APP101035,Harmony Meadows,Pune,113748000.0,31,Residential,Land,2.0
+PRJ000298,APP101037,Sunrise Park,Hyderabad,2520973588.84,35,Residential,Land,2.9
+PRJ000299,APP101039,Emerald Park,Ahmedabad,320440000.0,41,Residential,Structure,57.4
+PRJ000300,APP101044,Green Residency,Bengaluru,648717000.0,35,Residential,Land,1.8
+PRJ000301,APP101052,Green Park,Nagpur,196028880.0,42,Commercial,Land,4.5
+PRJ000302,APP101053,Maple Meadows,Delhi NCR,611147000.0,25,Residential,Foundation,13.7
+PRJ000303,APP101054,Harmony Gardens,Delhi NCR,167340000.0,28,Residential,Land,6.2
+PRJ000304,APP101056,Orchid Enclave,Bengaluru,613742000.0,35,Commercial,Foundation,12.3
+PRJ000305,APP101057,Orchid Greens,Jaipur,289342060.0,36,Residential,Foundation,11.5
+PRJ000306,APP101059,Orchid Enclave,Mumbai,223509000.0,42,Residential,Land,0.3
+PRJ000307,APP101072,Lakeview Greens,Nashik,237975000.0,36,Residential,Land,3.3
+PRJ000308,APP101073,Maple Plaza,Mumbai,544798000.0,29,Residential,Finishing,75.7
+PRJ000309,APP101077,Green Gardens,Hyderabad,548391000.0,31,Residential,Land,4.8
+PRJ000310,APP101079,Skyline Greens,Nashik,347758000.0,25,Commercial,Land,6.1
+PRJ000311,APP101091,Orchid Greens,Delhi NCR,279771000.0,33,Residential,Structure,68.4
+PRJ000312,APP101092,Emerald Towers,Pune,324849000.0,40,Commercial,Land,1.6
+PRJ000313,APP101093,Heritage Enclave,Mumbai,1673069000.0,46,Residential,Foundation,14.6
+PRJ000314,APP101098,Harmony Plaza,Bengaluru,204584000.0,48,Residential,Land,9.7
+PRJ000315,APP101099,Sunrise Park,Mumbai,700879000.0,31,Residential,Land,9.4
+PRJ000316,APP101100,Green Greens,Bengaluru,925504000.0,32,Residential,Land,0.0
+PRJ000317,APP101111,Green Square,Delhi NCR,452786000.0,25,Residential,Land,9.5
+PRJ000318,APP101115,Silver Meadows,Delhi NCR,763010000.0,31,Mixed Use,Foundation,12.3
+PRJ000319,APP101123,Skyline Park,Pune,100215000.0,34,Residential,Land,5.9
+PRJ000320,APP101124,Royal Meadows,Mumbai,538257000.0,37,Residential,Land,1.1
+PRJ000321,APP101125,Urban Gardens,Mumbai,418188000.0,42,Mixed Use,Land,2.0
+PRJ000322,APP101126,Orchid Towers,Chennai,319853000.0,48,Commercial,Land,1.2
+PRJ000323,APP101128,Lakeview Enclave,Pune,123919000.0,30,Mixed Use,Land,6.2
+PRJ000324,APP101129,Heritage Enclave,Chennai,351284600.0,29,Residential,Foundation,12.3
+PRJ000325,APP101132,Maple Residency,Bengaluru,308039000.0,31,Residential,Land,0.9
+PRJ000326,APP101139,Emerald Residency,Chennai,461289000.0,40,Residential,Land,6.1
+PRJ000327,APP101141,Emerald Greens,Hyderabad,1812604000.0,29,Residential,Land,6.0
+PRJ000328,APP101142,Green Plaza,Mumbai,348727000.0,31,Residential,Land,6.0
+PRJ000329,APP101145,Sunrise Residency,Jaipur,720158000.0,38,Mixed Use,Land,7.9
+PRJ000330,APP101147,Lakeview Meadows,Pune,272439000.0,24,Residential,Land,8.0
+PRJ000331,APP101148,Harmony Square,Bengaluru,619844000.0,24,Residential,Finishing,77.4
+PRJ000332,APP101154,Green Residency,Nashik,805902110.0,24,Mixed Use,Foundation,11.9
+PRJ000333,APP101156,Silver Heights,Mumbai,552619000.0,33,Residential,Land,7.8
+PRJ000334,APP101158,Green Plaza,Bengaluru,429155000.0,34,Residential,Land,5.3
+PRJ000335,APP101161,Sunrise Towers,Bengaluru,411397000.0,29,Residential,Foundation,14.5
+PRJ000336,APP101167,Skyline Plaza,Pune,268723000.0,29,Residential,Foundation,10.6
+PRJ000337,APP101169,Royal Gardens,Mumbai,2015203580.0,38,Residential,Land,2.4
+PRJ000338,APP101170,Silver Gardens,Delhi NCR,798225000.0,27,Mixed Use,Foundation,14.5
+PRJ000339,APP101177,Urban Gardens,Mumbai,430379000.0,27,Commercial,Land,8.7
+PRJ000340,APP101179,Sunrise Gardens,Delhi NCR,775808000.0,33,Residential,Land,5.1
+PRJ000341,APP101181,Orchid Towers,Pune,241402681.03,25,Residential,Structure,74.5
+PRJ000342,APP101182,Heritage Square,Hyderabad,206824000.0,47,Residential,Land,1.0
+PRJ000343,APP101185,Silver Enclave,Pune,482516000.0,47,Mixed Use,Land,3.7
+PRJ000344,APP101186,Skyline Greens,Nashik,299890000.0,45,Mixed Use,Land,4.3
+PRJ000345,APP101189,Harmony Towers,Delhi NCR,946993000.0,30,Residential,Land,5.2
+PRJ000346,APP101191,Green Residency,Bengaluru,1044537000.0,29,Residential,Foundation,14.8
+PRJ000347,APP101192,Royal Greens,Delhi NCR,436228754.02,42,Residential,Land,8.9
+PRJ000348,APP101194,Green Gardens,Delhi NCR,1081332000.0,25,Residential,Land,2.9
+PRJ000349,APP101197,Skyline Towers,Delhi NCR,197762000.0,45,Residential,Land,5.6
+PRJ000350,APP101200,Skyline Park,Delhi NCR,886583000.0,43,Residential,Land,6.5
+PRJ000351,APP101213,Skyline Towers,Delhi NCR,197762000.0,45,Residential,Land,1.2
+PRJ000352,APP101214,Harmony Park,Pune,1436918000.0,31,Residential,Land,7.0
+PRJ000353,APP101223,Orchid Square,Nashik,312092000.0,48,Residential,Land,7.6
+PRJ000354,APP101224,Heritage Towers,Delhi NCR,254747000.0,37,Residential,Foundation,13.6
+PRJ000355,APP101225,Emerald Square,Chennai,239894000.0,36,Residential,Land,6.5
+PRJ000356,APP101227,Heritage Enclave,Delhi NCR,1267662000.0,45,Mixed Use,Foundation,10.3
+PRJ000357,APP101234,Harmony Heights,Hyderabad,652252000.0,47,Residential,Foundation,10.2
+PRJ000358,APP101242,Maple Plaza,Ahmedabad,445742000.0,42,Commercial,Land,2.6
+PRJ000359,APP101243,Orchid Towers,Pune,229118000.0,36,Residential,Land,8.5
+PRJ000360,APP101244,Orchid Meadows,Pune,1194241000.0,37,Residential,Land,6.7
+PRJ000361,APP101246,Emerald Greens,Chennai,421023739.65,29,Commercial,Land,2.4
+PRJ000362,APP101247,Lakeview Square,Nagpur,1758498520.0,46,Residential,Land,0.4
+PRJ000363,APP101253,Maple Residency,Mumbai,201581000.0,30,Residential,Foundation,14.9
+PRJ000364,APP101255,Orchid Square,Mumbai,552761000.0,36,Residential,Structure,50.2
+PRJ000365,APP101257,Sunrise Heights,Bengaluru,148898000.0,27,Residential,Foundation,13.3
+PRJ000366,APP101264,Sunrise Park,Bengaluru,1109206000.0,28,Residential,Land,5.5
+PRJ000367,APP101275,Orchid Square,Bengaluru,552381000.0,33,Mixed Use,Structure,54.4
+PRJ000368,APP101279,Maple Square,Mumbai,224240000.0,29,Residential,Foundation,14.5
+PRJ000369,APP101283,Royal Gardens,Chennai,633768118.33,46,Residential,Structure,47.1
+PRJ000370,APP101295,Lakeview Meadows,Delhi NCR,431728000.0,45,Residential,Land,6.1
+PRJ000371,APP101305,Emerald Square,Delhi NCR,1023752000.0,39,Residential,Foundation,12.6
+PRJ000372,APP101308,Maple Enclave,Mumbai,554392000.0,32,Commercial,Foundation,10.6
+PRJ000373,APP101309,Heritage Park,Jaipur,498075000.0,46,Residential,Structure,44.0
+PRJ000374,APP101310,Urban Heights,Nashik,700459000.0,29,Commercial,Foundation,10.8
+PRJ000375,APP101317,Urban Towers,Ahmedabad,241913000.0,39,Mixed Use,Structure,54.4
+PRJ000376,APP101319,Sunrise Residency,Mumbai,286217000.0,44,Residential,Land,2.6
+PRJ000377,APP101320,Sunrise Gardens,Pune,326016980.0,47,Commercial,Foundation,10.7
+PRJ000378,APP101324,Urban Square,Mumbai,511565000.0,46,Commercial,Foundation,13.7
+PRJ000379,APP101325,Maple Towers,Ahmedabad,1726113000.0,29,Commercial,Foundation,10.3
+PRJ000380,APP101328,Maple Plaza,Pune,337238560.0,33,Residential,Foundation,12.0
+PRJ000381,APP101332,Royal Meadows,Bengaluru,277138000.0,47,Residential,Foundation,14.8
+PRJ000382,APP101333,Urban Heights,Pune,918997000.0,26,Residential,Foundation,11.9
+PRJ000383,APP101335,Orchid Park,Mumbai,611377000.0,36,Residential,Land,7.0
+PRJ000384,APP101345,Heritage Residency,Mumbai,245350000.0,33,Residential,Land,8.4
+PRJ000385,APP101348,Lakeview Heights,Hyderabad,445951000.0,26,Residential,Foundation,11.5
+PRJ000386,APP101351,Skyline Towers,Mumbai,361051000.0,31,Residential,Land,9.5
+PRJ000387,APP101356,Sunrise Enclave,Nashik,779948000.0,31,Residential,Land,1.1
+PRJ000388,APP101359,Skyline Towers,Chennai,259689000.0,37,Residential,Land,0.9
+PRJ000389,APP101363,Maple Meadows,Mumbai,338563000.0,45,Residential,Land,4.1
+PRJ000390,APP101369,Maple Residency,Pune,372248000.0,45,Residential,Foundation,12.3
+PRJ000391,APP101371,Maple Meadows,Hyderabad,257604000.0,31,Residential,Land,3.3
+PRJ000392,APP101372,Urban Park,Bengaluru,1245339000.0,47,Commercial,Land,4.8
+PRJ000393,APP101374,Emerald Meadows,Hyderabad,941402000.0,28,Residential,Foundation,12.3
+PRJ000394,APP101376,Orchid Gardens,Delhi NCR,467863000.0,45,Residential,Land,1.9
+PRJ000395,APP101387,Sunrise Towers,Bengaluru,614481000.0,48,Mixed Use,Land,4.2
+PRJ000396,APP101395,Emerald Residency,Delhi NCR,447695000.0,36,Mixed Use,Land,3.8
+PRJ000397,APP101396,Green Meadows,Bengaluru,137603000.0,47,Commercial,Land,0.7
+PRJ000398,APP101398,Maple Heights,Bengaluru,252815000.0,41,Residential,Foundation,11.1
+PRJ000399,APP101399,Urban Enclave,Bengaluru,510642000.0,43,Mixed Use,Land,4.8
+PRJ000400,APP101402,Skyline Park,Hyderabad,434622000.0,26,Mixed Use,Land,6.1
+PRJ000401,APP101404,Urban Enclave,Bengaluru,263925000.0,30,Residential,Structure,59.1
+PRJ000402,APP101407,Heritage Towers,Chennai,209534000.0,29,Residential,Land,1.0
+PRJ000403,APP101411,Orchid Meadows,Bengaluru,357523000.0,30,Commercial,Foundation,12.7
+PRJ000404,APP101427,Emerald Greens,Nashik,350851000.0,25,Residential,Land,2.0
+PRJ000405,APP101432,Royal Towers,Hyderabad,951264000.0,36,Mixed Use,Land,4.3
+PRJ000406,APP101435,Skyline Meadows,Hyderabad,172259150.0,25,Mixed Use,Finishing,77.5
+PRJ000407,APP101438,Green Square,Mumbai,396065000.0,39,Commercial,Land,5.2
+PRJ000408,APP101439,Heritage Towers,Nagpur,806644000.0,45,Commercial,Land,7.6
+PRJ000409,APP101444,Harmony Plaza,Nagpur,231211000.0,39,Residential,Land,5.0
+PRJ000410,APP101446,Skyline Residency,Chennai,255890000.0,46,Residential,Land,8.4
+PRJ000411,APP101449,Urban Heights,Mumbai,297303000.0,43,Mixed Use,Land,4.8
+PRJ000412,APP101458,Lakeview Enclave,Mumbai,1142058000.0,45,Residential,Land,6.8
+PRJ000413,APP101460,Sunrise Gardens,Mumbai,390785000.0,46,Mixed Use,Land,0.1
+PRJ000414,APP101461,Urban Gardens,Pune,241475000.0,45,Residential,Land,0.2
+PRJ000415,APP101467,Sunrise Meadows,Ahmedabad,469491000.0,34,Residential,Structure,57.2
+PRJ000416,APP101468,Heritage Park,Pune,572474000.0,24,Commercial,Foundation,12.3
+PRJ000417,APP101470,Sunrise Greens,Delhi NCR,911755000.0,24,Residential,Foundation,15.0
+PRJ000418,APP101474,Harmony Enclave,Mumbai,515544000.0,44,Residential,Foundation,12.0
+PRJ000419,APP101477,Silver Greens,Nagpur,561351000.0,27,Residential,Land,7.9
+PRJ000420,APP101483,Silver Greens,Jaipur,759307000.0,24,Mixed Use,Land,9.7
+PRJ000421,APP101485,Harmony Residency,Chennai,1818886000.0,36,Residential,Foundation,10.1
+PRJ000422,APP101487,Orchid Residency,Mumbai,294384000.0,26,Residential,Foundation,10.9
+PRJ000423,APP101488,Urban Residency,Hyderabad,1204488000.0,33,Residential,Foundation,14.9
+PRJ000424,APP101493,Silver Heights,Chennai,543893000.0,34,Residential,Structure,52.7
+PRJ000425,APP101497,Royal Park,Chennai,375146000.0,25,Residential,Land,6.7
+PRJ000426,APP101501,Skyline Meadows,Bengaluru,706818000.0,25,Residential,Foundation,11.7
+PRJ000427,APP101502,Orchid Residency,Chennai,147114000.0,35,Commercial,Land,3.2
+PRJ000428,APP101508,Harmony Gardens,Ahmedabad,178260000.0,34,Mixed Use,Land,1.4
+PRJ000429,APP101510,Lakeview Towers,Pune,314751000.0,44,Mixed Use,Foundation,13.5
+PRJ000430,APP101514,Urban Heights,Mumbai,403654000.0,46,Residential,Land,0.2
+PRJ000431,APP101521,Urban Enclave,Bengaluru,112451000.0,36,Residential,Foundation,13.4
+PRJ000432,APP101532,Sunrise Greens,Jaipur,295654000.0,43,Residential,Foundation,13.7
+PRJ000433,APP101541,Silver Park,Jaipur,255261000.0,25,Commercial,Land,2.5
+PRJ000434,APP101542,Silver Plaza,Pune,362481000.0,34,Residential,Foundation,11.3
+PRJ000435,APP101550,Emerald Enclave,Chennai,582446000.0,46,Residential,Land,4.3
+PRJ000436,APP101554,Emerald Plaza,Jaipur,567901000.0,39,Residential,Land,4.1
+PRJ000437,APP101556,Orchid Meadows,Mumbai,581520000.0,47,Commercial,Foundation,14.8
+PRJ000438,APP101557,Silver Enclave,Chennai,448483000.0,47,Residential,Foundation,13.3
+PRJ000439,APP101559,Green Park,Nashik,597190100.0,24,Residential,Finishing,77.9
+PRJ000440,APP101561,Urban Enclave,Nashik,286684000.0,34,Residential,Land,6.5
+PRJ000441,APP101567,Green Residency,Ahmedabad,271970000.0,38,Mixed Use,Structure,56.9
+PRJ000442,APP101568,Silver Park,Ahmedabad,446007000.0,30,Residential,Structure,61.7
+PRJ000443,APP101569,Sunrise Plaza,Pune,751400000.0,31,Residential,Structure,66.0
+PRJ000444,APP101573,Silver Meadows,Bengaluru,657315000.0,42,Residential,Foundation,10.8
+PRJ000445,APP101576,Sunrise Enclave,Chennai,866892000.0,47,Residential,Land,0.7
+PRJ000446,APP101577,Harmony Meadows,Pune,267756000.0,29,Residential,Foundation,12.0
+PRJ000447,APP101581,Harmony Square,Mumbai,281576000.0,44,Residential,Foundation,12.6
+PRJ000448,APP101587,Silver Enclave,Mumbai,163946000.0,26,Residential,Foundation,13.2
+PRJ000449,APP101588,Lakeview Towers,Bengaluru,264280000.0,26,Residential,Land,9.3
+PRJ000450,APP101590,Sunrise Greens,Delhi NCR,961283000.0,25,Residential,Land,0.6
+PRJ000451,APP101591,Harmony Heights,Mumbai,1019846000.0,48,Mixed Use,Foundation,13.0
+PRJ000452,APP101595,Orchid Greens,Chennai,1381635000.0,43,Commercial,Land,6.3
+PRJ000453,APP101597,Urban Greens,Chennai,762306000.0,35,Residential,Land,2.9
+PRJ000454,APP101598,Sunrise Heights,Delhi NCR,166781000.0,41,Residential,Land,3.1
+PRJ000455,APP101605,Sunrise Heights,Pune,370173000.0,38,Residential,Land,3.0
+PRJ000456,APP101607,Silver Square,Mumbai,346431580.0,42,Commercial,Foundation,12.2
+PRJ000457,APP101608,Silver Gardens,Delhi NCR,165033000.0,27,Residential,Land,1.1
+PRJ000458,APP101614,Green Residency,Chennai,1047453000.0,38,Residential,Foundation,13.8
+PRJ000459,APP101626,Maple Enclave,Bengaluru,561017000.0,28,Residential,Land,0.3
+PRJ000460,APP101627,Sunrise Heights,Bengaluru,513634000.0,45,Mixed Use,Structure,45.9
+PRJ000461,APP101629,Lakeview Enclave,Delhi NCR,213720000.0,37,Residential,Land,3.5
+PRJ000462,APP101630,Heritage Gardens,Bengaluru,629336000.0,29,Residential,Land,7.7
+PRJ000463,APP101634,Urban Greens,Hyderabad,1117772890.07,26,Residential,Land,2.7
+PRJ000464,APP101637,Royal Meadows,Pune,345586000.0,28,Residential,Foundation,13.5
+PRJ000465,APP101639,Maple Residency,Delhi NCR,425142000.0,34,Commercial,Structure,49.0
+PRJ000466,APP101641,Lakeview Plaza,Delhi NCR,208195000.0,45,Residential,Land,7.0
+PRJ000467,APP101642,Royal Square,Mumbai,991444000.0,47,Residential,Land,9.1
+PRJ000468,APP101643,Sunrise Residency,Ahmedabad,432690000.0,46,Residential,Land,6.8
+PRJ000469,APP101651,Heritage Heights,Ahmedabad,457006230.0,32,Commercial,Land,3.2
+PRJ000470,APP101653,Lakeview Meadows,Nashik,409463180.0,31,Commercial,Land,4.3
+PRJ000471,APP101658,Royal Towers,Pune,773380000.0,28,Residential,Foundation,14.0
+PRJ000472,APP101664,Skyline Meadows,Pune,1400461000.0,33,Commercial,Land,1.9
+PRJ000473,APP101666,Harmony Towers,Chennai,531332000.0,35,Commercial,Land,0.3
+PRJ000474,APP101669,Sunrise Plaza,Delhi NCR,681134000.0,25,Commercial,Foundation,13.6
+PRJ000475,APP101671,Silver Greens,Pune,304610920.0,40,Mixed Use,Foundation,13.3
+PRJ000476,APP101681,Harmony Square,Bengaluru,231152000.0,33,Residential,Foundation,10.3
+PRJ000477,APP101683,Royal Heights,Nashik,241262000.0,47,Commercial,Structure,39.9
+PRJ000478,APP101691,Maple Park,Hyderabad,263791000.0,47,Mixed Use,Foundation,14.3
+PRJ000479,APP101692,Urban Meadows,Pune,665519000.0,35,Residential,Land,6.2
+PRJ000480,APP101693,Sunrise Greens,Mumbai,412153000.0,44,Mixed Use,Land,0.2
+PRJ000481,APP101694,Emerald Heights,Ahmedabad,348288000.0,37,Residential,Land,6.5
+PRJ000482,APP101699,Orchid Residency,Hyderabad,301754000.0,44,Residential,Land,7.9
+PRJ000483,APP101706,Urban Residency,Delhi NCR,399397000.0,44,Residential,Structure,43.2
+PRJ000484,APP101708,Heritage Greens,Mumbai,905166000.0,25,Residential,Foundation,13.3
+PRJ000485,APP101710,Emerald Plaza,Ahmedabad,1148612000.0,36,Residential,Land,1.0
+PRJ000486,APP101715,Heritage Park,Jaipur,249912000.0,27,Residential,Foundation,12.8
+PRJ000487,APP101716,Royal Meadows,Pune,184702480.0,48,Residential,Land,7.8
+PRJ000488,APP101721,Emerald Heights,Pune,314295000.0,29,Residential,Foundation,11.0
+PRJ000489,APP101725,Emerald Plaza,Ahmedabad,2243235000.0,33,Commercial,Land,6.2
+PRJ000490,APP101726,Heritage Residency,Chennai,592797035.54,31,Residential,Land,4.4
+PRJ000491,APP101728,Emerald Greens,Ahmedabad,149582000.0,40,Residential,Land,5.0
+PRJ000492,APP101733,Sunrise Enclave,Mumbai,666941000.0,29,Mixed Use,Land,4.1
+PRJ000493,APP101735,Royal Meadows,Ahmedabad,1230716000.0,34,Residential,Land,6.8
+PRJ000494,APP101736,Skyline Enclave,Nagpur,2021469922.43,35,Residential,Land,9.0
+PRJ000495,APP101740,Skyline Heights,Nashik,607945000.0,40,Residential,Foundation,12.5
+PRJ000496,APP101742,Lakeview Residency,Pune,200160000.0,48,Mixed Use,Land,2.6
+PRJ000497,APP101744,Heritage Greens,Jaipur,379846000.0,38,Residential,Land,6.8
+PRJ000498,APP101751,Green Enclave,Delhi NCR,241560000.0,28,Residential,Land,8.0
+PRJ000499,APP101753,Silver Square,Delhi NCR,210489000.0,24,Residential,Foundation,12.3
+PRJ000500,APP101766,Royal Meadows,Hyderabad,176012000.0,30,Commercial,Foundation,10.7
+PRJ000501,APP101768,Silver Enclave,Delhi NCR,281873000.0,48,Residential,Land,9.3
+PRJ000502,APP101772,Silver Park,Nagpur,80000000.0,32,Commercial,Structure,56.2
+PRJ000503,APP101777,Maple Square,Hyderabad,1314779000.0,34,Residential,Land,6.7
+PRJ000504,APP101778,Royal Meadows,Delhi NCR,667927000.0,46,Residential,Foundation,12.1
+PRJ000505,APP101779,Orchid Enclave,Pune,609241000.0,33,Mixed Use,Foundation,12.6
+PRJ000506,APP101781,Lakeview Plaza,Jaipur,174501000.0,40,Residential,Land,8.5
+PRJ000507,APP101785,Emerald Heights,Nashik,511828000.0,36,Residential,Land,1.8
+PRJ000508,APP101786,Emerald Enclave,Ahmedabad,637790000.0,29,Commercial,Structure,58.3
+PRJ000509,APP101794,Urban Residency,Hyderabad,112163000.0,25,Residential,Land,4.0
+PRJ000510,APP101795,Skyline Residency,Mumbai,188240000.0,25,Residential,Land,2.9
+PRJ000511,APP101797,Green Heights,Delhi NCR,164058000.0,33,Residential,Structure,49.7
+PRJ000512,APP101801,Green Park,Pune,491096000.0,40,Residential,Foundation,12.3
+PRJ000513,APP101808,Royal Enclave,Bengaluru,461223000.0,38,Residential,Land,5.2
+PRJ000514,APP101825,Urban Gardens,Nagpur,1456545000.0,30,Residential,Land,6.4
+PRJ000515,APP101829,Skyline Meadows,Hyderabad,809700000.0,40,Residential,Land,5.7
+PRJ000516,APP101837,Lakeview Meadows,Mumbai,302864000.0,25,Residential,Land,2.8
+PRJ000517,APP101838,Green Enclave,Mumbai,590143350.0,37,Residential,Land,8.6
+PRJ000518,APP101839,Silver Greens,Delhi NCR,248509000.0,35,Mixed Use,Land,6.3
+PRJ000519,APP101841,Lakeview Heights,Nashik,396106000.0,26,Residential,Foundation,14.0
+PRJ000520,APP101844,Harmony Residency,Delhi NCR,119413000.0,34,Residential,Land,9.3
+PRJ000521,APP101845,Harmony Residency,Nagpur,783425000.0,31,Mixed Use,Foundation,14.7
+PRJ000522,APP101851,Heritage Enclave,Ahmedabad,441916000.0,27,Residential,Foundation,12.9
+PRJ000523,APP101856,Royal Enclave,Nashik,346627000.0,40,Residential,Land,7.4
+PRJ000524,APP101857,Urban Square,Pune,519111000.0,33,Residential,Land,0.2
+PRJ000525,APP101858,Emerald Plaza,Pune,702091000.0,45,Residential,Land,3.2
+PRJ000526,APP101860,Urban Plaza,Mumbai,715204000.0,38,Residential,Land,1.8
+PRJ000527,APP101861,Urban Towers,Bengaluru,471551000.0,35,Commercial,Foundation,11.1
+PRJ000528,APP101862,Heritage Enclave,Bengaluru,367755000.0,27,Residential,Land,2.1
+PRJ000529,APP101863,Heritage Gardens,Hyderabad,816426810.0,42,Residential,Land,9.7
+PRJ000530,APP101866,Sunrise Park,Pune,121733000.0,38,Residential,Land,4.8
+PRJ000531,APP101867,Emerald Gardens,Chennai,728463000.0,31,Commercial,Land,7.2
+PRJ000532,APP101869,Heritage Residency,Bengaluru,2305690000.0,30,Residential,Foundation,11.4
+PRJ000533,APP101870,Maple Heights,Mumbai,727192000.0,35,Residential,Land,4.5
+PRJ000534,APP101872,Green Meadows,Ahmedabad,328521000.0,27,Mixed Use,Land,2.6
+PRJ000535,APP101873,Heritage Square,Bengaluru,205083000.0,25,Residential,Land,4.3
+PRJ000536,APP101875,Maple Residency,Hyderabad,402272277.5,43,Commercial,Foundation,14.2
+PRJ000537,APP101879,Urban Enclave,Hyderabad,789658000.0,44,Residential,Land,8.3
+PRJ000538,APP101888,Harmony Meadows,Hyderabad,252188000.0,34,Mixed Use,Land,4.3
+PRJ000539,APP101903,Harmony Plaza,Jaipur,446594000.0,30,Mixed Use,Land,2.2
+PRJ000540,APP101904,Lakeview Square,Jaipur,635117000.0,47,Residential,Land,1.0
+PRJ000541,APP101905,Orchid Plaza,Ahmedabad,344058000.0,45,Residential,Land,5.0
+PRJ000542,APP101908,Sunrise Gardens,Bengaluru,419393550.0,42,Commercial,Land,9.2
+PRJ000543,APP101914,Silver Enclave,Pune,134081000.0,25,Commercial,Land,6.9
+PRJ000544,APP101915,Orchid Plaza,Chennai,633256000.0,25,Residential,Foundation,12.2
+PRJ000545,APP101925,Lakeview Enclave,Delhi NCR,170685000.0,35,Mixed Use,Foundation,14.9
+PRJ000546,APP101927,Urban Gardens,Mumbai,373400000.0,47,Residential,Land,8.6
+PRJ000547,APP101930,Orchid Heights,Mumbai,1425608000.0,30,Residential,Land,5.2
+PRJ000548,APP101932,Royal Residency,Hyderabad,353667000.0,42,Residential,Foundation,11.9
+PRJ000549,APP101934,Harmony Towers,Hyderabad,577637000.0,24,Residential,Land,1.3
+PRJ000550,APP101937,Orchid Towers,Pune,664893000.0,41,Residential,Foundation,11.4
+PRJ000551,APP101943,Royal Enclave,Mumbai,616304000.0,28,Residential,Foundation,13.2
+PRJ000552,APP101948,Orchid Greens,Nashik,281554000.0,45,Residential,Foundation,11.6
+PRJ000553,APP101952,Harmony Towers,Pune,500446000.0,41,Mixed Use,Land,1.5
+PRJ000554,APP101954,Urban Heights,Ahmedabad,1474994000.0,47,Mixed Use,Land,8.7
+PRJ000555,APP101957,Royal Gardens,Ahmedabad,643780000.0,30,Residential,Foundation,12.0
+PRJ000556,APP101963,Harmony Meadows,Pune,126768000.0,26,Residential,Land,6.2
+PRJ000557,APP101965,Green Heights,Mumbai,125898000.0,34,Residential,Foundation,12.7
+PRJ000558,APP101971,Silver Park,Delhi NCR,296092000.0,41,Residential,Land,2.5
+PRJ000559,APP101974,Skyline Plaza,Bengaluru,177575000.0,42,Residential,Land,7.9
+PRJ000560,APP101975,Sunrise Park,Pune,255967000.0,29,Residential,Land,8.4
+PRJ000561,APP101983,Silver Park,Pune,529477000.0,24,Residential,Foundation,11.8
+PRJ000562,APP101984,Heritage Park,Mumbai,532554909.8,26,Residential,Land,6.2
+PRJ000563,APP101985,Urban Plaza,Pune,238063980.0,45,Residential,Land,3.9
+PRJ000564,APP101986,Skyline Residency,Delhi NCR,652388000.0,44,Residential,Structure,41.2
+PRJ000565,APP101987,Skyline Greens,Delhi NCR,556643820.0,48,Mixed Use,Land,1.7
+PRJ000566,APP101988,Sunrise Park,Pune,138008000.0,32,Mixed Use,Land,5.5
+PRJ000567,APP102007,Silver Plaza,Hyderabad,450433000.0,46,Residential,Land,7.0
+PRJ000568,APP102009,Lakeview Greens,Pune,97265000.0,47,Residential,Foundation,11.8
+PRJ000569,APP102012,Orchid Gardens,Delhi NCR,691021369.21,26,Residential,Land,6.4
+PRJ000570,APP102014,Sunrise Square,Chennai,440550000.0,45,Residential,Land,8.4
+PRJ000571,APP102017,Maple Towers,Nagpur,704518660.0,31,Mixed Use,Foundation,10.2
+PRJ000572,APP102019,Urban Meadows,Chennai,291078000.0,27,Mixed Use,Foundation,10.1
+PRJ000573,APP102024,Royal Residency,Chennai,491962000.0,30,Mixed Use,Foundation,14.5
+PRJ000574,APP102031,Green Enclave,Delhi NCR,225724000.0,34,Commercial,Land,6.9
+PRJ000575,APP102032,Harmony Greens,Nashik,149672000.0,25,Residential,Land,8.6
+PRJ000576,APP102036,Lakeview Meadows,Hyderabad,145389000.0,27,Residential,Land,0.3
+PRJ000577,APP102038,Lakeview Greens,Nashik,1759550000.0,39,Residential,Land,2.9
+PRJ000578,APP102040,Royal Residency,Hyderabad,690763000.0,47,Residential,Land,3.7
+PRJ000579,APP102042,Heritage Square,Pune,587649000.0,26,Residential,Land,3.2
+PRJ000580,APP102044,Harmony Towers,Mumbai,321985000.0,45,Residential,Land,7.8
+PRJ000581,APP102046,Silver Square,Pune,577580000.0,43,Mixed Use,Land,3.0
+PRJ000582,APP102047,Urban Park,Mumbai,680003000.0,28,Commercial,Land,8.6
+PRJ000583,APP102060,Silver Greens,Delhi NCR,503521000.0,39,Commercial,Foundation,12.4
+PRJ000584,APP102061,Sunrise Park,Mumbai,278924000.0,43,Residential,Land,1.1
+PRJ000585,APP102067,Orchid Residency,Jaipur,217697000.0,44,Residential,Land,3.6
+PRJ000586,APP102070,Skyline Square,Nagpur,452693000.0,34,Residential,Land,7.5
+PRJ000587,APP102077,Skyline Towers,Mumbai,539151000.0,30,Mixed Use,Land,0.7
+PRJ000588,APP102080,Orchid Gardens,Nagpur,502732000.0,39,Residential,Land,2.1
+PRJ000589,APP102096,Heritage Residency,Pune,318410000.0,45,Residential,Structure,39.4
+PRJ000590,APP102097,Silver Enclave,Mumbai,576729000.0,44,Residential,Land,6.0
+PRJ000591,APP102100,Emerald Square,Chennai,709713000.0,33,Residential,Foundation,13.6
+PRJ000592,APP102101,Urban Residency,Pune,260523000.0,30,Residential,Structure,53.1
+PRJ000593,APP102110,Lakeview Gardens,Mumbai,1690321030.0,46,Residential,Foundation,11.4
+PRJ000594,APP102116,Royal Greens,Pune,119837000.0,41,Residential,Land,5.2
+PRJ000595,APP102118,Sunrise Gardens,Pune,111272000.0,48,Mixed Use,Land,5.7
+PRJ000596,APP102121,Urban Meadows,Hyderabad,80000000.0,39,Commercial,Foundation,12.8
+PRJ000597,APP102125,Orchid Towers,Bengaluru,298870000.0,48,Residential,Land,9.2
+PRJ000598,APP102127,Emerald Enclave,Pune,224486000.0,31,Residential,Foundation,13.7
+PRJ000599,APP102129,Green Meadows,Mumbai,598960000.0,41,Residential,Land,3.8
+PRJ000600,APP102133,Royal Square,Chennai,1257040000.0,46,Residential,Land,1.7
+PRJ000601,APP102137,Royal Park,Nashik,119226000.0,28,Commercial,Foundation,10.2
+PRJ000602,APP102144,Harmony Square,Jaipur,401591000.0,34,Residential,Land,1.9
+PRJ000603,APP102150,Heritage Park,Mumbai,530984000.0,42,Residential,Land,1.1
+PRJ000604,APP102152,Heritage Park,Hyderabad,678680000.0,25,Residential,Land,5.9
+PRJ000605,APP102154,Harmony Park,Nagpur,332101000.0,26,Residential,Foundation,10.3
+PRJ000606,APP102155,Silver Towers,Hyderabad,275811880.0,28,Residential,Land,5.4
+PRJ000607,APP102156,Green Gardens,Mumbai,124872000.0,43,Residential,Foundation,11.3
+PRJ000608,APP102160,Royal Meadows,Mumbai,289234000.0,48,Residential,Land,6.8
+PRJ000609,APP102161,Lakeview Heights,Jaipur,303585000.0,45,Residential,Land,4.3
+PRJ000610,APP102163,Heritage Square,Ahmedabad,339383000.0,38,Residential,Land,8.0
+PRJ000611,APP102172,Silver Residency,Delhi NCR,323014000.0,33,Commercial,Land,9.1
+PRJ000612,APP102174,Green Square,Delhi NCR,450467000.0,34,Residential,Land,2.2
+PRJ000613,APP102176,Skyline Gardens,Ahmedabad,266744000.0,41,Commercial,Land,8.9
+PRJ000614,APP102180,Skyline Heights,Mumbai,269655000.0,27,Mixed Use,Land,2.5
+PRJ000615,APP102181,Skyline Enclave,Ahmedabad,727194000.0,34,Residential,Foundation,14.5
+PRJ000616,APP102182,Silver Gardens,Bengaluru,334573000.0,43,Commercial,Land,8.0
+PRJ000617,APP102183,Green Towers,Bengaluru,176528000.0,27,Residential,Land,3.1
+PRJ000618,APP102188,Royal Plaza,Nashik,417910000.0,38,Residential,Land,0.6
+PRJ000619,APP102189,Urban Plaza,Pune,294904000.0,46,Residential,Land,3.2
+PRJ000620,APP102194,Maple Residency,Pune,524026000.0,44,Residential,Land,4.8
+PRJ000621,APP102199,Harmony Park,Bengaluru,625462620.0,43,Residential,Land,8.6
+PRJ000622,APP102200,Royal Enclave,Mumbai,412346420.0,34,Residential,Land,10.0
+PRJ000623,APP102203,Heritage Greens,Bengaluru,881753910.0,48,Residential,Foundation,10.7
+PRJ000624,APP102204,Royal Plaza,Chennai,486955566.34,41,Residential,Land,6.6
+PRJ000625,APP102205,Green Gardens,Hyderabad,122034000.0,28,Commercial,Land,9.5
+PRJ000626,APP102206,Heritage Square,Ahmedabad,131968000.0,27,Mixed Use,Structure,56.2
+PRJ000627,APP102209,Orchid Meadows,Bengaluru,236477000.0,31,Residential,Land,4.4
+PRJ000628,APP102212,Royal Square,Chennai,599169000.0,37,Commercial,Land,3.3
+PRJ000629,APP102213,Emerald Plaza,Jaipur,291968485.19,29,Residential,Land,6.0
+PRJ000630,APP102216,Urban Meadows,Pune,350493000.0,39,Commercial,Foundation,10.3
+PRJ000631,APP102218,Lakeview Heights,Mumbai,510145000.0,48,Residential,Land,2.0
+PRJ000632,APP102219,Harmony Plaza,Bengaluru,282529000.0,25,Commercial,Land,9.5
+PRJ000633,APP102224,Urban Heights,Pune,232778000.0,35,Mixed Use,Land,0.3
+PRJ000634,APP102226,Heritage Square,Bengaluru,160738000.0,27,Residential,Land,2.8
+PRJ000635,APP102227,Orchid Gardens,Ahmedabad,227485000.0,41,Mixed Use,Land,10.0
+PRJ000636,APP102232,Green Enclave,Pune,692364000.0,30,Residential,Foundation,12.1
+PRJ000637,APP102238,Skyline Plaza,Pune,437866000.0,26,Commercial,Foundation,11.5
+PRJ000638,APP102239,Harmony Residency,Bengaluru,1159262000.0,41,Residential,Foundation,10.3
+PRJ000639,APP102240,Green Towers,Hyderabad,163198000.0,41,Residential,Land,3.8
+PRJ000640,APP102245,Lakeview Greens,Mumbai,1060547000.0,46,Residential,Foundation,14.8
+PRJ000641,APP102246,Maple Heights,Mumbai,439075000.0,27,Residential,Land,9.0
+PRJ000642,APP102249,Emerald Towers,Nagpur,1262952000.0,38,Commercial,Foundation,13.7
+PRJ000643,APP102255,Green Residency,Nashik,220881000.0,34,Residential,Foundation,14.0
+PRJ000644,APP102256,Emerald Enclave,Ahmedabad,336340000.0,24,Residential,Land,3.6
+PRJ000645,APP102261,Lakeview Park,Pune,91183000.0,44,Residential,Foundation,14.5
+PRJ000646,APP102262,Royal Plaza,Mumbai,237754000.0,38,Commercial,Land,1.2
+PRJ000647,APP102263,Urban Towers,Bengaluru,771163000.0,32,Mixed Use,Land,9.6
+PRJ000648,APP102269,Heritage Heights,Bengaluru,602171000.0,45,Residential,Land,3.9
+PRJ000649,APP102270,Emerald Park,Mumbai,423293000.0,24,Residential,Land,1.4
+PRJ000650,APP102274,Maple Plaza,Nashik,409401000.0,44,Residential,Land,8.5
+PRJ000651,APP102275,Silver Heights,Mumbai,371599000.0,39,Residential,Structure,36.3
+PRJ000652,APP102277,Emerald Square,Hyderabad,131227000.0,30,Residential,Foundation,11.8
+PRJ000653,APP102280,Sunrise Gardens,Nashik,290747000.0,35,Commercial,Land,6.9
+PRJ000654,APP102284,Lakeview Gardens,Bengaluru,584910000.0,28,Commercial,Land,4.0
+PRJ000655,APP102285,Green Square,Hyderabad,239699210.0,47,Commercial,Land,0.2
+PRJ000656,APP102288,Silver Towers,Pune,159852000.0,30,Mixed Use,Foundation,10.4
+PRJ000657,APP102295,Royal Greens,Delhi NCR,436598000.0,32,Residential,Land,9.5
+PRJ000658,APP102298,Harmony Towers,Pune,290105000.0,37,Mixed Use,Foundation,12.1
+PRJ000659,APP102301,Maple Plaza,Chennai,206530000.0,32,Residential,Land,5.7
+PRJ000660,APP102302,Silver Plaza,Hyderabad,891765000.0,40,Residential,Foundation,13.7
+PRJ000661,APP102304,Orchid Greens,Nagpur,456594000.0,31,Residential,Land,0.4
+PRJ000662,APP102313,Heritage Meadows,Pune,1112596000.0,28,Mixed Use,Foundation,13.8
+PRJ000663,APP102317,Urban Plaza,Chennai,250985000.0,39,Residential,Foundation,11.5
+PRJ000664,APP102318,Green Towers,Pune,716473000.0,28,Mixed Use,Land,1.5
+PRJ000665,APP102319,Urban Enclave,Mumbai,193353000.0,43,Residential,Foundation,14.8
+PRJ000666,APP102321,Heritage Gardens,Ahmedabad,388770000.0,36,Mixed Use,Land,1.3
+PRJ000667,APP102323,Skyline Residency,Nashik,440119000.0,46,Mixed Use,Foundation,11.3
+PRJ000668,APP102326,Skyline Plaza,Pune,1029011000.0,33,Mixed Use,Land,3.7
+PRJ000669,APP102330,Emerald Residency,Delhi NCR,220121000.0,32,Residential,Foundation,10.4
+PRJ000670,APP102336,Sunrise Enclave,Bengaluru,355818000.0,44,Residential,Foundation,12.6
+PRJ000671,APP102338,Silver Heights,Nashik,401068000.0,28,Residential,Land,1.8
+PRJ000672,APP102339,Lakeview Towers,Nashik,576620000.0,35,Residential,Land,4.9
+PRJ000673,APP102340,Emerald Greens,Nashik,211388000.0,32,Residential,Foundation,13.4
+PRJ000674,APP102343,Sunrise Square,Ahmedabad,439840000.0,47,Residential,Land,7.2
+PRJ000675,APP102344,Royal Meadows,Jaipur,660115000.0,31,Residential,Land,2.3
+PRJ000676,APP102345,Royal Square,Delhi NCR,97169000.0,30,Residential,Land,1.3
+PRJ000677,APP102346,Orchid Residency,Delhi NCR,585470000.0,43,Residential,Land,1.8
+PRJ000678,APP102348,Heritage Square,Pune,395285000.0,26,Residential,Structure,49.7
+PRJ000679,APP102354,Urban Greens,Mumbai,746673000.0,42,Residential,Land,5.4
+PRJ000680,APP102357,Green Heights,Bengaluru,310924000.0,43,Mixed Use,Foundation,11.6
+PRJ000681,APP102363,Maple Towers,Bengaluru,384044000.0,36,Residential,Land,6.8
+PRJ000682,APP102367,Maple Towers,Pune,554546000.0,25,Residential,Land,1.5
+PRJ000683,APP102372,Green Heights,Nashik,808897000.0,31,Commercial,Land,5.3
+PRJ000684,APP102374,Royal Plaza,Hyderabad,80000000.0,38,Residential,Land,7.3
+PRJ000685,APP102376,Orchid Square,Delhi NCR,385384000.0,32,Residential,Land,6.7
+PRJ000686,APP102379,Orchid Square,Bengaluru,410320240.0,48,Residential,Land,9.6
+PRJ000687,APP102395,Harmony Square,Mumbai,318598000.0,33,Mixed Use,Foundation,10.2
+PRJ000688,APP102398,Silver Square,Delhi NCR,1427763000.0,46,Mixed Use,Foundation,11.2
+PRJ000689,APP102400,Orchid Towers,Chennai,661366000.0,41,Commercial,Land,8.0
+PRJ000690,APP102402,Green Towers,Pune,284579000.0,39,Commercial,Land,0.4
+PRJ000691,APP102407,Green Heights,Hyderabad,516396000.0,25,Mixed Use,Structure,59.7
+PRJ000692,APP102416,Green Residency,Pune,565513000.0,45,Mixed Use,Foundation,11.7
+PRJ000693,APP102421,Royal Residency,Pune,1383050000.0,26,Residential,Foundation,10.9
+PRJ000694,APP102424,Royal Park,Bengaluru,711591000.0,33,Residential,Land,6.6
+PRJ000695,APP102429,Emerald Meadows,Delhi NCR,438206000.0,41,Residential,Foundation,13.3
+PRJ000696,APP102433,Orchid Meadows,Ahmedabad,373364000.0,48,Residential,Land,1.4
+PRJ000697,APP102434,Orchid Park,Bengaluru,375491000.0,39,Residential,Foundation,11.1
+PRJ000698,APP102437,Harmony Plaza,Hyderabad,478811000.0,43,Residential,Land,8.9
+PRJ000699,APP102439,Lakeview Residency,Pune,607945000.0,43,Commercial,Foundation,10.5
+PRJ000700,APP102440,Maple Gardens,Mumbai,408660000.0,31,Residential,Land,1.0
+PRJ000701,APP102441,Royal Enclave,Ahmedabad,485219000.0,36,Residential,Foundation,14.5
+PRJ000702,APP102447,Sunrise Residency,Chennai,318463000.0,33,Residential,Land,0.5
+PRJ000703,APP102455,Orchid Meadows,Bengaluru,321119000.0,29,Residential,Land,2.7
+PRJ000704,APP102459,Skyline Park,Chennai,207011000.0,25,Mixed Use,Land,7.7
+PRJ000705,APP102461,Skyline Towers,Ahmedabad,1746428000.0,41,Mixed Use,Land,8.6
+PRJ000706,APP102464,Orchid Gardens,Chennai,380760000.0,46,Residential,Land,2.7
+PRJ000707,APP102465,Urban Enclave,Pune,474658000.0,36,Residential,Land,4.3
+PRJ000708,APP102469,Skyline Heights,Hyderabad,681216000.0,29,Residential,Foundation,13.7
+PRJ000709,APP102471,Sunrise Greens,Hyderabad,889810000.0,41,Residential,Land,4.8
+PRJ000710,APP102481,Maple Greens,Pune,279330000.0,30,Residential,Land,6.7
+PRJ000711,APP102484,Green Greens,Delhi NCR,172907000.0,37,Residential,Land,1.7
+PRJ000712,APP102485,Royal Enclave,Delhi NCR,332830000.0,35,Mixed Use,Land,8.5
+PRJ000713,APP102486,Urban Enclave,Mumbai,314174000.0,26,Residential,Foundation,10.5
+PRJ000714,APP102490,Royal Square,Ahmedabad,202804000.0,32,Residential,Foundation,11.1
+PRJ000715,APP102491,Green Plaza,Jaipur,83421000.0,26,Residential,Land,3.5
+PRJ000716,APP102492,Skyline Enclave,Hyderabad,823287000.0,29,Residential,Land,5.5
+PRJ000717,APP102497,Orchid Towers,Bengaluru,858944000.0,34,Commercial,Land,9.8
+PRJ000718,APP102501,Royal Enclave,Pune,504047000.0,25,Residential,Foundation,14.6
+PRJ000719,APP102506,Heritage Gardens,Delhi NCR,947735000.0,42,Residential,Foundation,11.5
+PRJ000720,APP102509,Heritage Square,Pune,587805000.0,47,Residential,Land,3.3
+PRJ000721,APP102512,Sunrise Plaza,Delhi NCR,440637000.0,36,Residential,Land,1.0
+PRJ000722,APP102514,Harmony Gardens,Mumbai,205608000.0,31,Residential,Land,4.9
+PRJ000723,APP102515,Maple Greens,Pune,365041000.0,30,Residential,Land,7.9
+PRJ000724,APP102518,Skyline Enclave,Delhi NCR,870296000.0,39,Residential,Land,4.1
+PRJ000725,APP102528,Silver Enclave,Bengaluru,147015000.0,48,Residential,Foundation,11.8
+PRJ000726,APP102529,Sunrise Plaza,Bengaluru,461751270.0,34,Commercial,Land,3.8
+PRJ000727,APP102534,Maple Towers,Bengaluru,529682000.0,31,Residential,Land,1.9
+PRJ000728,APP102536,Heritage Meadows,Delhi NCR,906804000.0,28,Commercial,Land,9.0
+PRJ000729,APP102539,Royal Gardens,Nagpur,629010000.0,25,Mixed Use,Foundation,11.4
+PRJ000730,APP102540,Skyline Residency,Hyderabad,554621000.0,24,Residential,Land,3.1
+PRJ000731,APP102542,Lakeview Residency,Delhi NCR,985323000.0,25,Residential,Land,5.0
+PRJ000732,APP102543,Royal Gardens,Delhi NCR,124852000.0,39,Residential,Land,3.9
+PRJ000733,APP102547,Silver Square,Ahmedabad,105576250.0,32,Residential,Structure,35.8
+PRJ000734,APP102552,Sunrise Plaza,Delhi NCR,610807000.0,35,Residential,Foundation,10.2
+PRJ000735,APP102560,Royal Residency,Nashik,477714000.0,39,Mixed Use,Foundation,30.1
+PRJ000736,APP102562,Urban Heights,Hyderabad,97052000.0,26,Residential,Land,9.2
+PRJ000737,APP102565,Skyline Square,Delhi NCR,1100530000.0,25,Residential,Land,9.4
+PRJ000738,APP102568,Heritage Greens,Pune,536348000.0,36,Residential,Land,8.0
+PRJ000739,APP102572,Maple Heights,Pune,278714000.0,27,Mixed Use,Land,0.6
+PRJ000740,APP102574,Emerald Towers,Mumbai,203296000.0,32,Residential,Land,0.6
+PRJ000741,APP102575,Urban Square,Nashik,231610000.0,24,Residential,Land,7.7
+PRJ000742,APP102576,Harmony Square,Chennai,687180000.0,27,Residential,Land,7.4
+PRJ000743,APP102583,Silver Greens,Pune,143112000.0,40,Residential,Land,0.2
+PRJ000744,APP102585,Lakeview Square,Ahmedabad,244654000.0,25,Residential,Land,0.2
+PRJ000745,APP102590,Silver Plaza,Ahmedabad,452975000.0,33,Commercial,Foundation,11.6
+PRJ000746,APP102593,Harmony Towers,Hyderabad,985991000.0,30,Residential,Land,4.9
+PRJ000747,APP102596,Harmony Park,Nashik,128948000.0,48,Residential,Foundation,33.5
+PRJ000748,APP102599,Heritage Gardens,Nagpur,392527000.0,35,Residential,Land,3.0
+PRJ000749,APP102603,Green Meadows,Hyderabad,279164000.0,25,Residential,Land,4.0
+PRJ000750,APP102606,Lakeview Park,Hyderabad,208376000.0,37,Residential,Foundation,13.5
+PRJ000751,APP102609,Heritage Greens,Pune,337220000.0,27,Residential,Land,3.0
+PRJ000752,APP102611,Orchid Gardens,Nagpur,234979000.0,28,Residential,Land,6.1
+PRJ000753,APP102613,Skyline Park,Pune,400706000.0,36,Residential,Land,7.5
+PRJ000754,APP102619,Sunrise Enclave,Delhi NCR,653763000.0,35,Residential,Foundation,10.7
+PRJ000755,APP102621,Harmony Greens,Jaipur,509546000.0,32,Residential,Land,4.8
+PRJ000756,APP102623,Orchid Meadows,Pune,519283110.0,37,Residential,Land,9.7
+PRJ000757,APP102624,Silver Square,Delhi NCR,457304000.0,34,Residential,Land,3.3
+PRJ000758,APP102635,Silver Gardens,Hyderabad,706530000.0,30,Residential,Foundation,10.2
+PRJ000759,APP102639,Harmony Gardens,Nashik,388262000.0,32,Commercial,Land,0.3
+PRJ000760,APP102649,Green Plaza,Pune,739937000.0,34,Residential,Land,2.8
+PRJ000761,APP102661,Silver Park,Mumbai,525039000.0,26,Residential,Land,0.9
+PRJ000762,APP102664,Lakeview Gardens,Pune,80000000.0,37,Residential,Land,1.5
+PRJ000763,APP102666,Emerald Park,Mumbai,445151000.0,30,Residential,Foundation,11.2
+PRJ000764,APP102671,Green Park,Mumbai,612523000.0,31,Commercial,Land,7.0
+PRJ000765,APP102673,Skyline Meadows,Delhi NCR,669144000.0,31,Residential,Foundation,11.7
+PRJ000766,APP102675,Harmony Meadows,Pune,277385290.0,43,Residential,Foundation,14.6
+PRJ000767,APP102680,Green Square,Mumbai,311603000.0,27,Mixed Use,Land,2.8
+PRJ000768,APP102689,Green Residency,Nagpur,397243000.0,33,Mixed Use,Foundation,11.5
+PRJ000769,APP102696,Heritage Greens,Mumbai,167647180.0,26,Residential,Foundation,14.6
+PRJ000770,APP102703,Green Park,Pune,1450735000.0,33,Mixed Use,Land,4.6
+PRJ000771,APP102705,Skyline Square,Pune,170139000.0,32,Residential,Land,1.2
+PRJ000772,APP102712,Emerald Meadows,Hyderabad,218562000.0,47,Mixed Use,Land,6.9
+PRJ000773,APP102717,Orchid Plaza,Chennai,1688100000.0,40,Residential,Land,8.1
+PRJ000774,APP102718,Urban Park,Hyderabad,113518000.0,34,Residential,Foundation,10.3
+PRJ000775,APP102720,Orchid Greens,Bengaluru,759208000.0,33,Residential,Land,8.6
+PRJ000776,APP102723,Royal Park,Bengaluru,632048000.0,29,Residential,Land,4.5
+PRJ000777,APP102728,Orchid Gardens,Mumbai,559062000.0,26,Residential,Land,2.4
+PRJ000778,APP102730,Heritage Towers,Pune,402683359.77,30,Residential,Land,5.1
+PRJ000779,APP102731,Royal Residency,Mumbai,390008000.0,33,Residential,Structure,39.0
+PRJ000780,APP102734,Maple Greens,Mumbai,770130000.0,41,Residential,Land,2.8
+PRJ000781,APP102737,Harmony Square,Ahmedabad,408107000.0,40,Residential,Land,4.5
+PRJ000782,APP102741,Royal Towers,Delhi NCR,349581390.0,26,Residential,Foundation,13.3
+PRJ000783,APP102742,Silver Towers,Bengaluru,312330000.0,25,Mixed Use,Land,6.4
+PRJ000784,APP102743,Maple Enclave,Jaipur,1968845000.0,31,Mixed Use,Land,1.9
+PRJ000785,APP102750,Silver Square,Bengaluru,178209000.0,45,Residential,Land,10.0
+PRJ000786,APP102751,Royal Park,Delhi NCR,160882000.0,34,Residential,Land,5.3
+PRJ000787,APP102754,Royal Enclave,Chennai,313396000.0,31,Commercial,Land,7.7
+PRJ000788,APP102760,Skyline Towers,Jaipur,191153000.0,44,Mixed Use,Land,5.9
+PRJ000789,APP102762,Sunrise Square,Delhi NCR,776870000.0,29,Residential,Land,1.7
+PRJ000790,APP102767,Maple Residency,Jaipur,312191460.0,40,Residential,Foundation,11.1
+PRJ000791,APP102771,Heritage Residency,Hyderabad,356760000.0,33,Residential,Land,8.5
+PRJ000792,APP102776,Silver Meadows,Hyderabad,255647806.23,31,Residential,Foundation,14.8
+PRJ000793,APP102785,Royal Gardens,Ahmedabad,570725000.0,42,Mixed Use,Land,0.1
+PRJ000794,APP102787,Emerald Heights,Pune,393309000.0,31,Residential,Land,8.7
+PRJ000795,APP102797,Urban Residency,Jaipur,126160000.0,42,Mixed Use,Land,6.4
+PRJ000796,APP102801,Harmony Park,Mumbai,172091000.0,37,Residential,Land,6.5
+PRJ000797,APP102802,Urban Enclave,Jaipur,564063000.0,42,Residential,Foundation,10.8
+PRJ000798,APP102805,Heritage Enclave,Bengaluru,213424000.0,24,Residential,Land,3.6
+PRJ000799,APP102807,Lakeview Enclave,Jaipur,502435144.3,42,Residential,Land,6.0
+PRJ000800,APP102812,Urban Residency,Pune,343414000.0,35,Commercial,Land,2.0
+PRJ000801,APP102815,Royal Plaza,Nashik,410534000.0,34,Mixed Use,Land,8.5
+PRJ000802,APP102824,Orchid Plaza,Ahmedabad,538171000.0,37,Residential,Land,6.6
+PRJ000803,APP102827,Urban Square,Delhi NCR,151949790.0,45,Mixed Use,Land,0.6
+PRJ000804,APP102830,Silver Heights,Nashik,756829000.0,28,Residential,Land,3.5
+PRJ000805,APP102833,Green Square,Bengaluru,488562000.0,43,Residential,Land,5.9
+PRJ000806,APP102841,Lakeview Greens,Hyderabad,412394000.0,47,Residential,Land,8.0
+PRJ000807,APP102842,Urban Meadows,Delhi NCR,88911090.0,42,Mixed Use,Land,1.4
+PRJ000808,APP102844,Urban Residency,Bengaluru,703760780.0,31,Residential,Land,9.3
+PRJ000809,APP102846,Royal Park,Ahmedabad,231351000.0,37,Commercial,Foundation,12.3
+PRJ000810,APP102847,Urban Square,Mumbai,124053000.0,27,Residential,Land,5.0
+PRJ000811,APP102850,Skyline Meadows,Chennai,182261000.0,41,Commercial,Land,1.0
+PRJ000812,APP102851,Lakeview Towers,Mumbai,839219000.0,42,Residential,Land,2.2
+PRJ000813,APP102855,Emerald Plaza,Pune,1057468580.0,48,Residential,Foundation,11.4
+PRJ000814,APP102860,Royal Heights,Bengaluru,353897806.81,32,Residential,Structure,39.8
+PRJ000815,APP102863,Urban Meadows,Nashik,392446000.0,37,Residential,Land,2.0
+PRJ000816,APP102864,Heritage Enclave,Hyderabad,502109000.0,45,Residential,Land,2.5
+PRJ000817,APP102865,Green Gardens,Delhi NCR,277129000.0,38,Residential,Structure,38.0
+PRJ000818,APP102866,Green Towers,Hyderabad,375445000.0,30,Residential,Foundation,10.2
+PRJ000819,APP102868,Lakeview Gardens,Chennai,345292000.0,32,Residential,Foundation,10.4
+PRJ000820,APP102873,Silver Residency,Ahmedabad,1598992000.0,47,Residential,Land,2.1
+PRJ000821,APP102876,Royal Gardens,Mumbai,151802720.0,35,Mixed Use,Foundation,14.9
+PRJ000822,APP102877,Emerald Heights,Delhi NCR,1548162000.0,48,Residential,Land,3.8
+PRJ000823,APP102888,Maple Meadows,Pune,444824910.0,37,Mixed Use,Land,5.3
+PRJ000824,APP102889,Urban Park,Jaipur,551360000.0,38,Mixed Use,Foundation,29.8
+PRJ000825,APP102890,Emerald Residency,Delhi NCR,90820000.0,32,Commercial,Foundation,14.1
+PRJ000826,APP102891,Green Residency,Bengaluru,442519570.0,39,Mixed Use,Land,9.5
+PRJ000827,APP102892,Heritage Plaza,Pune,463343000.0,47,Residential,Land,8.3
+PRJ000828,APP102895,Silver Enclave,Mumbai,201325000.0,32,Residential,Land,6.2
+PRJ000829,APP102898,Urban Heights,Mumbai,333492000.0,28,Residential,Foundation,10.8
+PRJ000830,APP102899,Maple Enclave,Pune,446757000.0,44,Commercial,Land,7.0
+PRJ000831,APP102902,Orchid Towers,Nagpur,274964000.0,31,Commercial,Land,6.9
+PRJ000832,APP102905,Royal Greens,Pune,2103162000.0,35,Mixed Use,Land,2.3
+PRJ000833,APP102906,Royal Greens,Delhi NCR,483840000.0,46,Residential,Foundation,33.9
+PRJ000834,APP102907,Green Park,Hyderabad,198380000.0,39,Mixed Use,Land,1.0
+PRJ000835,APP102909,Harmony Square,Mumbai,162284000.0,42,Residential,Foundation,13.6
+PRJ000836,APP102911,Green Gardens,Mumbai,644279000.0,29,Residential,Structure,47.4
+PRJ000837,APP102916,Green Heights,Chennai,808645000.0,42,Commercial,Land,7.9
+PRJ000838,APP102918,Emerald Square,Delhi NCR,1328611000.0,28,Mixed Use,Land,2.5
+PRJ000839,APP102921,Skyline Meadows,Pune,774639000.0,46,Residential,Land,3.3
+PRJ000840,APP102923,Green Towers,Mumbai,500023000.0,34,Residential,Land,2.1
+PRJ000841,APP102927,Silver Gardens,Nashik,373756000.0,28,Residential,Foundation,10.5
+PRJ000842,APP102928,Royal Towers,Mumbai,180089000.0,34,Residential,Land,5.4
+PRJ000843,APP102931,Silver Plaza,Bengaluru,398370000.0,34,Residential,Foundation,14.7
+PRJ000844,APP102933,Urban Gardens,Mumbai,467654000.0,42,Commercial,Land,5.1
+PRJ000845,APP102937,Green Park,Chennai,438980000.0,30,Mixed Use,Land,4.9
+PRJ000846,APP102938,Orchid Residency,Pune,1013196000.0,26,Residential,Foundation,10.2
+PRJ000847,APP102941,Royal Heights,Bengaluru,324573000.0,27,Residential,Foundation,13.2
+PRJ000848,APP102944,Lakeview Residency,Bengaluru,128507000.0,29,Mixed Use,Land,7.9
+PRJ000849,APP102946,Skyline Residency,Jaipur,926032000.0,39,Residential,Land,1.8
+PRJ000850,APP102953,Green Gardens,Hyderabad,271111000.0,24,Residential,Structure,42.7
+PRJ000851,APP102954,Harmony Square,Mumbai,515170000.0,26,Commercial,Foundation,10.7
+PRJ000852,APP102957,Maple Greens,Bengaluru,1014251000.0,30,Residential,Foundation,11.5
+PRJ000853,APP102958,Silver Heights,Nagpur,151048000.0,40,Residential,Foundation,14.8
+PRJ000854,APP102959,Orchid Enclave,Hyderabad,215754000.0,36,Residential,Land,8.6
+PRJ000855,APP102960,Sunrise Square,Nagpur,181699000.0,36,Residential,Foundation,11.7
+PRJ000856,APP102971,Emerald Enclave,Ahmedabad,1162176000.0,43,Residential,Foundation,10.1
+PRJ000857,APP102980,Emerald Heights,Mumbai,1515225000.0,33,Residential,Land,8.2
+PRJ000858,APP102982,Sunrise Heights,Nashik,639249000.0,42,Residential,Foundation,12.1
+PRJ000859,APP102983,Skyline Heights,Bengaluru,352104000.0,37,Commercial,Foundation,27.9
+PRJ000860,APP102989,Urban Meadows,Delhi NCR,3000000000.0,39,Mixed Use,Land,2.3
+PRJ000861,APP102991,Orchid Residency,Nashik,281962000.0,41,Commercial,Land,4.6
+PRJ000862,APP102992,Royal Plaza,Nashik,167923000.0,40,Residential,Land,5.8
+PRJ000863,APP102996,Sunrise Square,Pune,620351000.0,43,Residential,Foundation,14.2
+PRJ000864,APP102997,Sunrise Heights,Mumbai,309958000.0,31,Residential,Foundation,12.4
+PRJ000865,APP102998,Lakeview Square,Bengaluru,616803000.0,43,Residential,Foundation,11.2
+PRJ000866,APP103000,Lakeview Gardens,Hyderabad,586026000.0,28,Residential,Foundation,13.4
+PRJ000867,APP103004,Lakeview Greens,Delhi NCR,993207000.0,47,Residential,Land,5.8
+PRJ000868,APP103005,Orchid Residency,Ahmedabad,222974000.0,38,Residential,Structure,38.2
+PRJ000869,APP103006,Harmony Meadows,Chennai,573678000.0,38,Residential,Foundation,13.6
+PRJ000870,APP103010,Maple Enclave,Jaipur,224451000.0,42,Mixed Use,Land,2.8
+PRJ000871,APP103023,Orchid Gardens,Bengaluru,935450000.0,32,Residential,Land,5.7
+PRJ000872,APP103030,Orchid Residency,Bengaluru,428462000.0,38,Residential,Land,4.6
+PRJ000873,APP103034,Sunrise Greens,Bengaluru,269119000.0,48,Residential,Land,2.9
+PRJ000874,APP103035,Urban Residency,Pune,717796000.0,44,Residential,Foundation,14.1
+PRJ000875,APP103041,Royal Enclave,Hyderabad,266451000.0,46,Residential,Land,5.9
+PRJ000876,APP103042,Silver Gardens,Jaipur,774540000.0,36,Residential,Foundation,13.0
+PRJ000877,APP103046,Green Enclave,Bengaluru,494007000.0,40,Residential,Land,8.9
+PRJ000878,APP103047,Lakeview Meadows,Pune,218959000.0,32,Residential,Land,0.9
+PRJ000879,APP103048,Heritage Park,Pune,752919000.0,41,Mixed Use,Land,6.5
+PRJ000880,APP103049,Emerald Gardens,Mumbai,738170940.0,35,Residential,Foundation,11.7
+PRJ000881,APP103054,Skyline Square,Bengaluru,162923000.0,39,Residential,Land,4.8
+PRJ000882,APP103060,Maple Park,Mumbai,506898260.0,43,Residential,Land,4.4
+PRJ000883,APP103061,Green Plaza,Pune,480215000.0,34,Residential,Land,1.4
+PRJ000884,APP103062,Royal Enclave,Pune,80000000.0,32,Commercial,Structure,36.2
+PRJ000885,APP103064,Emerald Enclave,Pune,218255000.0,47,Mixed Use,Foundation,14.1
+PRJ000886,APP103065,Green Plaza,Pune,335651000.0,42,Residential,Land,0.3
+PRJ000887,APP103073,Royal Plaza,Mumbai,1370579000.0,45,Residential,Foundation,13.3
+PRJ000888,APP103074,Heritage Greens,Pune,349626000.0,39,Residential,Land,9.0
+PRJ000889,APP103076,Skyline Towers,Bengaluru,1061116000.0,36,Residential,Land,4.2
+PRJ000890,APP103078,Lakeview Plaza,Delhi NCR,147289000.0,25,Residential,Foundation,13.5
+PRJ000891,APP103079,Royal Square,Bengaluru,375577000.0,47,Residential,Foundation,32.9
+PRJ000892,APP103081,Silver Gardens,Pune,847283000.0,24,Mixed Use,Foundation,14.6
+PRJ000893,APP103082,Heritage Residency,Pune,854423000.0,29,Residential,Land,6.9
+PRJ000894,APP103086,Heritage Residency,Jaipur,686188000.0,27,Commercial,Land,6.2
+PRJ000895,APP103088,Urban Greens,Hyderabad,440183000.0,36,Residential,Land,10.0
+PRJ000896,APP103089,Orchid Towers,Mumbai,305829000.0,44,Residential,Foundation,13.3
+PRJ000897,APP103091,Emerald Enclave,Bengaluru,307697000.0,32,Residential,Land,5.2
+PRJ000898,APP103092,Urban Enclave,Chennai,687462000.0,36,Residential,Land,5.0
+PRJ000899,APP103093,Harmony Meadows,Nagpur,145590000.0,43,Residential,Foundation,27.2
+PRJ000900,APP103094,Emerald Enclave,Chennai,493704000.0,37,Residential,Land,0.3
+PRJ000901,APP103098,Heritage Towers,Pune,403398000.0,25,Residential,Structure,49.1
+PRJ000902,APP103102,Skyline Greens,Pune,760847000.0,29,Residential,Land,6.9
+PRJ000903,APP103103,Orchid Gardens,Nashik,271609000.0,34,Residential,Land,7.0
+PRJ000904,APP103105,Harmony Towers,Mumbai,138327000.0,36,Mixed Use,Land,9.5
+PRJ000905,APP103113,Heritage Towers,Delhi NCR,751016000.0,39,Residential,Foundation,12.1
+PRJ000906,APP103122,Urban Greens,Jaipur,1019019000.0,24,Mixed Use,Foundation,10.6
+PRJ000907,APP103124,Orchid Park,Nashik,924054000.0,37,Mixed Use,Land,5.0
+PRJ000908,APP103126,Emerald Greens,Mumbai,937646000.0,36,Residential,Land,4.4
+PRJ000909,APP103129,Green Gardens,Ahmedabad,368082000.0,36,Residential,Land,5.0
+PRJ000910,APP103131,Skyline Meadows,Bengaluru,160748000.0,34,Mixed Use,Land,8.0
+PRJ000911,APP103133,Skyline Towers,Delhi NCR,199774000.0,45,Residential,Foundation,12.2
+PRJ000912,APP103134,Emerald Meadows,Hyderabad,482748000.0,32,Mixed Use,Land,0.1
+PRJ000913,APP103138,Sunrise Heights,Hyderabad,1706004000.0,25,Mixed Use,Land,9.1
+PRJ000914,APP103141,Emerald Towers,Pune,374575000.0,45,Commercial,Foundation,31.8
+PRJ000915,APP103149,Lakeview Meadows,Pune,219778000.0,42,Residential,Land,8.4
+PRJ000916,APP103153,Heritage Residency,Ahmedabad,562868000.0,25,Residential,Land,5.7
+PRJ000917,APP103155,Maple Residency,Mumbai,915380000.0,38,Residential,Land,7.1
+PRJ000918,APP103156,Sunrise Residency,Jaipur,424296000.0,35,Residential,Land,7.7
+PRJ000919,APP103157,Maple Meadows,Nashik,139268000.0,46,Residential,Land,9.4
+PRJ000920,APP103158,Green Plaza,Bengaluru,669998000.0,28,Residential,Land,1.1
+PRJ000921,APP103175,Silver Plaza,Mumbai,244577000.0,40,Residential,Foundation,33.6
+PRJ000922,APP103178,Urban Residency,Delhi NCR,428987000.0,34,Residential,Land,8.3
+PRJ000923,APP103180,Sunrise Gardens,Mumbai,195321000.0,48,Mixed Use,Land,4.2
+PRJ000924,APP103183,Urban Heights,Mumbai,822459000.0,37,Residential,Foundation,13.7
+PRJ000925,APP103185,Lakeview Square,Jaipur,110858770.0,44,Residential,Land,6.0
+PRJ000926,APP103193,Skyline Square,Mumbai,359085588.91,46,Residential,Foundation,11.6
+PRJ000927,APP103199,Harmony Gardens,Pune,155140000.0,43,Residential,Land,4.5
+PRJ000928,APP103200,Lakeview Towers,Delhi NCR,904609000.0,30,Commercial,Land,8.2
+PRJ000929,APP103202,Lakeview Enclave,Jaipur,303501000.0,44,Residential,Land,2.8
+PRJ000930,APP103203,Green Heights,Nashik,325155000.0,38,Residential,Land,4.1
+PRJ000931,APP103204,Orchid Square,Jaipur,297354000.0,25,Residential,Land,4.9
+PRJ000932,APP103210,Emerald Park,Mumbai,217931000.0,28,Residential,Land,2.2
+PRJ000933,APP103212,Green Heights,Hyderabad,434593000.0,43,Residential,Foundation,11.4
+PRJ000934,APP103213,Lakeview Plaza,Bengaluru,198585000.0,48,Residential,Land,6.8
+PRJ000935,APP103219,Skyline Residency,Hyderabad,258630000.0,37,Mixed Use,Land,5.2
+PRJ000936,APP103220,Skyline Plaza,Mumbai,461512000.0,35,Commercial,Land,8.8
+PRJ000937,APP103223,Orchid Plaza,Delhi NCR,398850000.0,36,Residential,Foundation,26.9
+PRJ000938,APP103237,Heritage Enclave,Pune,492940000.0,43,Mixed Use,Land,6.6
+PRJ000939,APP103240,Maple Greens,Bengaluru,615757551.38,27,Residential,Land,8.5
+PRJ000940,APP103241,Emerald Gardens,Bengaluru,281199000.0,45,Residential,Land,9.2
+PRJ000941,APP103253,Maple Towers,Hyderabad,376269000.0,32,Commercial,Land,6.3
+PRJ000942,APP103255,Maple Square,Hyderabad,227856000.0,34,Residential,Foundation,11.1
+PRJ000943,APP103256,Urban Meadows,Pune,171967000.0,27,Mixed Use,Foundation,13.0
+PRJ000944,APP103259,Lakeview Residency,Bengaluru,284473000.0,38,Mixed Use,Foundation,14.5
+PRJ000945,APP103261,Skyline Park,Ahmedabad,831270000.0,44,Residential,Land,8.4
+PRJ000946,APP103263,Harmony Residency,Pune,238050000.0,31,Residential,Foundation,14.5
+PRJ000947,APP103265,Green Plaza,Nagpur,190401000.0,37,Residential,Foundation,14.1
+PRJ000948,APP103271,Silver Residency,Nagpur,765564000.0,28,Residential,Land,9.8
+PRJ000949,APP103272,Emerald Meadows,Hyderabad,884942000.0,39,Mixed Use,Land,2.0
+PRJ000950,APP103273,Heritage Greens,Chennai,309705000.0,24,Residential,Structure,43.5
+PRJ000951,APP103274,Emerald Greens,Chennai,884716000.0,36,Residential,Land,8.0
+PRJ000952,APP103276,Emerald Enclave,Mumbai,279446000.0,36,Residential,Foundation,10.5
+PRJ000953,APP103277,Royal Square,Pune,473565000.0,45,Mixed Use,Land,4.1
+PRJ000954,APP103278,Green Plaza,Delhi NCR,298337000.0,39,Mixed Use,Structure,35.7
+PRJ000955,APP103280,Urban Towers,Chennai,222132000.0,30,Mixed Use,Land,5.2
+PRJ000956,APP103304,Emerald Towers,Nagpur,429368000.0,27,Residential,Foundation,15.0
+PRJ000957,APP103306,Skyline Residency,Mumbai,227439000.0,27,Residential,Land,4.1
+PRJ000958,APP103307,Emerald Square,Pune,421205240.0,25,Residential,Land,7.2
+PRJ000959,APP103308,Maple Square,Pune,307597000.0,36,Residential,Foundation,10.2
+PRJ000960,APP103309,Urban Residency,Delhi NCR,353755000.0,46,Residential,Land,3.9
+PRJ000961,APP103310,Silver Park,Bengaluru,1328011000.0,47,Residential,Land,6.1
+PRJ000962,APP103312,Lakeview Towers,Pune,550243000.0,42,Residential,Foundation,29.2
+PRJ000963,APP103313,Emerald Gardens,Nashik,272079000.0,46,Commercial,Foundation,11.3
+PRJ000964,APP103319,Sunrise Gardens,Delhi NCR,302053000.0,40,Residential,Foundation,13.8
+PRJ000965,APP103325,Orchid Gardens,Hyderabad,686731000.0,39,Mixed Use,Land,8.3
+PRJ000966,APP103328,Lakeview Gardens,Ahmedabad,1385702000.0,41,Residential,Foundation,14.4
+PRJ000967,APP103329,Silver Meadows,Ahmedabad,579450000.0,35,Residential,Land,4.2
+PRJ000968,APP103332,Maple Park,Delhi NCR,513086940.0,24,Commercial,Land,9.1
+PRJ000969,APP103336,Sunrise Towers,Chennai,3000000000.0,25,Residential,Foundation,11.4
+PRJ000970,APP103338,Urban Greens,Nashik,2320899000.0,28,Residential,Land,1.2
+PRJ000971,APP103339,Orchid Meadows,Pune,188303320.0,31,Mixed Use,Foundation,11.8
+PRJ000972,APP103341,Skyline Park,Mumbai,329384000.0,40,Commercial,Foundation,12.3
+PRJ000973,APP103344,Skyline Square,Mumbai,127064000.0,37,Commercial,Land,8.4
+PRJ000974,APP103345,Skyline Enclave,Chennai,507748000.0,35,Residential,Foundation,13.9
+PRJ000975,APP103349,Lakeview Enclave,Pune,106754000.0,43,Residential,Foundation,28.3
+PRJ000976,APP103358,Orchid Gardens,Hyderabad,396738000.0,28,Residential,Land,5.5
+PRJ000977,APP103360,Royal Enclave,Nashik,613401000.0,26,Residential,Foundation,12.1
+PRJ000978,APP103364,Urban Gardens,Pune,1043877000.0,30,Commercial,Land,7.8
+PRJ000979,APP103369,Urban Enclave,Pune,443762000.0,44,Residential,Foundation,10.2
+PRJ000980,APP103371,Harmony Greens,Bengaluru,217103000.0,38,Residential,Foundation,33.8
+PRJ000981,APP103372,Lakeview Towers,Hyderabad,801551000.0,39,Residential,Foundation,10.4
+PRJ000982,APP103373,Orchid Park,Nagpur,470139000.0,46,Residential,Foundation,11.7
+PRJ000983,APP103378,Sunrise Enclave,Hyderabad,332101000.0,30,Residential,Foundation,12.2
+PRJ000984,APP103380,Green Greens,Delhi NCR,693121000.0,25,Mixed Use,Land,3.0
+PRJ000985,APP103387,Harmony Greens,Chennai,537033000.0,37,Residential,Land,0.6
+PRJ000986,APP103389,Harmony Heights,Chennai,873139000.0,32,Residential,Land,1.1
+PRJ000987,APP103392,Maple Plaza,Jaipur,186646000.0,40,Residential,Land,7.0
+PRJ000988,APP103393,Emerald Greens,Jaipur,1069474000.0,47,Commercial,Foundation,14.5
+PRJ000989,APP103394,Skyline Square,Delhi NCR,215244000.0,42,Residential,Foundation,24.2
+PRJ000990,APP103398,Orchid Residency,Bengaluru,466666000.0,26,Commercial,Foundation,13.9
+PRJ000991,APP103401,Royal Greens,Chennai,804197000.0,38,Commercial,Land,4.4
+PRJ000992,APP103405,Sunrise Gardens,Hyderabad,489594000.0,30,Residential,Land,2.1
+PRJ000993,APP103406,Orchid Towers,Nagpur,838322000.0,28,Commercial,Land,6.1
+PRJ000994,APP103416,Royal Square,Pune,784915000.0,46,Residential,Foundation,12.7
+PRJ000995,APP103418,Royal Residency,Bengaluru,322123000.0,30,Residential,Foundation,14.5
+PRJ000996,APP103422,Emerald Square,Bengaluru,182990000.0,35,Residential,Land,8.1
+PRJ000997,APP103424,Heritage Residency,Nashik,436673000.0,44,Residential,Land,5.7
+PRJ000998,APP103425,Green Meadows,Mumbai,105400000.0,24,Commercial,Structure,42.0
+PRJ000999,APP103426,Heritage Heights,Bengaluru,147053000.0,30,Residential,Land,6.4
+PRJ001000,APP103434,Green Meadows,Bengaluru,516014000.0,28,Residential,Land,4.5
+PRJ001001,APP103435,Heritage Square,Bengaluru,965230520.0,41,Commercial,Foundation,11.3
+PRJ001002,APP103440,Skyline Square,Mumbai,1031878000.0,46,Residential,Land,1.2
+PRJ001003,APP103448,Orchid Enclave,Bengaluru,216047000.0,44,Mixed Use,Foundation,11.7
+PRJ001004,APP103449,Lakeview Towers,Delhi NCR,270757000.0,25,Commercial,Foundation,14.3
+PRJ001005,APP103450,Heritage Heights,Delhi NCR,269266000.0,42,Residential,Land,1.5
+PRJ001006,APP103451,Royal Meadows,Ahmedabad,407626130.0,44,Mixed Use,Foundation,11.7
+PRJ001007,APP103453,Royal Park,Pune,375536000.0,33,Residential,Land,0.4
+PRJ001008,APP103455,Royal Plaza,Chennai,780216000.0,41,Residential,Land,1.9
+PRJ001009,APP103456,Lakeview Plaza,Bengaluru,1020984000.0,47,Residential,Land,4.4
+PRJ001010,APP103457,Emerald Heights,Chennai,254256000.0,28,Commercial,Foundation,15.0
+PRJ001011,APP103458,Urban Residency,Hyderabad,595753000.0,24,Mixed Use,Land,0.8
+PRJ001012,APP103469,Royal Meadows,Mumbai,355547000.0,40,Residential,Land,6.8
+PRJ001013,APP103474,Sunrise Gardens,Hyderabad,742412000.0,33,Residential,Land,6.6
+PRJ001014,APP103481,Harmony Heights,Chennai,342580000.0,43,Residential,Land,2.7
+PRJ001015,APP103482,Urban Heights,Hyderabad,523165000.0,38,Commercial,Foundation,14.7
+PRJ001016,APP103483,Sunrise Greens,Bengaluru,481804000.0,34,Mixed Use,Land,3.5
+PRJ001017,APP103491,Silver Plaza,Bengaluru,251513000.0,40,Mixed Use,Foundation,13.5
+PRJ001018,APP103494,Orchid Enclave,Delhi NCR,343411000.0,40,Residential,Land,8.1
+PRJ001019,APP103495,Orchid Park,Bengaluru,226953000.0,34,Mixed Use,Foundation,10.7
+PRJ001020,APP103497,Royal Park,Bengaluru,542758000.0,28,Residential,Foundation,11.2
+PRJ001021,APP103501,Sunrise Park,Bengaluru,444931000.0,40,Residential,Foundation,10.1
+PRJ001022,APP103502,Silver Enclave,Bengaluru,476289000.0,33,Residential,Foundation,12.1
+PRJ001023,APP103504,Orchid Plaza,Delhi NCR,126388000.0,26,Residential,Foundation,13.2
+PRJ001024,APP103506,Urban Residency,Mumbai,179968000.0,42,Residential,Land,2.1
+PRJ001025,APP103507,Lakeview Towers,Pune,360319000.0,29,Residential,Land,1.3
+PRJ001026,APP103508,Royal Square,Chennai,540884690.0,25,Residential,Land,6.8
+PRJ001027,APP103514,Maple Towers,Bengaluru,225170000.0,46,Residential,Land,1.6
+PRJ001028,APP103517,Silver Greens,Chennai,493384000.0,33,Residential,Land,8.9
+PRJ001029,APP103521,Skyline Greens,Pune,105116000.0,42,Commercial,Foundation,14.1
+PRJ001030,APP103523,Urban Park,Pune,455069000.0,42,Commercial,Land,7.7
+PRJ001031,APP103527,Lakeview Greens,Delhi NCR,1509862764.91,27,Residential,Land,2.5
+PRJ001032,APP103528,Heritage Square,Hyderabad,435469000.0,30,Residential,Foundation,25.2
+PRJ001033,APP103530,Green Residency,Pune,801447000.0,47,Residential,Land,8.0
+PRJ001034,APP103531,Heritage Meadows,Pune,421641000.0,45,Residential,Foundation,11.1
+PRJ001035,APP103532,Skyline Heights,Bengaluru,1048276000.0,29,Residential,Foundation,12.1
+PRJ001036,APP103534,Heritage Meadows,Pune,481371000.0,39,Residential,Foundation,11.3
+PRJ001037,APP103540,Emerald Square,Hyderabad,322154000.0,38,Mixed Use,Land,7.0
+PRJ001038,APP103544,Silver Square,Delhi NCR,250131000.0,36,Commercial,Foundation,13.1
+PRJ001039,APP103545,Maple Park,Chennai,263035000.0,48,Commercial,Land,8.1
+PRJ001040,APP103546,Heritage Towers,Pune,1043623000.0,40,Commercial,Foundation,10.2
+PRJ001041,APP103548,Orchid Plaza,Bengaluru,270931000.0,25,Mixed Use,Land,0.0
+PRJ001042,APP103549,Lakeview Gardens,Bengaluru,659937000.0,27,Mixed Use,Land,7.4
+PRJ001043,APP103550,Maple Towers,Jaipur,169424000.0,30,Residential,Foundation,23.3
+PRJ001044,APP103551,Harmony Plaza,Mumbai,117935000.0,24,Residential,Land,3.2
+PRJ001045,APP103552,Urban Square,Chennai,820226000.0,30,Residential,Land,4.5
+PRJ001046,APP103553,Orchid Square,Chennai,137915000.0,39,Commercial,Land,8.6
+PRJ001047,APP103556,Royal Square,Hyderabad,365486000.0,33,Residential,Land,1.1
+PRJ001048,APP103563,Green Heights,Bengaluru,216781000.0,30,Mixed Use,Foundation,10.7
+PRJ001049,APP103572,Silver Gardens,Delhi NCR,575096330.93,28,Residential,Land,5.9
+PRJ001050,APP103577,Emerald Park,Hyderabad,382863000.0,46,Residential,Land,3.3
+PRJ001051,APP103579,Emerald Square,Mumbai,113035000.0,24,Residential,Structure,42.4
+PRJ001052,APP103580,Sunrise Towers,Mumbai,1004304279.94,33,Residential,Land,9.9
+PRJ001053,APP103582,Green Enclave,Delhi NCR,1100533000.0,31,Residential,Land,5.0
+PRJ001054,APP103584,Silver Park,Chennai,823020431.87,38,Residential,Land,1.8
+PRJ001055,APP103585,Sunrise Plaza,Hyderabad,647737000.0,24,Residential,Land,7.3
+PRJ001056,APP103590,Heritage Towers,Pune,194662000.0,29,Residential,Foundation,11.6
+PRJ001057,APP103594,Sunrise Gardens,Ahmedabad,165158000.0,29,Residential,Land,7.7
+PRJ001058,APP103598,Emerald Heights,Ahmedabad,3000000000.0,47,Residential,Land,4.6
+PRJ001059,APP103600,Green Residency,Mumbai,80000000.0,25,Commercial,Land,1.7
+PRJ001060,APP103604,Green Meadows,Bengaluru,223510000.0,31,Residential,Land,3.4
+PRJ001061,APP103613,Harmony Heights,Bengaluru,597360000.0,29,Mixed Use,Foundation,11.9
+PRJ001062,APP103616,Sunrise Meadows,Nashik,572692000.0,34,Residential,Land,2.4
+PRJ001063,APP103619,Lakeview Greens,Delhi NCR,551673550.0,36,Residential,Foundation,14.7
+PRJ001064,APP103624,Green Meadows,Ahmedabad,240530000.0,47,Residential,Foundation,10.9
+PRJ001065,APP103628,Harmony Residency,Bengaluru,560708000.0,30,Residential,Land,6.0
+PRJ001066,APP103634,Royal Residency,Delhi NCR,481198000.0,31,Residential,Land,2.8
+PRJ001067,APP103636,Sunrise Gardens,Nashik,628967000.0,41,Residential,Land,7.0
+PRJ001068,APP103639,Orchid Enclave,Chennai,1208997563.98,24,Residential,Foundation,14.3
+PRJ001069,APP103642,Emerald Square,Bengaluru,610471000.0,44,Residential,Land,1.8
+PRJ001070,APP103644,Orchid Enclave,Pune,522798000.0,39,Residential,Land,3.7
+PRJ001071,APP103649,Heritage Gardens,Jaipur,755794000.0,24,Residential,Land,1.2
+PRJ001072,APP103650,Royal Enclave,Nashik,164609000.0,29,Commercial,Foundation,33.0
+PRJ001073,APP103653,Emerald Towers,Delhi NCR,519278000.0,36,Residential,Foundation,31.1
+PRJ001074,APP103664,Emerald Heights,Jaipur,203288000.0,31,Residential,Land,8.4
+PRJ001075,APP103665,Skyline Towers,Hyderabad,283980500.1,30,Residential,Land,4.5
+PRJ001076,APP103669,Urban Park,Chennai,1500237000.0,27,Residential,Foundation,14.5
+PRJ001077,APP103671,Urban Meadows,Delhi NCR,981153000.0,24,Mixed Use,Land,8.8
+PRJ001078,APP103672,Maple Park,Nashik,821217000.0,28,Residential,Foundation,14.4
+PRJ001079,APP103673,Harmony Heights,Mumbai,572148000.0,45,Residential,Land,5.6
+PRJ001080,APP103674,Royal Park,Mumbai,358115000.0,37,Residential,Land,2.2
+PRJ001081,APP103681,Urban Greens,Bengaluru,381505000.0,24,Residential,Land,1.0
+PRJ001082,APP103692,Lakeview Towers,Delhi NCR,654584000.0,38,Residential,Land,4.0
+PRJ001083,APP103694,Harmony Meadows,Bengaluru,488415000.0,29,Mixed Use,Foundation,28.2
+PRJ001084,APP103697,Royal Towers,Mumbai,1073553000.0,45,Residential,Foundation,11.5
+PRJ001085,APP103702,Urban Enclave,Nashik,1909183000.0,24,Commercial,Land,7.0
+PRJ001086,APP103706,Emerald Plaza,Mumbai,1039374000.0,46,Commercial,Land,4.0
+PRJ001087,APP103713,Green Square,Hyderabad,866190000.0,26,Residential,Foundation,13.5
+PRJ001088,APP103716,Sunrise Residency,Chennai,272463000.0,29,Residential,Land,8.7
+PRJ001089,APP103719,Heritage Plaza,Ahmedabad,797098000.0,46,Residential,Land,9.0
+PRJ001090,APP103728,Heritage Square,Ahmedabad,177736000.0,26,Residential,Foundation,12.3
+PRJ001091,APP103732,Maple Greens,Pune,1016058000.0,38,Residential,Foundation,10.1
+PRJ001092,APP103733,Orchid Greens,Pune,2728546000.0,47,Residential,Land,3.6
+PRJ001093,APP103735,Skyline Plaza,Delhi NCR,301113000.0,44,Residential,Foundation,14.3
+PRJ001094,APP103743,Harmony Park,Pune,1099003000.0,40,Residential,Land,2.4
+PRJ001095,APP103752,Sunrise Towers,Mumbai,202842000.0,45,Residential,Land,2.4
+PRJ001096,APP103757,Harmony Park,Mumbai,561036000.0,31,Residential,Land,9.7
+PRJ001097,APP103758,Urban Square,Mumbai,279455000.0,39,Residential,Land,8.7
+PRJ001098,APP103759,Silver Enclave,Mumbai,133521000.0,38,Mixed Use,Land,3.4
+PRJ001099,APP103761,Sunrise Greens,Nashik,812109000.0,36,Commercial,Foundation,27.1
+PRJ001100,APP103762,Emerald Heights,Bengaluru,176721000.0,24,Residential,Land,1.5
+PRJ001101,APP103763,Lakeview Gardens,Delhi NCR,345077000.0,30,Commercial,Land,7.1
+PRJ001102,APP103765,Green Greens,Delhi NCR,462698000.0,43,Residential,Foundation,27.5
+PRJ001103,APP103766,Heritage Gardens,Nashik,617250000.0,28,Residential,Foundation,13.4
+PRJ001104,APP103776,Heritage Meadows,Delhi NCR,216726000.0,25,Residential,Land,9.1
+PRJ001105,APP103778,Heritage Residency,Hyderabad,423611213.13,33,Residential,Foundation,11.9
+PRJ001106,APP103780,Orchid Residency,Hyderabad,375559548.32,41,Residential,Land,9.9
+PRJ001107,APP103782,Sunrise Towers,Pune,316647000.0,47,Mixed Use,Foundation,15.2
+PRJ001108,APP103783,Orchid Plaza,Pune,1093531000.0,45,Residential,Foundation,12.9
+PRJ001109,APP103784,Silver Gardens,Delhi NCR,508944000.0,31,Mixed Use,Land,9.2
+PRJ001110,APP103788,Orchid Meadows,Bengaluru,545733000.0,45,Commercial,Land,8.9
+PRJ001111,APP103796,Green Greens,Delhi NCR,340382000.0,39,Residential,Foundation,14.3
+PRJ001112,APP103799,Urban Square,Nagpur,89011000.0,28,Residential,Land,8.4
+PRJ001113,APP103807,Skyline Towers,Mumbai,185994000.0,35,Residential,Land,4.9
+PRJ001114,APP103812,Royal Square,Bengaluru,380735000.0,33,Residential,Land,6.3
+PRJ001115,APP103815,Lakeview Heights,Delhi NCR,412548000.0,48,Commercial,Land,8.3
+PRJ001116,APP103816,Skyline Gardens,Nashik,509996000.0,42,Residential,Foundation,13.1
+PRJ001117,APP103817,Maple Gardens,Nashik,166824900.0,42,Mixed Use,Foundation,12.6
+PRJ001118,APP103819,Harmony Heights,Hyderabad,475866910.0,44,Mixed Use,Land,6.0
+PRJ001119,APP103821,Royal Square,Pune,423589000.0,33,Residential,Land,7.3
+PRJ001120,APP103824,Silver Heights,Bengaluru,529913000.0,37,Mixed Use,Foundation,15.9
+PRJ001121,APP103829,Heritage Residency,Pune,743928000.0,24,Residential,Land,9.6
+PRJ001122,APP103839,Harmony Park,Pune,702361000.0,42,Residential,Foundation,12.0
+PRJ001123,APP103840,Harmony Enclave,Delhi NCR,758876000.0,31,Residential,Land,3.0
+PRJ001124,APP103844,Maple Park,Nagpur,1308700920.0,35,Residential,Land,9.5
+PRJ001125,APP103846,Lakeview Gardens,Nashik,642136040.0,34,Residential,Land,2.1
+PRJ001126,APP103848,Skyline Enclave,Mumbai,596910000.0,39,Residential,Foundation,12.6
+PRJ001127,APP103852,Lakeview Gardens,Pune,380443000.0,36,Mixed Use,Foundation,11.0
+PRJ001128,APP103856,Heritage Heights,Delhi NCR,894245000.0,38,Residential,Foundation,14.0
+PRJ001129,APP103857,Maple Heights,Hyderabad,602753000.0,34,Commercial,Land,4.3
+PRJ001130,APP103858,Harmony Plaza,Pune,81610000.0,31,Residential,Land,2.6
+PRJ001131,APP103863,Maple Square,Pune,912672000.0,45,Residential,Land,8.6
+PRJ001132,APP103864,Skyline Residency,Bengaluru,911411000.0,47,Residential,Land,0.9
+PRJ001133,APP103868,Harmony Square,Bengaluru,262402226.1,33,Commercial,Foundation,12.3
+PRJ001134,APP103875,Lakeview Plaza,Pune,227853000.0,40,Residential,Land,3.1
+PRJ001135,APP103877,Lakeview Greens,Pune,501370000.0,42,Residential,Land,2.0
+PRJ001136,APP103879,Lakeview Square,Jaipur,129066000.0,37,Commercial,Land,2.2
+PRJ001137,APP103882,Sunrise Gardens,Delhi NCR,213539000.0,33,Residential,Foundation,10.6
+PRJ001138,APP103894,Royal Square,Pune,314880000.0,29,Residential,Land,0.7
+PRJ001139,APP103896,Royal Residency,Hyderabad,412081000.0,42,Residential,Land,6.3
+PRJ001140,APP103901,Lakeview Enclave,Hyderabad,284895000.0,36,Residential,Land,2.7
+PRJ001141,APP103906,Sunrise Greens,Nagpur,255593724.16,27,Commercial,Foundation,11.7
+PRJ001142,APP103908,Skyline Meadows,Mumbai,356708000.0,38,Residential,Land,0.8
+PRJ001143,APP103911,Lakeview Towers,Ahmedabad,337449000.0,27,Commercial,Land,2.9
+PRJ001144,APP103915,Emerald Gardens,Mumbai,679965000.0,26,Residential,Foundation,11.6
+PRJ001145,APP103922,Maple Greens,Hyderabad,839875000.0,37,Commercial,Land,7.7
+PRJ001146,APP103930,Harmony Greens,Bengaluru,137659000.0,47,Commercial,Land,1.7
+PRJ001147,APP103931,Emerald Plaza,Mumbai,206788000.0,44,Residential,Foundation,14.9
+PRJ001148,APP103939,Silver Plaza,Ahmedabad,356000000.0,24,Residential,Land,5.6
+PRJ001149,APP103941,Heritage Residency,Pune,429876780.0,44,Residential,Land,6.3
+PRJ001150,APP103945,Silver Enclave,Mumbai,242696000.0,40,Residential,Foundation,24.0
+PRJ001151,APP103946,Green Gardens,Pune,1261035000.0,29,Mixed Use,Land,7.4
+PRJ001152,APP103955,Heritage Square,Hyderabad,226808000.0,48,Residential,Foundation,12.4
+PRJ001153,APP103959,Heritage Residency,Chennai,564730000.0,34,Commercial,Land,8.0
+PRJ001154,APP103960,Heritage Meadows,Chennai,318411000.0,42,Residential,Land,3.7
+PRJ001155,APP103973,Green Meadows,Bengaluru,425170000.0,46,Residential,Land,8.0
+PRJ001156,APP103974,Heritage Square,Ahmedabad,365438000.0,26,Commercial,Foundation,12.6
+PRJ001157,APP103976,Harmony Meadows,Jaipur,574368000.0,45,Residential,Land,4.2
+PRJ001158,APP103980,Maple Meadows,Delhi NCR,182800000.0,25,Commercial,Land,9.5
+PRJ001159,APP103981,Harmony Residency,Delhi NCR,466919000.0,26,Mixed Use,Land,8.7
+PRJ001160,APP103983,Emerald Square,Hyderabad,138952000.0,27,Mixed Use,Foundation,10.4
+PRJ001161,APP103987,Green Meadows,Bengaluru,175599652.04,29,Mixed Use,Land,5.4
+PRJ001162,APP103991,Heritage Towers,Pune,205699000.0,30,Residential,Foundation,19.6
+PRJ001163,APP103996,Emerald Plaza,Pune,110840000.0,34,Residential,Land,10.0
+PRJ001164,APP103997,Urban Meadows,Delhi NCR,353038000.0,29,Residential,Foundation,12.7
+PRJ001165,APP104003,Green Towers,Bengaluru,201974000.0,31,Mixed Use,Land,7.1
+PRJ001166,APP104004,Heritage Heights,Bengaluru,273871000.0,46,Residential,Land,2.1
+PRJ001167,APP104012,Skyline Gardens,Pune,343650000.0,30,Residential,Foundation,12.1
+PRJ001168,APP104015,Silver Meadows,Delhi NCR,676205000.0,36,Residential,Land,7.9
+PRJ001169,APP104016,Emerald Gardens,Hyderabad,252734465.05,24,Residential,Foundation,10.2
+PRJ001170,APP104017,Heritage Meadows,Bengaluru,363374000.0,31,Residential,Foundation,16.3
+PRJ001171,APP104019,Royal Enclave,Delhi NCR,187106000.0,31,Mixed Use,Foundation,11.8
+PRJ001172,APP104022,Heritage Residency,Delhi NCR,366618000.0,28,Residential,Land,5.6
+PRJ001173,APP104023,Maple Heights,Bengaluru,131734000.0,36,Residential,Foundation,13.3
+PRJ001174,APP104034,Silver Plaza,Bengaluru,339931000.0,39,Residential,Foundation,15.6
+PRJ001175,APP104041,Silver Park,Hyderabad,249158000.0,45,Residential,Land,0.1
+PRJ001176,APP104042,Orchid Enclave,Delhi NCR,735400000.0,34,Residential,Land,4.8
+PRJ001177,APP104043,Heritage Residency,Nagpur,483018000.0,32,Residential,Foundation,10.9
+PRJ001178,APP104048,Urban Square,Chennai,692639000.0,37,Residential,Foundation,10.8
+PRJ001179,APP104050,Sunrise Square,Hyderabad,182781000.0,25,Residential,Foundation,12.7
+PRJ001180,APP104062,Emerald Square,Ahmedabad,80000000.0,30,Residential,Land,3.2
+PRJ001181,APP104063,Maple Plaza,Delhi NCR,214015000.0,30,Residential,Land,8.9
+PRJ001182,APP104068,Harmony Meadows,Chennai,173310000.0,31,Residential,Foundation,15.3
+PRJ001183,APP104069,Urban Plaza,Bengaluru,864628000.0,30,Commercial,Land,3.4
+PRJ001184,APP104071,Harmony Enclave,Jaipur,546070000.0,35,Commercial,Land,0.7
+PRJ001185,APP104072,Silver Plaza,Pune,561007000.0,42,Residential,Land,9.4
+PRJ001186,APP104076,Harmony Plaza,Hyderabad,210865000.0,29,Residential,Foundation,13.4
+PRJ001187,APP104080,Emerald Enclave,Ahmedabad,213884000.0,42,Mixed Use,Land,9.0
+PRJ001188,APP104081,Emerald Enclave,Mumbai,165340000.0,36,Residential,Land,9.0
+PRJ001189,APP104082,Royal Greens,Delhi NCR,147292000.0,48,Commercial,Foundation,13.6
+PRJ001190,APP104095,Skyline Greens,Pune,1122188000.0,24,Residential,Land,4.9
+PRJ001191,APP104102,Heritage Heights,Bengaluru,291435000.0,45,Residential,Land,8.4
+PRJ001192,APP104106,Silver Gardens,Ahmedabad,250686000.0,47,Residential,Foundation,12.1
+PRJ001193,APP104107,Orchid Heights,Nagpur,471010000.0,34,Commercial,Land,2.9
+PRJ001194,APP104126,Green Greens,Mumbai,601636000.0,45,Residential,Foundation,10.5
+PRJ001195,APP104129,Harmony Towers,Nashik,783282000.0,32,Commercial,Land,1.2
+PRJ001196,APP104144,Lakeview Meadows,Pune,793793620.0,48,Residential,Land,5.5
+PRJ001197,APP104146,Emerald Meadows,Delhi NCR,556339000.0,27,Residential,Land,2.8
+PRJ001198,APP104147,Silver Park,Pune,470769000.0,47,Residential,Land,6.5
+PRJ001199,APP104148,Emerald Meadows,Hyderabad,338134000.0,29,Commercial,Foundation,17.7
+PRJ001200,APP104149,Emerald Enclave,Mumbai,383268000.0,46,Residential,Land,0.9
+PRJ001201,APP104160,Heritage Greens,Mumbai,1376888000.0,38,Commercial,Land,6.7
+PRJ001202,APP104161,Heritage Enclave,Delhi NCR,191432990.0,26,Residential,Land,5.9
+PRJ001203,APP104172,Heritage Plaza,Delhi NCR,226327000.0,35,Residential,Foundation,11.0
+PRJ001204,APP104173,Heritage Plaza,Nashik,385337000.0,45,Commercial,Land,0.2
+PRJ001205,APP104174,Orchid Enclave,Pune,228245000.0,35,Commercial,Land,9.5
+PRJ001206,APP104175,Heritage Towers,Mumbai,1300214000.0,35,Commercial,Land,0.7
+PRJ001207,APP104179,Heritage Plaza,Delhi NCR,237151000.0,47,Residential,Land,7.3
+PRJ001208,APP104180,Royal Gardens,Pune,211147000.0,41,Residential,Land,0.3
+PRJ001209,APP104181,Green Meadows,Pune,318316000.0,38,Residential,Foundation,24.1
+PRJ001210,APP104183,Green Heights,Mumbai,635935000.0,36,Commercial,Land,7.3
+PRJ001211,APP104186,Harmony Enclave,Mumbai,330597000.0,29,Residential,Land,7.2
+PRJ001212,APP104188,Emerald Heights,Bengaluru,746647000.0,26,Mixed Use,Land,1.1
+PRJ001213,APP104190,Urban Square,Mumbai,246849000.0,43,Residential,Foundation,11.8
+PRJ001214,APP104195,Lakeview Meadows,Mumbai,792724000.0,28,Residential,Land,4.0
+PRJ001215,APP104201,Silver Towers,Bengaluru,227211000.0,30,Residential,Land,7.1
+PRJ001216,APP104203,Orchid Towers,Pune,1097181000.0,38,Residential,Foundation,10.8
+PRJ001217,APP104207,Maple Park,Hyderabad,343326000.0,41,Mixed Use,Foundation,11.9
+PRJ001218,APP104212,Emerald Greens,Bengaluru,535894000.0,40,Residential,Foundation,15.0
+PRJ001219,APP104219,Maple Heights,Jaipur,896798000.0,24,Residential,Land,0.9
+PRJ001220,APP104222,Heritage Gardens,Nagpur,194857000.0,36,Residential,Foundation,14.8
+PRJ001221,APP104228,Heritage Heights,Delhi NCR,318558000.0,39,Residential,Land,3.8
+PRJ001222,APP104230,Maple Heights,Delhi NCR,161338000.0,32,Residential,Land,0.6
+PRJ001223,APP104232,Green Plaza,Hyderabad,301473000.0,41,Mixed Use,Land,9.3
+PRJ001224,APP104233,Skyline Meadows,Hyderabad,351269000.0,24,Residential,Foundation,13.1
+PRJ001225,APP104235,Sunrise Gardens,Ahmedabad,745181000.0,27,Commercial,Land,1.3
+PRJ001226,APP104242,Lakeview Plaza,Jaipur,176440000.0,40,Commercial,Land,9.2
+PRJ001227,APP104247,Urban Square,Pune,918210000.0,33,Residential,Foundation,10.2
+PRJ001228,APP104251,Heritage Meadows,Pune,80000000.0,45,Residential,Land,8.6
+PRJ001229,APP104255,Harmony Park,Pune,160595000.0,26,Residential,Land,3.9
+PRJ001230,APP104260,Urban Park,Mumbai,531731000.0,29,Mixed Use,Land,4.0
+PRJ001231,APP104264,Urban Square,Nagpur,392471000.0,46,Residential,Foundation,11.5
+PRJ001232,APP104266,Skyline Meadows,Pune,288904000.0,38,Mixed Use,Land,0.3
+PRJ001233,APP104275,Emerald Park,Hyderabad,341495000.0,28,Mixed Use,Land,3.6
+PRJ001234,APP104277,Emerald Meadows,Delhi NCR,456888000.0,47,Commercial,Foundation,12.6
+PRJ001235,APP104278,Maple Meadows,Bengaluru,441266730.0,47,Residential,Foundation,11.6
+PRJ001236,APP104279,Maple Towers,Mumbai,271344880.0,25,Mixed Use,Land,4.7
+PRJ001237,APP104282,Lakeview Plaza,Bengaluru,875287000.0,40,Residential,Land,0.8
+PRJ001238,APP104286,Urban Residency,Delhi NCR,1009446000.0,32,Mixed Use,Foundation,11.2
+PRJ001239,APP104293,Urban Heights,Pune,466583090.0,45,Residential,Foundation,10.3
+PRJ001240,APP104296,Royal Towers,Ahmedabad,250499000.0,24,Commercial,Land,1.9
+PRJ001241,APP104298,Heritage Residency,Delhi NCR,554796000.0,47,Residential,Foundation,10.9
+PRJ001242,APP104300,Maple Meadows,Bengaluru,1079446000.0,26,Residential,Land,9.3
+PRJ001243,APP104301,Silver Plaza,Pune,1184430000.0,31,Residential,Land,5.5
+PRJ001244,APP104304,Sunrise Plaza,Hyderabad,818423000.0,47,Residential,Land,8.7
+PRJ001245,APP104308,Orchid Towers,Pune,1316075000.0,31,Residential,Land,7.5
+PRJ001246,APP104311,Royal Towers,Mumbai,433930908.8,27,Residential,Foundation,22.6
+PRJ001247,APP104316,Heritage Enclave,Bengaluru,643217000.0,40,Residential,Foundation,14.3
+PRJ001248,APP104322,Green Plaza,Mumbai,433979000.0,31,Residential,Foundation,14.7
+PRJ001249,APP104328,Royal Towers,Pune,613045000.0,41,Residential,Land,1.4
+PRJ001250,APP104332,Maple Park,Jaipur,192574000.0,27,Residential,Land,5.5
+PRJ001251,APP104338,Urban Square,Delhi NCR,215732000.0,33,Mixed Use,Land,9.0
+PRJ001252,APP104343,Green Greens,Jaipur,277863000.0,36,Residential,Land,3.8
+PRJ001253,APP104345,Sunrise Towers,Delhi NCR,323731000.0,34,Residential,Land,2.3
+PRJ001254,APP104349,Orchid Plaza,Hyderabad,358131000.0,47,Residential,Land,9.8
+PRJ001255,APP104350,Sunrise Plaza,Pune,431740000.0,40,Residential,Foundation,12.7
+PRJ001256,APP104354,Maple Meadows,Pune,380850000.0,37,Residential,Foundation,10.7
+PRJ001257,APP104355,Sunrise Plaza,Ahmedabad,499948000.0,29,Residential,Land,1.9
+PRJ001258,APP104356,Orchid Park,Mumbai,654906000.0,38,Residential,Land,4.5
+PRJ001259,APP104359,Royal Towers,Bengaluru,1099764000.0,39,Residential,Land,4.1
+PRJ001260,APP104361,Silver Enclave,Ahmedabad,270220000.0,25,Residential,Land,1.7
+PRJ001261,APP104368,Royal Towers,Bengaluru,367233000.0,30,Commercial,Foundation,12.6
+PRJ001262,APP104370,Royal Plaza,Mumbai,229958000.0,29,Residential,Land,4.3
+PRJ001263,APP104371,Skyline Towers,Hyderabad,832152000.0,28,Residential,Land,8.5
+PRJ001264,APP104379,Maple Greens,Hyderabad,787311000.0,41,Residential,Land,5.7
+PRJ001265,APP104382,Sunrise Towers,Chennai,312729000.0,36,Commercial,Land,1.1
+PRJ001266,APP104384,Skyline Greens,Bengaluru,549152000.0,46,Mixed Use,Land,0.5
+PRJ001267,APP104385,Skyline Park,Ahmedabad,235497000.0,31,Residential,Foundation,10.4
+PRJ001268,APP104386,Orchid Park,Delhi NCR,1025133000.0,42,Residential,Land,9.4
+PRJ001269,APP104391,Sunrise Towers,Delhi NCR,89565000.0,48,Residential,Land,7.4
+PRJ001270,APP104393,Urban Park,Pune,2931430000.0,40,Residential,Land,2.7
+PRJ001271,APP104396,Green Square,Pune,516435000.0,25,Residential,Land,5.1
+PRJ001272,APP104403,Orchid Meadows,Nashik,494812000.0,33,Commercial,Land,7.6
+PRJ001273,APP104404,Sunrise Plaza,Pune,328605000.0,24,Mixed Use,Land,3.2
+PRJ001274,APP104410,Skyline Plaza,Ahmedabad,765098000.0,35,Residential,Land,8.6
+PRJ001275,APP104411,Emerald Square,Bengaluru,327087000.0,43,Residential,Foundation,12.6
+PRJ001276,APP104412,Royal Plaza,Hyderabad,522976000.0,30,Mixed Use,Land,2.7
+PRJ001277,APP104420,Silver Meadows,Pune,140355000.0,45,Residential,Foundation,14.0
+PRJ001278,APP104421,Silver Residency,Mumbai,626909000.0,41,Mixed Use,Land,7.6
+PRJ001279,APP104424,Green Meadows,Pune,190539000.0,46,Mixed Use,Foundation,14.7
+PRJ001280,APP104425,Heritage Gardens,Delhi NCR,123700000.0,36,Commercial,Foundation,14.5
+PRJ001281,APP104429,Heritage Plaza,Hyderabad,85924000.0,43,Residential,Land,1.0
+PRJ001282,APP104435,Harmony Greens,Jaipur,475172000.0,37,Mixed Use,Foundation,10.2
+PRJ001283,APP104440,Maple Towers,Mumbai,121275000.0,44,Residential,Land,3.6
+PRJ001284,APP104442,Emerald Greens,Mumbai,1199876000.0,33,Residential,Land,9.3
+PRJ001285,APP104446,Maple Greens,Delhi NCR,461231000.0,44,Residential,Foundation,13.3
+PRJ001286,APP104451,Lakeview Gardens,Bengaluru,673324000.0,36,Residential,Land,6.9
+PRJ001287,APP104457,Heritage Enclave,Mumbai,121768000.0,44,Residential,Foundation,15.8
+PRJ001288,APP104461,Maple Enclave,Pune,1267550000.0,40,Residential,Land,10.0
+PRJ001289,APP104462,Lakeview Residency,Bengaluru,516060000.0,32,Residential,Land,2.8
+PRJ001290,APP104466,Harmony Towers,Pune,383891000.0,46,Residential,Land,6.4
+PRJ001291,APP104468,Lakeview Gardens,Delhi NCR,414441000.0,32,Commercial,Foundation,12.5
+PRJ001292,APP104469,Emerald Gardens,Hyderabad,1395361000.0,42,Residential,Land,7.2
+PRJ001293,APP104473,Urban Gardens,Delhi NCR,638800000.0,35,Residential,Foundation,11.4
+PRJ001294,APP104474,Emerald Enclave,Nashik,1368688000.0,34,Residential,Land,2.2
+PRJ001295,APP104477,Skyline Greens,Nagpur,382842000.0,46,Commercial,Land,8.3
+PRJ001296,APP104478,Harmony Residency,Bengaluru,411613000.0,32,Residential,Land,7.6
+PRJ001297,APP104481,Orchid Residency,Bengaluru,289282000.0,39,Mixed Use,Land,5.8
+PRJ001298,APP104483,Green Plaza,Pune,258169000.0,43,Commercial,Foundation,12.6
+PRJ001299,APP104485,Heritage Gardens,Delhi NCR,379355000.0,37,Residential,Land,5.3
+PRJ001300,APP104495,Harmony Square,Delhi NCR,859528060.0,29,Mixed Use,Foundation,12.0
+PRJ001301,APP104497,Emerald Enclave,Nagpur,151641000.0,27,Residential,Land,1.1
+PRJ001302,APP104499,Royal Enclave,Nagpur,415961000.0,29,Residential,Land,6.6
+PRJ001303,APP104503,Royal Meadows,Bengaluru,311844000.0,31,Residential,Land,1.6
+PRJ001304,APP104505,Harmony Gardens,Mumbai,294285000.0,48,Residential,Foundation,12.7
+PRJ001305,APP104509,Lakeview Greens,Pune,332415000.0,25,Residential,Land,10.0
+PRJ001306,APP104519,Maple Heights,Pune,212355000.0,34,Mixed Use,Land,3.2
+PRJ001307,APP104520,Silver Plaza,Ahmedabad,280750000.0,36,Residential,Land,5.6
+PRJ001308,APP104526,Emerald Residency,Pune,494756000.0,30,Mixed Use,Land,1.9
+PRJ001309,APP104527,Sunrise Enclave,Nagpur,422545000.0,41,Residential,Foundation,13.3
+PRJ001310,APP104531,Heritage Greens,Nagpur,703252000.0,24,Residential,Foundation,13.4
+PRJ001311,APP104532,Silver Residency,Mumbai,179487000.0,45,Residential,Foundation,13.4
+PRJ001312,APP104534,Sunrise Square,Jaipur,159113000.0,45,Residential,Land,9.1
+PRJ001313,APP104537,Silver Square,Bengaluru,701425000.0,32,Commercial,Land,4.0
+PRJ001314,APP104543,Emerald Gardens,Pune,362477000.0,29,Residential,Land,6.8
+PRJ001315,APP104545,Orchid Greens,Mumbai,971132000.0,29,Residential,Land,10.0
+PRJ001316,APP104546,Emerald Residency,Chennai,242860000.0,37,Residential,Land,6.4
+PRJ001317,APP104551,Maple Towers,Pune,487048000.0,37,Residential,Land,0.9
+PRJ001318,APP104559,Green Plaza,Nagpur,587119000.0,43,Residential,Foundation,12.1
+PRJ001319,APP104560,Orchid Plaza,Nagpur,1190422000.0,28,Residential,Land,1.3
+PRJ001320,APP104562,Green Residency,Pune,348808000.0,35,Commercial,Land,9.4
+PRJ001321,APP104565,Green Square,Ahmedabad,531308000.0,27,Residential,Foundation,12.3
+PRJ001322,APP104572,Silver Heights,Nashik,324326330.0,28,Commercial,Land,9.2
+PRJ001323,APP104583,Urban Plaza,Mumbai,219092000.0,37,Commercial,Foundation,12.0
+PRJ001324,APP104585,Maple Plaza,Nashik,582890000.0,36,Residential,Foundation,14.4
+PRJ001325,APP104588,Royal Square,Hyderabad,230580000.0,47,Residential,Land,9.9
+PRJ001326,APP104589,Lakeview Enclave,Bengaluru,285544000.0,33,Residential,Land,3.7
+PRJ001327,APP104590,Emerald Square,Delhi NCR,500270000.0,43,Residential,Foundation,10.6
+PRJ001328,APP104594,Urban Gardens,Mumbai,864850000.0,38,Residential,Land,1.9
+PRJ001329,APP104597,Heritage Greens,Mumbai,350264000.0,34,Residential,Land,0.3
+PRJ001330,APP104599,Lakeview Greens,Bengaluru,164207000.0,45,Commercial,Land,9.0
+PRJ001331,APP104603,Silver Greens,Mumbai,452905000.0,25,Residential,Land,2.4
+PRJ001332,APP104604,Skyline Greens,Delhi NCR,587471000.0,37,Residential,Foundation,10.4
+PRJ001333,APP104606,Skyline Towers,Jaipur,199136000.0,31,Residential,Foundation,10.1
+PRJ001334,APP104608,Lakeview Towers,Bengaluru,316463000.0,47,Residential,Land,0.5
+PRJ001335,APP104612,Urban Square,Pune,474050000.0,30,Mixed Use,Foundation,15.6
+PRJ001336,APP104617,Urban Gardens,Delhi NCR,398470000.0,28,Residential,Foundation,19.4
+PRJ001337,APP104618,Royal Plaza,Nashik,453037000.0,26,Residential,Foundation,10.7
+PRJ001338,APP104620,Harmony Heights,Hyderabad,479627000.0,33,Residential,Foundation,14.3
+PRJ001339,APP104621,Harmony Enclave,Pune,211277000.0,30,Residential,Foundation,11.7
+PRJ001340,APP104627,Orchid Greens,Bengaluru,402420000.0,32,Mixed Use,Foundation,13.9
+PRJ001341,APP104629,Royal Enclave,Mumbai,163764000.0,30,Residential,Foundation,10.1
+PRJ001342,APP104634,Emerald Residency,Bengaluru,925717200.0,29,Residential,Foundation,11.8
+PRJ001343,APP104638,Skyline Meadows,Mumbai,608226000.0,38,Residential,Foundation,11.9
+PRJ001344,APP104645,Heritage Plaza,Mumbai,132032000.0,24,Residential,Land,1.8
+PRJ001345,APP104649,Maple Park,Bengaluru,938570000.0,24,Residential,Land,4.8
+PRJ001346,APP104652,Harmony Greens,Delhi NCR,234993000.0,31,Residential,Land,9.3
+PRJ001347,APP104653,Maple Towers,Mumbai,744609000.0,35,Mixed Use,Land,4.8
+PRJ001348,APP104655,Green Greens,Hyderabad,473057000.0,27,Residential,Foundation,13.1
+PRJ001349,APP104660,Maple Heights,Delhi NCR,480947000.0,48,Mixed Use,Land,0.8
+PRJ001350,APP104662,Heritage Towers,Hyderabad,192285000.0,26,Residential,Land,8.1
+PRJ001351,APP104665,Harmony Square,Mumbai,842504000.0,42,Residential,Land,4.9
+PRJ001352,APP104668,Harmony Square,Bengaluru,159155000.0,30,Residential,Land,5.1
+PRJ001353,APP104670,Maple Enclave,Mumbai,443705000.0,38,Residential,Foundation,12.5
+PRJ001354,APP104671,Skyline Plaza,Bengaluru,460928610.0,40,Residential,Land,0.2
+PRJ001355,APP104678,Sunrise Meadows,Delhi NCR,653589000.0,35,Residential,Foundation,12.4
+PRJ001356,APP104679,Lakeview Towers,Nashik,526505752.96,44,Residential,Foundation,14.6
+PRJ001357,APP104681,Green Towers,Hyderabad,452158000.0,43,Mixed Use,Land,0.7
+PRJ001358,APP104682,Green Park,Nagpur,497477000.0,27,Residential,Foundation,14.3
+PRJ001359,APP104684,Emerald Greens,Mumbai,397761000.0,46,Residential,Land,9.9
+PRJ001360,APP104701,Royal Greens,Delhi NCR,374142000.0,48,Mixed Use,Land,2.0
+PRJ001361,APP104706,Sunrise Square,Delhi NCR,412001000.0,48,Residential,Foundation,12.5
+PRJ001362,APP104707,Silver Heights,Nagpur,261436000.0,33,Residential,Land,1.8
+PRJ001363,APP104710,Urban Enclave,Bengaluru,698028000.0,37,Residential,Land,5.8
+PRJ001364,APP104714,Silver Residency,Jaipur,503544000.0,24,Commercial,Land,3.6
+PRJ001365,APP104717,Royal Towers,Bengaluru,424658000.0,44,Mixed Use,Land,5.8
+PRJ001366,APP104718,Harmony Heights,Ahmedabad,172213000.0,46,Residential,Land,2.2
+PRJ001367,APP104719,Lakeview Square,Ahmedabad,247515000.0,47,Residential,Land,5.7
+PRJ001368,APP104722,Skyline Towers,Mumbai,477313000.0,38,Residential,Land,8.5
+PRJ001369,APP104727,Orchid Gardens,Mumbai,206440000.0,47,Residential,Land,7.0
+PRJ001370,APP104731,Royal Plaza,Hyderabad,250565000.0,44,Residential,Land,7.8
+PRJ001371,APP104737,Green Towers,Ahmedabad,296096000.0,37,Residential,Foundation,13.4
+PRJ001372,APP104738,Lakeview Towers,Hyderabad,107124000.0,29,Residential,Foundation,12.8
+PRJ001373,APP104743,Silver Towers,Delhi NCR,546780000.0,36,Residential,Land,1.7
+PRJ001374,APP104749,Royal Heights,Hyderabad,339347000.0,46,Commercial,Foundation,11.0
+PRJ001375,APP104752,Maple Gardens,Mumbai,245045000.0,27,Residential,Foundation,11.9
+PRJ001376,APP104758,Sunrise Gardens,Hyderabad,258165000.0,35,Residential,Foundation,13.6
+PRJ001377,APP104763,Lakeview Gardens,Jaipur,269184000.0,48,Residential,Land,5.9
+PRJ001378,APP104764,Sunrise Plaza,Pune,461194000.0,39,Residential,Foundation,13.8
+PRJ001379,APP104765,Green Gardens,Jaipur,793194000.0,45,Commercial,Land,8.4
+PRJ001380,APP104766,Green Square,Hyderabad,495742000.0,28,Mixed Use,Land,7.0
+PRJ001381,APP104768,Skyline Greens,Mumbai,776987000.0,37,Mixed Use,Land,7.6
+PRJ001382,APP104772,Urban Greens,Mumbai,337034000.0,36,Residential,Land,6.2
+PRJ001383,APP104774,Harmony Gardens,Nagpur,603419000.0,47,Residential,Foundation,10.4
+PRJ001384,APP104778,Urban Square,Nagpur,400830000.0,34,Residential,Land,8.0
+PRJ001385,APP104784,Silver Meadows,Ahmedabad,375411000.0,28,Residential,Foundation,13.2
+PRJ001386,APP104788,Green Enclave,Hyderabad,286926000.0,33,Commercial,Land,7.0
+PRJ001387,APP104792,Royal Enclave,Chennai,1064594000.0,28,Residential,Land,0.8
+PRJ001388,APP104794,Maple Gardens,Bengaluru,215674000.0,37,Residential,Land,2.4
+PRJ001389,APP104805,Sunrise Towers,Pune,145831000.0,47,Residential,Land,6.2
+PRJ001390,APP104812,Emerald Square,Jaipur,237673000.0,26,Residential,Land,7.1
+PRJ001391,APP104813,Skyline Towers,Ahmedabad,142802000.0,34,Residential,Foundation,12.2
+PRJ001392,APP104817,Emerald Meadows,Bengaluru,486103000.0,36,Residential,Land,8.9
+PRJ001393,APP104819,Harmony Meadows,Jaipur,358324000.0,24,Residential,Land,2.5
+PRJ001394,APP104821,Green Park,Hyderabad,594026000.0,46,Residential,Land,4.5
+PRJ001395,APP104823,Lakeview Heights,Nagpur,1069136000.0,46,Residential,Land,8.0
+PRJ001396,APP104828,Heritage Plaza,Nashik,258322000.0,31,Residential,Foundation,11.9
+PRJ001397,APP104829,Royal Residency,Mumbai,1619976000.0,48,Residential,Foundation,10.6
+PRJ001398,APP104832,Urban Square,Pune,2353347000.0,39,Residential,Land,9.6
+PRJ001399,APP104833,Harmony Towers,Jaipur,222310000.0,34,Mixed Use,Land,3.8
+PRJ001400,APP104835,Harmony Square,Hyderabad,1397153000.0,42,Residential,Land,8.6
+PRJ001401,APP104840,Orchid Greens,Nashik,194453000.0,43,Mixed Use,Land,3.7
+PRJ001402,APP104844,Harmony Enclave,Mumbai,975543000.0,28,Residential,Land,1.0
+PRJ001403,APP104848,Skyline Enclave,Ahmedabad,954284000.0,27,Residential,Foundation,11.4
+PRJ001404,APP104852,Heritage Plaza,Pune,1149420000.0,46,Residential,Land,9.8
+PRJ001405,APP104858,Maple Gardens,Jaipur,1113722000.0,44,Residential,Foundation,14.8
+PRJ001406,APP104863,Lakeview Meadows,Nashik,153171000.0,38,Residential,Foundation,11.2
+PRJ001407,APP104874,Sunrise Towers,Bengaluru,809722000.0,47,Residential,Land,3.8
+PRJ001408,APP104879,Sunrise Greens,Pune,471220000.0,45,Residential,Land,0.4
+PRJ001409,APP104882,Urban Square,Nashik,429834000.0,42,Mixed Use,Land,6.5
+PRJ001410,APP104883,Lakeview Meadows,Hyderabad,408895000.0,38,Residential,Land,5.1
+PRJ001411,APP104887,Silver Gardens,Chennai,473517000.0,28,Residential,Land,7.7
+PRJ001412,APP104888,Skyline Residency,Hyderabad,1136403000.0,41,Commercial,Land,5.6
+PRJ001413,APP104900,Sunrise Park,Pune,468970000.0,34,Commercial,Land,0.7
+PRJ001414,APP104901,Lakeview Greens,Pune,234750000.0,42,Residential,Land,2.4
+PRJ001415,APP104909,Silver Park,Delhi NCR,1005230870.0,41,Residential,Land,5.4
+PRJ001416,APP104918,Maple Park,Delhi NCR,643467000.0,45,Residential,Land,8.8
+PRJ001417,APP104921,Sunrise Residency,Nashik,395450000.0,28,Residential,Land,2.6
+PRJ001418,APP104922,Maple Plaza,Bengaluru,254568000.0,33,Residential,Land,2.7
+PRJ001419,APP104923,Emerald Gardens,Chennai,889220000.0,36,Residential,Land,3.5
+PRJ001420,APP104925,Orchid Greens,Pune,720287000.0,33,Residential,Foundation,11.1
+PRJ001421,APP104927,Harmony Park,Hyderabad,182624000.0,37,Mixed Use,Foundation,11.5
+PRJ001422,APP104929,Harmony Greens,Mumbai,212695000.0,38,Residential,Land,7.3
+PRJ001423,APP104930,Harmony Greens,Jaipur,646000000.0,41,Residential,Land,0.8
+PRJ001424,APP104942,Maple Park,Bengaluru,546849000.0,39,Residential,Foundation,14.1
+PRJ001425,APP104943,Urban Gardens,Ahmedabad,406764000.0,36,Residential,Foundation,13.0
+PRJ001426,APP104946,Skyline Towers,Nashik,187639000.0,42,Commercial,Land,4.5
+PRJ001427,APP104947,Green Towers,Pune,325152000.0,45,Residential,Land,1.4
+PRJ001428,APP104949,Orchid Plaza,Nagpur,561646000.0,31,Residential,Land,7.4
+PRJ001429,APP104951,Heritage Park,Pune,223417000.0,41,Residential,Land,2.5
+PRJ001430,APP104955,Harmony Towers,Jaipur,250544000.0,44,Residential,Land,5.7
+PRJ001431,APP104959,Orchid Residency,Hyderabad,275922000.0,35,Residential,Land,6.0
+PRJ001432,APP104961,Green Greens,Jaipur,214128000.0,38,Residential,Land,4.7
+PRJ001433,APP104963,Heritage Heights,Pune,1512471000.0,24,Residential,Foundation,13.7
+PRJ001434,APP104967,Orchid Square,Mumbai,109678000.0,26,Commercial,Land,5.8
+PRJ001435,APP104970,Silver Park,Pune,420940000.0,31,Commercial,Land,1.7
+PRJ001436,APP104971,Sunrise Enclave,Delhi NCR,159339000.0,27,Residential,Land,8.6
+PRJ001437,APP104972,Lakeview Plaza,Hyderabad,447564230.0,43,Residential,Foundation,13.3
+PRJ001438,APP104976,Urban Square,Pune,769107620.0,28,Residential,Land,3.5
+PRJ001439,APP104979,Lakeview Plaza,Nagpur,493046000.0,39,Residential,Land,7.6
+PRJ001440,APP104980,Emerald Square,Pune,106398000.0,42,Mixed Use,Land,5.7
+PRJ001441,APP104981,Harmony Gardens,Mumbai,135286000.0,25,Residential,Foundation,10.1
+PRJ001442,APP104986,Sunrise Heights,Bengaluru,286272000.0,46,Residential,Land,4.7
+PRJ001443,APP104987,Sunrise Greens,Ahmedabad,146619000.0,25,Commercial,Land,3.8
+PRJ001444,APP104991,Sunrise Residency,Nashik,344859000.0,47,Residential,Foundation,14.4
+PRJ001445,APP104996,Green Towers,Ahmedabad,524397000.0,39,Residential,Foundation,12.4
+PRJ001446,APP105003,Royal Square,Mumbai,839280000.0,41,Residential,Foundation,10.5
+PRJ001447,APP105004,Lakeview Square,Ahmedabad,388948000.0,24,Residential,Land,9.8
+PRJ001448,APP105006,Urban Plaza,Jaipur,469874000.0,46,Mixed Use,Foundation,14.0
+PRJ001449,APP105010,Harmony Plaza,Pune,1138564000.0,41,Residential,Land,0.9
+PRJ001450,APP105011,Skyline Plaza,Mumbai,491072000.0,26,Residential,Land,6.6
+PRJ001451,APP105013,Sunrise Park,Delhi NCR,154450000.0,38,Commercial,Land,9.3
+PRJ001452,APP105016,Heritage Meadows,Pune,310024000.0,24,Residential,Land,1.9
+PRJ001453,APP105017,Sunrise Park,Nashik,171588000.0,38,Mixed Use,Foundation,14.9
+PRJ001454,APP105018,Royal Residency,Ahmedabad,230559000.0,42,Residential,Foundation,10.3
+PRJ001455,APP105025,Harmony Meadows,Pune,429623000.0,46,Residential,Foundation,11.4
+PRJ001456,APP105027,Sunrise Plaza,Ahmedabad,645973000.0,48,Residential,Foundation,14.5
+PRJ001457,APP105028,Silver Square,Pune,212803000.0,30,Residential,Land,8.7
+PRJ001458,APP105029,Sunrise Plaza,Mumbai,1320792000.0,26,Residential,Foundation,13.7
+PRJ001459,APP105034,Harmony Residency,Hyderabad,659334000.0,43,Residential,Land,5.6
+PRJ001460,APP105037,Green Gardens,Chennai,105703000.0,34,Residential,Foundation,13.8
+PRJ001461,APP105044,Heritage Residency,Mumbai,305061000.0,32,Residential,Land,7.6
+PRJ001462,APP105052,Royal Park,Jaipur,287547000.0,31,Residential,Foundation,11.6
+PRJ001463,APP105060,Skyline Plaza,Delhi NCR,243784000.0,41,Residential,Land,4.1
+PRJ001464,APP105061,Orchid Enclave,Nashik,155793000.0,38,Residential,Land,7.1
+PRJ001465,APP105062,Heritage Heights,Hyderabad,396619000.0,48,Commercial,Land,8.3
+PRJ001466,APP105079,Silver Meadows,Hyderabad,553292000.0,33,Commercial,Land,7.7
+PRJ001467,APP105082,Silver Heights,Delhi NCR,305570550.0,27,Residential,Foundation,13.9
+PRJ001468,APP105085,Emerald Enclave,Mumbai,236713000.0,43,Residential,Land,6.9
+PRJ001469,APP105095,Emerald Greens,Hyderabad,264029673.59,26,Residential,Foundation,13.1
+PRJ001470,APP105098,Skyline Plaza,Pune,310582000.0,33,Residential,Land,1.7
+PRJ001471,APP105100,Lakeview Towers,Delhi NCR,168767000.0,30,Mixed Use,Land,3.2
+PRJ001472,APP105104,Heritage Residency,Mumbai,548488000.0,46,Residential,Land,2.6
+PRJ001473,APP105107,Green Heights,Delhi NCR,88727000.0,28,Residential,Land,2.7
+PRJ001474,APP105108,Urban Meadows,Pune,306328000.0,39,Commercial,Land,8.8
+PRJ001475,APP105112,Heritage Towers,Nagpur,1162425000.0,41,Residential,Land,1.5
+PRJ001476,APP105114,Emerald Towers,Nashik,215366000.0,44,Mixed Use,Foundation,10.1
+PRJ001477,APP105115,Emerald Greens,Bengaluru,575207000.0,47,Residential,Foundation,13.1
+PRJ001478,APP105117,Silver Towers,Hyderabad,233499000.0,29,Residential,Foundation,13.8
+PRJ001479,APP105120,Harmony Residency,Ahmedabad,135274450.0,48,Residential,Land,0.8
+PRJ001480,APP105128,Harmony Residency,Mumbai,899636000.0,39,Mixed Use,Land,3.7
+PRJ001481,APP105129,Harmony Park,Bengaluru,818451000.0,44,Residential,Land,6.6
+PRJ001482,APP105130,Skyline Enclave,Hyderabad,329337000.0,36,Residential,Land,0.2
+PRJ001483,APP105136,Royal Meadows,Delhi NCR,826539000.0,28,Residential,Foundation,10.1
+PRJ001484,APP105147,Skyline Park,Delhi NCR,851962000.0,42,Residential,Land,6.8
+PRJ001485,APP105148,Maple Square,Bengaluru,845819000.0,32,Residential,Land,6.4
+PRJ001486,APP105150,Silver Enclave,Nashik,228315000.0,30,Commercial,Land,2.3
+PRJ001487,APP105151,Emerald Square,Bengaluru,267533000.0,46,Residential,Land,1.0
+PRJ001488,APP105155,Skyline Meadows,Hyderabad,632742000.0,43,Residential,Foundation,13.3
+PRJ001489,APP105156,Urban Enclave,Chennai,1424310000.0,45,Residential,Land,9.0
+PRJ001490,APP105157,Lakeview Square,Delhi NCR,90291000.0,29,Residential,Land,5.2
+PRJ001491,APP105158,Heritage Heights,Mumbai,360800000.0,31,Residential,Foundation,13.2
+PRJ001492,APP105165,Heritage Enclave,Bengaluru,179768000.0,42,Residential,Land,1.8
+PRJ001493,APP105168,Sunrise Meadows,Nagpur,371939000.0,46,Residential,Land,6.0
+PRJ001494,APP105171,Green Meadows,Nashik,353282000.0,38,Residential,Land,1.1
+PRJ001495,APP105174,Urban Gardens,Pune,558469000.0,44,Residential,Foundation,11.9
+PRJ001496,APP105175,Silver Square,Chennai,2784442000.0,40,Residential,Foundation,13.2
+PRJ001497,APP105179,Lakeview Park,Bengaluru,462726000.0,34,Residential,Land,4.3
+PRJ001498,APP105182,Skyline Park,Mumbai,1370001000.0,43,Residential,Foundation,12.3
+PRJ001499,APP105186,Skyline Square,Delhi NCR,336990000.0,35,Residential,Foundation,14.3
+PRJ001500,APP105188,Maple Heights,Delhi NCR,1034858000.0,26,Residential,Land,3.5
+PRJ001501,APP105189,Royal Towers,Bengaluru,380314000.0,42,Residential,Foundation,14.5
