@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Generated and potentially record-level data
+data/
+Data/
+model/
+Model/
+Tableau_Extract/
+sample_data/
+*.csv
+*.parquet
+*.xlsx
+
+# Power BI files may embed underlying records
+*.pbix
+*.pbit
+
+# Local exports and temporary files
+*.zip
+*.log
+.DS_Store
+Thumbs.db
