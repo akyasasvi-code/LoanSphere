@@ -22,14 +22,13 @@ LoanSphere is an end-to-end analytics portfolio project that simulates a loan-or
 
 Python (pandas, NumPy, Matplotlib, Seaborn, SciPy, scikit-learn), CSV, Google Colab, and Microsoft Power BI Desktop.
 
-## Planned Power BI pages
+## Power BI report pages
 
 1. Executive Overview
 2. Portfolio Analysis
 3. Application Funnel
 4. Lender Performance
 5. Partner Performance
-6. Data Quality Monitoring
 
 ## Repository contents
 
@@ -38,7 +37,6 @@ Python (pandas, NumPy, Matplotlib, Seaborn, SciPy, scikit-learn), CSV, Google Co
 - `documentation/`: project notes and validation summaries
 - `presentations/`: stage walkthrough presentations
 - `outputs/charts/`: selected analytical visuals
-- `powerbi/`: report screenshots and, after review, the PBIX deliverable
 
 Large applicant-level datasets, intermediate model tables, simulation ground-truth files, and the PBIX file are intentionally excluded from this public curated repository pending a separate review.
 
