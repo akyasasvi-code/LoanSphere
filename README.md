@@ -240,7 +240,7 @@ LoanSphere/
 │   ├── LoanSphere_Part_06_End_to_End_Code_Walkthrough.pptx
 │   └── LoanSphere_Part_07_End_to_End_Code_Walkthrough.pptx
 │
-├── schema/
+├── Schema/
 │   ├── loansphere_data_dictionary.csv
 │   ├── LOANSPHERE_DATA_DICTIONARY.md
 │   └── relationships.csv
