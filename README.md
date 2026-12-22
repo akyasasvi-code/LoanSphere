@@ -16,7 +16,7 @@ LoanSphere is an end-to-end analytics portfolio project that simulates a loan-or
 | 05 | Portfolio Analysis |
 | 06 | Relational Model Construction |
 | 07 | Data Dictionary Generation |
-| 10 | Power BI Dashboard Development |
+| 08 | Power BI Dashboard Development |
 
 ## Technology
 
