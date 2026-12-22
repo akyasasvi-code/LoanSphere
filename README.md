@@ -18,8 +18,6 @@ LoanSphere is an end-to-end analytics portfolio project that simulates a loan-or
 | 07 | Data Dictionary Generation |
 | 10 | Power BI Dashboard Development |
 
-Parts 08 and 09 are intentionally omitted from this portfolio workflow.
-
 ## Technology
 
 Python (pandas, NumPy, Matplotlib, Seaborn, SciPy, scikit-learn), CSV, Google Colab, and Microsoft Power BI Desktop.
