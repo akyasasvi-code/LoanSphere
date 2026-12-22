@@ -1,34 +1,142 @@
 # LoanSphere
 ## Synthetic Loan Origination, Data Quality & Portfolio Analytics
 
-LoanSphere is an end-to-end analytics portfolio project that simulates a loan-origination lifecycle and analyses portfolio, lender, partner, and data-quality outcomes.
+LoanSphere is an end-to-end analytics portfolio project that simulates a multi-lender loan origination ecosystem. It follows applications from partner sourcing and initial submission through data validation, lender eligibility assessment, offer generation, application journey tracking and disbursement. The project combines data engineering practices, business-rule simulation, data quality analysis, portfolio analytics and business intelligence reporting.
 
-**All entities, applicants, policies, and outcomes are fictional simulation data.** The project is for learning and technical demonstration; it does not represent real lending decisions or actual financial-institution policies.
+**Simulation disclaimer:** Applicants, partners, lenders, policies and outcomes are fictional. The project is intended for learning and technical demonstration; it does not represent real lending decisions, actual financial institutions or real lender policies.
 
-## Project workflow
+## Business problem
 
-| Part | Workstream |
+A multi-lender loan origination process involves data arriving from different sourcing partners and moving through multiple operational stages. Inconsistent input records, duplicate submissions, incomplete documentation and varying lender eligibility criteria can make it difficult to maintain reliable reporting and understand portfolio performance.
+
+LoanSphere models these challenges in a simulated environment and demonstrates how structured data preparation, validation, business rules and analytics can support operational monitoring and business decisions.
+
+## Project objective
+
+The objective is to build an end-to-end analytical view of a simulated loan origination process by:
+
+- Generating interconnected loan application and partner datasets.
+- Identifying and remediating data quality issues.
+- Applying configurable lender eligibility and business rules.
+- Simulating application lifecycle events and disbursement outcomes.
+- Analysing portfolio, lender and sourcing-partner performance.
+- Building a relational data model and documenting its structure.
+- Presenting business metrics through Power BI dashboards.
+
+## Project scope
+
+| Workstream | Scope |
 |---|---|
-| 01 | Synthetic Raw Data Generation |
-| 02 | Data Cleaning & Remediation |
-| 03 | Lender Policies & Business Rules Engine |
-| 04 | Application Journey Simulation |
-| 05 | Portfolio Analysis |
-| 06 | Relational Model Construction |
-| 07 | Data Dictionary Generation |
-| 08 | Power BI Dashboard Development |
+| 01 — Synthetic Raw Data Generation | Generate application, partner and supporting operational datasets. |
+| 02 — Data Cleaning & Remediation | Profile records, identify data quality issues and apply remediation rules. |
+| 03 — Lender Policies & Business Rules Engine | Evaluate application eligibility against configurable simulated lender policies. |
+| 04 — Application Journey Simulation | Simulate application lifecycle events, stage progression and outcomes. |
+| 05 — Portfolio Analysis | Prepare portfolio-level, lender-level and partner-level analytical outputs. |
+| 06 — Relational Model Construction | Build and validate a relational model for the simulated loan ecosystem. |
+| 07 — Data Dictionary Generation | Document table structures, fields, relationships and validation definitions. |
+| 08 — Power BI Dashboard Development | Develop business reporting pages for executive, portfolio, funnel, lender and partner analysis. |
 
-## Technology
+## Dataset overview
 
-Python (pandas, NumPy, Matplotlib, Seaborn, SciPy, scikit-learn), CSV, Google Colab, and Microsoft Power BI Desktop.
+The project uses interconnected synthetic datasets designed to represent a multi-lender loan origination workflow.
 
-## Power BI report pages
+| Component | Overview |
+|---|---|
+| Loan applications | 5,000 base applications across Housing and Construction Finance, with additional duplicate lead submissions introduced for data quality scenarios. |
+| Sourcing partners | 20 simulated partners across DSA, Fintech and Aggregator channels. |
+| Lenders | 6 fictional lending institutions with configurable eligibility policies. |
+| Application journey | 8 lifecycle stages, from Lead Created through Disbursed. |
+| Business rules | Configurable lender policy criteria and rule evaluation traces. |
+| Relational model | 23 tables covering applications, applicants, lenders, partners, offers, events and related entities. |
+| Data quality scenarios | Simulated duplicates and other controlled data defects used to test validation and remediation. |
+
+All dataset counts and scenarios describe the generated simulation data and may change if the notebooks are rerun with different settings.
+
+## Key business metrics
+
+The analytical outputs and Power BI report focus on metrics such as:
+
+- **Application volume:** total and unique applications, including product and channel breakdowns.
+- **Application funnel:** stage-wise application counts, progression and drop-offs.
+- **Approval and disbursement:** approval rate, disbursement rate and disbursed application volume.
+- **Disbursement value:** total amount disbursed and comparisons across lenders and products.
+- **Turnaround time:** average recorded time to disbursement and stage-level turnaround analysis.
+- **Lender performance:** applications evaluated, eligibility rate, offered interest rates and disbursement outcomes.
+- **Partner performance:** partner conversion, sourcing quality and partner-level risk indicators.
+- **Data quality:** defect categories, rule-level issues and the impact of data quality flags.
+
+Metric definitions should be interpreted in the context of the synthetic data and the calculation logic in the analytical outputs.
+
+## Architecture and workflow
+
+The project follows a staged workflow from data generation to business reporting:
+
+```text
+Synthetic Source Data
+        |
+        v
+Data Cleaning & Remediation
+        |
+        v
+Lender Policies & Business Rules Engine
+        |
+        v
+Application Journey Simulation
+        |
+        v
+Portfolio Analysis & Analytical Extracts
+        |
+        v
+Relational Model & Data Dictionary
+        |
+        v
+Power BI Business Reporting
+```
+
+### Power BI report pages
 
 1. Executive Overview
 2. Portfolio Analysis
 3. Application Funnel
 4. Lender Performance
 5. Partner Performance
+
+## Technology
+
+- **Programming and analysis:** Python, pandas, NumPy
+- **Visualisation and statistics:** Matplotlib, Seaborn, SciPy
+- **Machine learning library exposure:** scikit-learn
+- **Development environment:** Google Colab, Jupyter Notebook
+- **Data formats:** CSV, JSON
+- **Business intelligence:** Microsoft Power BI Desktop
+
+## How to run the project
+
+The project notebooks are available in Google Colab. Use the following order to follow the development workflow:
+
+1. Open the Part 01 notebook and run the synthetic data generation workflow.
+2. Run Part 02 to clean and remediate the generated source data.
+3. Run Part 03 to configure and evaluate the simulated lender business rules.
+4. Run Part 04 to simulate application journey events and outcomes.
+5. Run Part 05 to generate portfolio analysis outputs and analytical extracts.
+6. Run Part 06 to construct and validate the relational model.
+7. Run Part 07 to generate the data dictionary and relationship documentation.
+8. Open the Power BI report in Power BI Desktop and connect or refresh the required project extracts as configured in the report.
+
+**Environment:** The notebooks are designed for Google Colab. Install or import the libraries specified in each notebook. Run the notebooks in sequence so that the required input files are generated before downstream stages are executed. If running locally, update file paths to match your local project directory.
+
+## Skills demonstrated
+
+- Python-based data preparation and analysis
+- Pandas and NumPy for data manipulation
+- Data profiling, validation and quality remediation
+- Business rules and eligibility logic
+- Synthetic data generation and simulation
+- Exploratory data analysis and statistical analysis
+- Portfolio and operational KPI development
+- Relational data modelling and data dictionary documentation
+- Power BI reporting and dashboard development
+- Translating operational scenarios into business metrics and insights
 
 ## Repository structure
 
@@ -167,8 +275,4 @@ The notebooks are also available in Google Colab:
 
 ## Data and simulation notes
 
-The datasets, applicant profiles, lenders, partners, policies, and outcomes are synthetic. Ground-truth files contain simulation reference information used to assess generated data and remediation logic. Lender rules are illustrative simulation assumptions.
-
-## Project status
-
-Parts 01–07 have been developed. Power BI dashboard development and final validation are in progress.
+The datasets, applicant profiles, lenders, partners, policies and outcomes are synthetic. Ground-truth files contain simulation reference information used to assess generated data and remediation logic. Lender rules are illustrative simulation assumptions.
