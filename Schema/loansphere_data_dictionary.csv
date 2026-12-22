@@ -1,0 +1,344 @@
+layer,table_name,column_name,ordinal,data_type,nullable,key_definition,semantic_category,validation_rule,description
+raw,stg_applications_raw,application_id,1,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,lead_id,2,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,created_date,3,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,source_channel,4,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,partner_id,5,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,city,6,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,product_type,7,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,applicant_name,8,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,dob,9,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,pan,10,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,mobile,11,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,employment_type,12,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,income_period,13,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,applicant_income,14,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,co_applicant_present,15,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,co_applicant_name,16,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,co_applicant_income,17,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,existing_emi_monthly,18,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,cibil_score,19,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,amount_unit,20,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,loan_amount_requested,21,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,tenure_value,22,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,tenure_unit,23,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,roi_quoted,24,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,property_value,25,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,ltv_declared_pct,26,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,project_cost,27,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,promoter_equity,28,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,collateral_value,29,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,rera_status,30,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,rera_number,31,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,approval_status,32,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,dscr,33,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,project_duration_months,34,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,bsa_status,35,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,bsa_avg_monthly_credit,36,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,bsa_avg_eod_balance,37,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,bsa_cheque_bounces_6m,38,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,ocr_pan,39,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,ocr_name,40,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,ocr_income_monthly,41,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_applications_raw,ocr_confidence,42,STRING,True,,text,,As received from applications_raw.csv. Application records as received from the simulated origination process. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,partner_id,1,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,partner_name,2,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,partner_type,3,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,city_base,4,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,tier,5,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,onboarding_date,6,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,commission_pct_housing,7,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,commission_pct_cf,8,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_dsa_partners_raw,status,9,STRING,True,,text,,As received from dsa_partners_raw.csv. Channel partner and DSA master records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,application_id,1,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,doc_type,2,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,required,3,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,status,4,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,received_date,5,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,idp_extracted,6,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_document_checklist_raw,idp_confidence,7,STRING,True,,text,,As received from document_checklist_raw.csv. Document checklist and document-processing records as received. Values may contain source-format inconsistencies.
+raw,stg_cf_stage_plan_raw,application_id,1,STRING,True,,text,,As received from cf_stage_plan_raw.csv. Construction-finance project stage plan records as received. Values may contain source-format inconsistencies.
+raw,stg_cf_stage_plan_raw,stage_name,2,STRING,True,,text,,As received from cf_stage_plan_raw.csv. Construction-finance project stage plan records as received. Values may contain source-format inconsistencies.
+raw,stg_cf_stage_plan_raw,planned_pct,3,STRING,True,,text,,As received from cf_stage_plan_raw.csv. Construction-finance project stage plan records as received. Values may contain source-format inconsistencies.
+raw,stg_cf_stage_plan_raw,planned_month_offset_pct,4,STRING,True,,text,,As received from cf_stage_plan_raw.csv. Construction-finance project stage plan records as received. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,application_id,1,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,stage_seq,2,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,stage_name,3,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,stage_entered_at,4,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,stage_exited_at,5,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,tat_hours,6,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,rework_hours,7,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,outcome,8,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_journey_events_raw,drop_reason,9,STRING,True,,text,,As received from journey_events_raw.csv. Application lifecycle event records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_application_status_raw,application_id,1,STRING,True,,text,,As received from application_status_raw.csv. Application status records before journey remediation. Values may contain source-format inconsistencies.
+raw,stg_application_status_raw,application_status,2,STRING,True,,text,,As received from application_status_raw.csv. Application status records before journey remediation. Values may contain source-format inconsistencies.
+model,dim_applicant,applicant_id,1,STRING,False,PK,id,regex:^APL\d{6}$,Unique person ID
+model,dim_applicant,applicant_name,2,STRING,True,:: text,:: Fictional name; NULL if missing in source,,
+model,dim_applicant,applicant_type,3,STRING,False,:: category,in:Individual|Promoter,Promoter = construction-finance borrower,
+model,dim_applicant,age,4,INT64,True,:: count,range:21-70,Age in years at application; NULL for co-applicants (not captured),
+model,dim_applicant,date_of_birth,5,DATE,True,:: date,:: Cleaned DOB,,
+model,dim_applicant,employment_type,6,STRING,True,:: category,in:Salaried|Self-Employed Professional|Self-Employed Business|Developer/Promoter,Standardised employment type; NULL for co-applicants,
+model,dim_applicant,city,7,STRING,True,:: category,:: Standardised city,,
+model,dim_applicant,state,8,STRING,True,:: category,:: State derived from city,,
+model,dim_applicant,pan_masked,9,STRING,True,:: text,regex:^[A-Z0-9]{5}\*{4}[A-Z0-9]$,First 5 + last char of PAN; middle masked,
+model,dim_applicant,pan_hash,10,STRING,True,:: text,":: SHA-256 (salted, synthetic) of cleaned PAN; identity key for duplicate detection",,
+model,dim_applicant,mobile_hash,11,STRING,True,:: text,":: SHA-256 (salted, synthetic) of 10-digit mobile; secondary identity key",,
+model,dim_applicant,pan_available,12,BOOL,True,:: flag,:: Valid PAN captured; NULL for co-applicants,,
+model,dim_applicant,aadhaar_available,13,BOOL,True,:: flag,:: Aadhaar KYC document received; NULL for co-applicants,,
+model,dim_applicant,source_type,14,STRING,False,:: category,in:SYNTHETIC,Always SYNTHETIC,
+model,dim_applicant,created_at,15,TIMESTAMP,False,:: ts,:: Synthetic record creation time,,
+model,dim_lender,lender_id,1,STRING,False,PK,id,regex:^L\d{2}$,Lender ID
+model,dim_lender,lender_name,2,STRING,False,:: text,:: Fictional lender name,,
+model,dim_lender,lender_type,3,STRING,False,:: category,in:Bank|HFC|NBFC,Lender type,
+model,dim_lender,supports_housing,4,BOOL,False,:: flag,:: Offers housing loans,,
+model,dim_lender,supports_construction_finance,5,BOOL,False,:: flag,:: Offers construction finance,,
+model,dim_lender,policy_note,6,STRING,False,:: text,:: States that policy is illustrative,,
+model,dim_lender,source_type,7,STRING,False,:: category,in:SYNTHETIC,Always SYNTHETIC,
+model,dim_lender,created_at,8,TIMESTAMP,False,:: ts,:: Synthetic record creation time,,
+model,dim_channel_partner,dsa_id,1,STRING,False,PK,id,regex:^P\d{3}$,Partner ID
+model,dim_channel_partner,dsa_name,2,STRING,False,:: text,:: Fictional partner name,,
+model,dim_channel_partner,channel_type,3,STRING,False,:: category,in:DSA|Fintech|Digital Partner,Aggregator in raw maps to Digital Partner,
+model,dim_channel_partner,city,4,STRING,True,:: category,:: Operating city,,
+model,dim_channel_partner,tier,5,STRING,False,:: category,in:Gold|Silver|Bronze,Commission tier,
+model,dim_channel_partner,commission_rate_housing_pct,6,NUMERIC,False,:: pct,range:0-5,Illustrative commission on disbursed housing amount,
+model,dim_channel_partner,commission_rate_cf_pct,7,NUMERIC,False,:: pct,range:0-5,Illustrative commission on released CF tranches,
+model,dim_channel_partner,onboarding_date,8,DATE,True,:: date,:: Cleaned onboarding date,,
+model,dim_channel_partner,partner_status,9,STRING,False,:: category,in:Active|Inactive|Onboarding,Partner status,
+model,dim_channel_partner,source_type,10,STRING,False,:: category,in:SYNTHETIC,Always SYNTHETIC,
+model,dim_channel_partner,created_at,11,TIMESTAMP,False,:: ts,:: Synthetic record creation time,,
+model,dim_date,date_key,1,INT64,False,PK,id,range:20000101-20991231,YYYYMMDD
+model,dim_date,calendar_date,2,DATE,False,:: date,:: Actual date,,
+model,dim_date,year,3,INT64,False,:: count,:: Calendar year,,
+model,dim_date,quarter,4,INT64,False,:: count,range:1-4,Calendar quarter,
+model,dim_date,month,5,INT64,False,:: count,range:1-12,Month number,
+model,dim_date,month_name,6,STRING,False,:: category,:: Month name,,
+model,dim_date,week_number,7,INT64,False,:: count,range:1-53,ISO week number,
+model,dim_date,day_name,8,STRING,False,:: category,:: Day of week,,
+model,dim_date,is_weekend,9,BOOL,False,:: flag,:: Saturday or Sunday,,
+model,bridge_application_applicant,application_id,1,STRING,False,PK+FK:fact_loan_application.application_id,id,:: Application,
+model,bridge_application_applicant,applicant_id,2,STRING,False,PK+FK:dim_applicant.applicant_id,id,:: Applicant,
+model,bridge_application_applicant,applicant_role,3,STRING,False,:: category,in:Primary|Co-Applicant,Role in the application,
+model,bridge_application_applicant,declared_monthly_income_inr,4,NUMERIC,True,:: amount_inr,range:0-100000000,"Income stated on the form, normalised to monthly INR; NULL if not provided",
+model,bridge_application_applicant,ocr_monthly_income_inr,5,NUMERIC,True,:: amount_inr,range:0-100000000,Income extracted by OCR/IDP (monthly basis); NULL if not extracted,
+model,bridge_application_applicant,verified_monthly_income_inr,6,NUMERIC,True,:: amount_inr,range:0-100000000,Income after OCR-vs-form reconciliation; NULL if not verified,
+model,bridge_application_applicant,income_used_in_bre_inr,7,NUMERIC,True,:: amount_inr,range:0-100000000,Income actually passed to the BRE (co-applicant gap = 0),
+model,bridge_application_applicant,income_recon_status,8,STRING,True,:: category,in:MATCH|RESOLVED_UNIT_CONFUSION|MINOR_MISMATCH|RESOLVED_BY_BSA|MAJOR_MISMATCH|NO_OCR|NOT_VERIFIED|DATA_GAP|NA,Outcome of income reconciliation (see remediation R10),
+model,bridge_application_applicant,income_share_pct,9,NUMERIC,True,:: pct,range:0-100,Share of household income used in BRE,
+model,bridge_application_applicant,data_gap_flag,10,BOOL,False,:: flag,:: True when a co-applicant is recorded but income is missing,,
+model,fact_loan_application,application_id,1,STRING,False,PK,id,regex:^APP\d{6}$,Application ID
+model,fact_loan_application,loan_type,2,STRING,False,:: category,in:Housing Loan|Construction Finance,Product,
+model,fact_loan_application,application_date,3,DATE,False,:: date,:: Application creation date,,
+model,fact_loan_application,primary_applicant_id,4,STRING,False,FK:dim_applicant.applicant_id,id,:: Primary applicant / promoter,
+model,fact_loan_application,originating_dsa_id,5,STRING,True,FK:dim_channel_partner.dsa_id,id,:: Partner that submitted the first lead; NULL for direct / unattributed,
+model,fact_loan_application,source_channel,6,STRING,False,:: category,in:Direct Digital|DSA|Fintech|Bank Referral|Unattributed,Standardised channel (Unattributed = partner channel but no partner ID),
+model,fact_loan_application,source_system,7,STRING,False,:: category,in:LOS_WEB|MOBILE_APP|DSA_PORTAL|API_PARTNER,Derived from channel (Direct Digital split web/mobile by seeded draw),
+model,fact_loan_application,city,8,STRING,False,:: category,:: Application city,,
+model,fact_loan_application,state,9,STRING,False,:: category,:: Application state,,
+model,fact_loan_application,requested_amount_inr,10,NUMERIC,True,:: amount_inr,range:1-100000000000,Requested loan amount in INR; NULL only when the source unit could not be inferred (rule R03c),
+model,fact_loan_application,selected_offer_id,11,STRING,True,FK:fact_loan_offers.offer_id,id,:: Offer taken forward (routed offer); NULL if no offer generated,
+model,fact_loan_application,application_status,12,STRING,False,:: category,in:Lead|Application Started|Submitted|Documents Pending|Under Review|Bureau Rejected|Eligible|Offer Generated|Sanctioned|Rejected|Withdrawn|Disbursed,"Current status, re-derived from the event history (Lead and Eligible reserved, unused by simulation)",
+model,fact_loan_application,application_status_source,13,STRING,False,:: category,in:Lead|Application Started|Submitted|Documents Pending|Under Review|Bureau Rejected|Eligible|Offer Generated|Sanctioned|Rejected|Withdrawn|Disbursed,Status exactly as recorded by the source system (kept so the correction is visible; ~3% disagreed with the history),
+model,fact_loan_application,final_stage_passed,14,STRING,False,:: category,:: Last funnel stage completed,,
+model,fact_loan_application,drop_stage,15,STRING,True,:: category,:: Stage where the application dropped or is currently stalled,,
+model,fact_loan_application,drop_reason,16,STRING,True,:: text,:: Reason for drop; NULL if not dropped,,
+model,fact_loan_application,needs_manual_review,17,BOOL,False,:: flag,:: Any major data-quality flag raised,,
+model,fact_loan_application,dq_issue_count,18,INT64,False,:: count,range:0-50,Number of data-quality flags on the record,
+model,fact_loan_application,total_tat_days,19,NUMERIC,True,:: number,range:0-1000,Lead creation to last completed event,
+model,fact_loan_application,anomaly_score,20,NUMERIC,True,:: ratio,range:0-1,Isolation Forest anomaly score (higher = more unusual); NULL for duplicate leads,
+model,fact_loan_application,is_statistical_outlier,21,BOOL,False,:: flag,":: Flagged by the Isolation Forest (about 2% per product); reviewed, never altered",,
+model,fact_loan_application,source_type,22,STRING,False,:: category,in:SYNTHETIC,Always SYNTHETIC,
+model,fact_loan_application,created_at,23,TIMESTAMP,False,:: ts,:: Record creation timestamp,,
+model,fact_loan_application,updated_at,24,TIMESTAMP,False,:: ts,:: Latest event timestamp,,
+model,fact_lead,lead_id,1,STRING,False,PK,id,regex:^LEAD\d{6}$,Unique submission ID
+model,fact_lead,raw_application_id,2,STRING,False,:: id,regex:^APP\d{6}$,ID of the raw-layer row this submission came from,
+model,fact_lead,application_id,3,STRING,False,FK:fact_loan_application.application_id,id,:: Master application (duplicates point to the first lead's application),
+model,fact_lead,applicant_id,4,STRING,False,FK:dim_applicant.applicant_id,id,:: Resolved applicant,
+model,fact_lead,dsa_id,5,STRING,True,FK:dim_channel_partner.dsa_id,id,:: Partner on THIS submission; may differ from the master (channel conflict),
+model,fact_lead,source_channel,6,STRING,False,:: category,in:Direct Digital|DSA|Fintech|Bank Referral|Unattributed,Standardised channel,
+model,fact_lead,lead_date,7,DATE,False,:: date,:: Submission date,,
+model,fact_lead,lead_reference,8,STRING,True,:: text,:: Partner / source reference as received,,
+model,fact_lead,lead_status,9,STRING,False,:: category,in:New|Converted|Duplicate|Rejected,Converted = application submitted; Duplicate = later lead for same borrower,
+model,fact_lead,duplicate_flag,10,BOOL,False,:: flag,:: Duplicate detection result,,
+model,fact_lead,duplicate_of_lead_id,11,STRING,True,FK:fact_lead.lead_id,id,:: First lead for this borrower,
+model,fact_lead,channel_conflict,12,BOOL,False,:: flag,:: Duplicate submitted via a different partner than the first lead,,
+model,fact_lead,source_type,13,STRING,False,:: category,in:SYNTHETIC,Always SYNTHETIC,
+model,fact_application_events,event_id,1,STRING,False,PK,id,regex:^EVT\d{7}$,Event ID
+model,fact_application_events,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_application_events,stage_name,3,STRING,False,:: category,in:Lead|Application|KYC|Bureau|Documents|Offer|Sanction|Disbursement,Funnel stage,
+model,fact_application_events,stage_entered_at,4,TIMESTAMP,False,:: ts,:: When the stage started,,
+model,fact_application_events,event_date,5,TIMESTAMP,False,:: ts,":: When the stage ended (or started, if still pending)",,
+model,fact_application_events,stage_status,6,STRING,False,:: category,in:Completed|Failed|Pending,Stage outcome,
+model,fact_application_events,tat_hours,7,NUMERIC,True,:: number,range:0-100000,Stage turnaround time (base + rework),
+model,fact_application_events,rework_hours,8,NUMERIC,True,:: number,range:0-100000,Part of TAT caused by data-quality / document rework,
+model,fact_application_events,exception_reason,9,STRING,True,:: text,:: Failure reason; NULL if completed,,
+model,fact_application_events,exception_group,10,STRING,True,:: category,":: Reason group (Document checklist, Bureau, Eligibility (BRE), ...)",,
+model,fact_application_events,is_imputed,11,BOOL,False,:: flag,:: Timestamp repaired or event inserted by remediation (rules R19-R21),,
+model,fact_application_events,event_source,12,STRING,False,:: category,in:SIMULATION_ENGINE,Simulated LOS event,
+model,fact_application_events,source_type,13,STRING,False,:: category,in:SYNTHETIC,Always SYNTHETIC,
+model,fact_documents,document_id,1,STRING,False,PK,id,regex:^DOC\d{8}$,Document ID
+model,fact_documents,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_documents,applicant_id,3,STRING,False,FK:dim_applicant.applicant_id,id,:: Applicant the document belongs to,
+model,fact_documents,document_type,4,STRING,False,:: category,:: Checklist document type,,
+model,fact_documents,is_required,5,BOOL,False,:: flag,:: Required for credit processing,,
+model,fact_documents,document_status,6,STRING,False,:: category,in:Received|Pending|Rejected|Expired,Checklist status,
+model,fact_documents,received_date,7,DATE,True,:: date,:: Date received; NULL if not received,,
+model,fact_documents,form_value,8,STRING,True,:: text,":: Value as submitted on the form (PAN, name or income); NULL where no value is compared",,
+model,fact_documents,ocr_value,9,STRING,True,:: text,:: Value extracted by OCR/IDP,,
+model,fact_documents,ocr_match_status,10,STRING,False,:: category,in:Match|Mismatch|Not Checked,Form vs OCR comparison,
+model,fact_documents,verification_status,11,STRING,False,:: category,in:Verified|Pending|Pending Review|Rejected|Expired,Verification outcome,
+model,fact_documents,mismatch_reason,12,STRING,True,:: text,:: Why form and OCR differ,,
+model,fact_documents,corrected_value,13,STRING,True,:: text,:: Approved corrected value; NULL if none,,
+model,fact_documents,correction_method,14,STRING,True,:: category,in:AUTO_RULE|BSA_CORROBORATED|MANUAL_REQUIRED,How the correction was made,
+model,fact_documents,idp_extracted,15,BOOL,False,:: flag,:: Extracted by IDP,,
+model,fact_documents,idp_confidence,16,NUMERIC,True,:: ratio,range:0-1,IDP confidence,
+model,fact_documents,is_blocking_gap,17,BOOL,False,:: flag,:: Required document not received (blocks credit processing),,
+model,fact_bureau,bureau_record_id,1,STRING,False,PK,id,regex:^BUR\d{6}$,Bureau record ID
+model,fact_bureau,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_bureau,applicant_id,3,STRING,False,FK:dim_applicant.applicant_id,id,:: Applicant,
+model,fact_bureau,bureau_score_raw,4,INT64,True,:: count,":: Score code exactly as received (-1 / 0 = no history, 9999 = invalid)",,
+model,fact_bureau,bureau_score,5,INT64,True,:: count,range:300-900,Cleaned score; NULL for no history / invalid,
+model,fact_bureau,bureau_status,6,STRING,False,:: category,in:Success|No History|Failed,Pull outcome,
+model,fact_bureau,report_date,7,DATE,True,:: date,:: Bureau pull date,,
+model,fact_bureau,enquiry_count,8,INT64,True,:: count,:: Not simulated; always NULL,,
+model,fact_bank_statement,bsa_id,1,STRING,False,PK,id,regex:^BSA\d{6}$,BSA record ID
+model,fact_bank_statement,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_bank_statement,applicant_id,3,STRING,False,FK:dim_applicant.applicant_id,id,:: Applicant,
+model,fact_bank_statement,monthly_credit_inr,4,NUMERIC,True,:: amount_inr,range:0-100000000,Average monthly credits,
+model,fact_bank_statement,monthly_obligation_inr,5,NUMERIC,True,:: amount_inr,range:0-100000000,Declared existing EMI (proxy),
+model,fact_bank_statement,average_balance_inr,6,NUMERIC,True,:: amount_inr,range:0-1000000000,Average EOD balance,
+model,fact_bank_statement,cheque_bounces_6m,7,INT64,True,:: count,range:0-100,Cheque bounces in last 6 months,
+model,fact_bank_statement,analysis_status,8,STRING,False,:: category,in:Completed|Failed|Not Initiated,BSA outcome,
+model,fact_bank_statement,bsa_exception,9,STRING,True,:: text,:: Exception description,,
+model,fact_housing_loan,application_id,1,STRING,False,PK+FK:fact_loan_application.application_id,id,:: Application,
+model,fact_housing_loan,property_value_inr,2,NUMERIC,True,:: amount_inr,range:300000-300000000,"Property value, normalised to INR",
+model,fact_housing_loan,loan_amount_requested_inr,3,NUMERIC,True,:: amount_inr,range:100000-250000000,"Requested loan, normalised to INR",
+model,fact_housing_loan,tenure_months,4,INT64,True,:: count,range:12-360,Requested tenure in months,
+model,fact_housing_loan,quoted_roi_pct,5,NUMERIC,True,:: pct,range:6-18,"ROI quoted to the customer, as percentage points",
+model,fact_housing_loan,existing_emi_inr,6,NUMERIC,True,:: amount_inr,range:0-10000000,Existing monthly EMI obligations,
+model,fact_housing_loan,source_ltv_pct,7,NUMERIC,True,:: pct,:: LTV declared on the form (as received; may be wrong),,
+model,fact_housing_loan,source_foir_pct,8,NUMERIC,True,:: pct,:: Not provided by any source; always NULL,,
+model,fact_housing_loan,ltv_pct,9,NUMERIC,True,:: pct,range:0-100,Standardised LTV = loan / property value,
+model,fact_housing_loan,proposed_emi_ref_inr,10,NUMERIC,True,:: amount_inr,:: EMI at the reference ROI,,
+model,fact_housing_loan,foir_ref_pct,11,NUMERIC,True,:: pct,:: Standardised FOIR at reference ROI on verified household income,,
+model,fact_construction_project,project_id,1,STRING,False,PK,id,regex:^PRJ\d{6}$,Project ID
+model,fact_construction_project,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_construction_project,project_name,3,STRING,False,:: text,:: Fictional project name,,
+model,fact_construction_project,city,4,STRING,False,:: category,:: Project city,,
+model,fact_construction_project,project_cost_inr,5,NUMERIC,True,:: amount_inr,range:50000000-5000000000,Total project cost in INR,
+model,fact_construction_project,project_duration_months,6,INT64,True,:: count,range:12-72,Planned construction duration,
+model,fact_construction_project,project_type,7,STRING,False,:: category,in:Residential|Commercial|Mixed Use,Project type,
+model,fact_construction_project,current_stage,8,STRING,False,:: category,in:Land|Foundation|Structure|Finishing|Completed,Derived from completion_pct,
+model,fact_construction_project,completion_pct,9,NUMERIC,False,:: pct,range:0-100,Physical completion,
+model,fact_construction_finance,application_id,1,STRING,False,PK+FK:fact_loan_application.application_id,id,:: Application,
+model,fact_construction_finance,project_id,2,STRING,False,FK:fact_construction_project.project_id,id,:: Project,
+model,fact_construction_finance,promoter_equity_inr,3,NUMERIC,True,:: amount_inr,:: Promoter contribution,,
+model,fact_construction_finance,requested_finance_inr,4,NUMERIC,True,:: amount_inr,:: Requested loan,,
+model,fact_construction_finance,dscr,5,NUMERIC,True,:: ratio,range:0-10,Debt service coverage ratio,
+model,fact_construction_finance,collateral_value_inr,6,NUMERIC,True,:: amount_inr,:: Collateral value,,
+model,fact_construction_finance,rera_status,7,STRING,False,:: category,in:Registered|Not Required|Pending|Not Registered,Applied maps to Pending; Not Applicable maps to Not Required,
+model,fact_construction_finance,rera_number,8,STRING,True,:: text,:: RERA registration number; NULL if missing,,
+model,fact_construction_finance,rera_verified,9,BOOL,False,:: flag,:: Registered AND a registration number is present,,
+model,fact_construction_finance,approval_status,10,STRING,False,:: category,in:Approved|Partial|Pending|Rejected,Statutory approvals (Partial added to original draft),
+model,fact_construction_finance,promoter_equity_pct,11,NUMERIC,True,:: pct,range:0-100,Equity / project cost,
+model,fact_construction_finance,ltc_pct,12,NUMERIC,True,:: pct,range:0-200,Loan / project cost,
+model,fact_construction_finance,collateral_coverage_x,13,NUMERIC,True,:: ratio,:: Collateral value / loan,,
+model,fact_project_stage,project_stage_id,1,STRING,False,PK,id,regex:^PST\d{7}$,Milestone ID
+model,fact_project_stage,project_id,2,STRING,False,FK:fact_construction_project.project_id,id,:: Project,
+model,fact_project_stage,application_id,3,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_project_stage,stage_name,4,STRING,False,:: category,in:Plinth / Foundation|Slab 1-5|Slab 6-10|Finishing & Services|Possession / OC,Milestone,
+model,fact_project_stage,stage_group,5,STRING,False,:: category,in:Foundation|Structure|Finishing|Handover,Grouping used in the original draft,
+model,fact_project_stage,planned_pct,6,NUMERIC,False,:: pct,range:0-100,Share of the sanction planned for this milestone (rescaled to total 100),
+model,fact_project_stage,plan_basis,7,STRING,False,:: category,in:SANCTIONED|REQUESTED,Amount the plan is computed on,
+model,fact_project_stage,planned_disbursement_inr,8,NUMERIC,True,:: amount_inr,:: Planned tranche,,
+model,fact_project_stage,actual_disbursement_inr,9,NUMERIC,True,:: amount_inr,:: Released amount; NULL if not disbursed,,
+model,fact_project_stage,due_date,10,DATE,True,:: date,:: Planned release date,,
+model,fact_project_stage,stage_completion_pct,11,NUMERIC,True,:: pct,range:0-100,"100 if released, 0 if scheduled, NULL if delayed (not simulated)",
+model,fact_project_stage,stage_status,12,STRING,False,:: category,in:Pending|In Progress|Completed,Milestone status,
+model,fact_project_stage,certification_status,13,STRING,False,:: category,in:Certified|Pending|Not Due,Milestone certification,
+model,bre_policy_config,policy_row_id,1,STRING,False,PK,id,regex:^PR\d{5}$,Row ID
+model,bre_policy_config,policy_id,2,STRING,False,:: id,":: Policy bundle (global, or lender x loan type)",,
+model,bre_policy_config,lender_id,3,STRING,True,FK:dim_lender.lender_id,id,:: NULL for global rules,
+model,bre_policy_config,loan_type,4,STRING,True,:: category,in:Housing Loan|Construction Finance,NULL for global rules,
+model,bre_policy_config,rule_code,5,STRING,False,:: category,:: Configurable rule,,
+model,bre_policy_config,parameter_name,6,STRING,False,:: text,:: Key in bre_config.json,,
+model,bre_policy_config,slab_min,7,NUMERIC,True,:: number,:: Lower bound of a slab (e.g. CIBIL band),,
+model,bre_policy_config,slab_max,8,NUMERIC,True,:: number,":: Upper bound of a slab (e.g. loan size, income); NULL = open-ended",,
+model,bre_policy_config,parameter_value,9,NUMERIC,True,:: number,:: Numeric parameter,,
+model,bre_policy_config,parameter_text,10,STRING,True,:: text,:: Text / list parameter (lists joined with |),,
+model,bre_policy_config,config_ref,11,STRING,False,:: text,:: Path in bre_config.json,,
+model,bre_decision_results,decision_id,1,STRING,False,PK,id,regex:^DEC\d{7}$,Decision ID
+model,bre_decision_results,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,bre_decision_results,lender_id,3,STRING,False,FK:dim_lender.lender_id,id,:: Lender,
+model,bre_decision_results,policy_id,4,STRING,False,:: id,:: Policy bundle applied,,
+model,bre_decision_results,loan_type,5,STRING,False,:: category,in:Housing Loan|Construction Finance,Product,
+model,bre_decision_results,evaluated_in_funnel,6,BOOL,False,:: flag,:: Application reached the Offer stage,,
+model,bre_decision_results,eligibility_status,7,STRING,False,:: category,in:Eligible|Not Eligible,BRE outcome (Review not used),
+model,bre_decision_results,offer_type,8,STRING,False,:: category,in:Full|Reduced|None,Full = >=99% of ask; Reduced = >= min fulfilment,
+model,bre_decision_results,requested_amount_inr,9,NUMERIC,True,:: amount_inr,:: Requested amount; NULL when unresolved (R03c),,
+model,bre_decision_results,eligible_amount_inr,10,NUMERIC,False,:: amount_inr,:: Amount the lender would approve (0 if not eligible),,
+model,bre_decision_results,fulfilment_pct,11,NUMERIC,False,:: pct,range:0-100,Eligible / requested,
+model,bre_decision_results,roi_pct,12,NUMERIC,True,:: pct,:: Offered ROI,,
+model,bre_decision_results,tenure_months,13,INT64,True,:: count,:: Offered tenure,,
+model,bre_decision_results,emi_inr,14,NUMERIC,True,:: amount_inr,:: EMI on the offer (CF: indicative),,
+model,bre_decision_results,foir_pct,15,NUMERIC,True,:: pct,:: FOIR on the offer (housing only),,
+model,bre_decision_results,binding_constraint,16,STRING,True,:: category,in:NONE|LTV|FOIR|LTC,Constraint that limited the amount,
+model,bre_decision_results,decision_reason,17,STRING,False,:: category,:: ELIGIBLE_FULL / ELIGIBLE_REDUCED or the first failed rule,,
+model,bre_decision_results,failed_rules,18,STRING,True,:: text,:: All failed rules joined with |,,
+model,bre_decision_results,offer_rank,19,INT64,True,:: count,:: 1 = routed (best) offer,,
+model,bre_decision_results,is_routed,20,BOOL,False,:: flag,:: Routed by routing policy,,
+model,bre_decision_results,decision_timestamp,21,TIMESTAMP,True,:: ts,:: When the BRE ran (Offer stage start); NULL for what-if evaluations,,
+model,bre_rule_trace,trace_id,1,STRING,False,PK,id,regex:^TRC\d{8}$,Trace row ID
+model,bre_rule_trace,decision_id,2,STRING,False,FK:bre_decision_results.decision_id,id,:: Decision,
+model,bre_rule_trace,rule_seq,3,INT64,False,:: count,:: Evaluation order,,
+model,bre_rule_trace,rule_code,4,STRING,False,:: category,:: Rule evaluated,,
+model,bre_rule_trace,rule_result,5,STRING,False,:: category,in:PASS|FAIL|REDUCED|SKIPPED|INFO,Rule outcome,
+model,bre_rule_trace,observed_value,6,STRING,True,:: text,:: Value observed on the application,,
+model,bre_rule_trace,threshold_value,7,STRING,True,:: text,:: Configured threshold,,
+model,bre_rule_trace,config_ref,8,STRING,True,:: text,:: Path of the threshold in bre_config.json,,
+model,bre_rule_trace,reject_code,9,STRING,True,:: category,:: Reject reason raised by this rule,,
+model,fact_loan_offers,offer_id,1,STRING,False,PK,id,regex:^OFR\d{7}$,Offer ID
+model,fact_loan_offers,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_loan_offers,lender_id,3,STRING,False,FK:dim_lender.lender_id,id,:: Lender,
+model,fact_loan_offers,decision_id,4,STRING,False,FK:bre_decision_results.decision_id,id,:: Decision behind the offer,
+model,fact_loan_offers,offered_amount_inr,5,NUMERIC,False,:: amount_inr,:: Offer amount,,
+model,fact_loan_offers,offered_roi_pct,6,NUMERIC,False,:: pct,:: Annual ROI,,
+model,fact_loan_offers,offered_tenure_months,7,INT64,False,:: count,:: Offered tenure,,
+model,fact_loan_offers,estimated_emi_inr,8,NUMERIC,True,:: amount_inr,:: EMI on the offer,,
+model,fact_loan_offers,offer_rank,9,INT64,False,:: count,range:1-6,1 = routed offer,
+model,fact_loan_offers,is_routed,10,BOOL,False,:: flag,:: Routed offer,,
+model,fact_loan_offers,offer_status,11,STRING,False,:: category,in:Generated|Accepted|Declined|Lender Rejected|Not Selected,Outcome of the offer,
+model,fact_disbursement,disbursement_id,1,STRING,False,PK,id,regex:^DSB\d{6}$,Disbursement ID
+model,fact_disbursement,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_disbursement,lender_id,3,STRING,False,FK:dim_lender.lender_id,id,:: Disbursing lender,
+model,fact_disbursement,project_stage_id,4,STRING,True,FK:fact_project_stage.project_stage_id,id,:: Milestone released (CF only),
+model,fact_disbursement,disbursed_amount_inr,5,NUMERIC,False,:: amount_inr,range:1-100000000000,Transaction amount,
+model,fact_disbursement,disbursement_date,6,DATE,False,:: date,:: Transaction date,,
+model,fact_disbursement,disbursement_status,7,STRING,False,:: category,in:Initiated|Completed|Failed|Reversed,Transaction status,
+model,fact_commission,commission_id,1,STRING,False,PK,id,regex:^COM\d{6}$,Commission ID
+model,fact_commission,application_id,2,STRING,False,FK:fact_loan_application.application_id,id,:: Application,
+model,fact_commission,dsa_id,3,STRING,False,FK:dim_channel_partner.dsa_id,id,:: Partner paid,
+model,fact_commission,disbursement_id,4,STRING,False,FK:fact_disbursement.disbursement_id,id,:: Disbursement earning the commission,
+model,fact_commission,commission_basis_inr,5,NUMERIC,False,:: amount_inr,:: Disbursed amount the rate applies to,,
+model,fact_commission,commission_rate_pct,6,NUMERIC,False,:: pct,range:0-5,Rate applied,
+model,fact_commission,commission_amount_inr,7,NUMERIC,False,:: amount_inr,:: Commission amount,,
+model,fact_commission,commission_status,8,STRING,False,:: category,in:Pending|Approved|Paid|Reversed,Payout status,
+model,data_quality_issue_log,issue_id,1,STRING,False,PK,id,regex:^DQI\d{7}$,Issue ID
+model,data_quality_issue_log,rule_id,2,STRING,False,:: id,:: Remediation rule (matches dq_log.csv),,
+model,data_quality_issue_log,table_name,3,STRING,False,:: category,in:applications|dsa_partners|document_checklist|cf_stage_plan|journey_events|application_status,Raw-layer table,
+model,data_quality_issue_log,record_id,4,STRING,False,:: text,":: Raw record key (application_id, partner_id, or application_id|document_type)",,
+model,data_quality_issue_log,column_name,5,STRING,True,:: text,:: Affected column,,
+model,data_quality_issue_log,issue_type,6,STRING,False,:: category,:: Defect category,,
+model,data_quality_issue_log,handling,7,STRING,False,:: category,in:AUTO|FLAG|EXCLUDE,AUTO = fixed by rule; FLAG = manual review; EXCLUDE = excluded from metrics,
+model,data_quality_issue_log,observed_before,8,STRING,True,:: text,:: Value as received,,
+model,data_quality_issue_log,observed_after,9,STRING,True,:: text,:: Value after remediation,,
+model,data_quality_issue_log,remediation_status,10,STRING,False,:: category,in:Auto-corrected|Flagged for manual review|Excluded from metrics,Current status,
+model,data_quality_issue_log,detected_by,11,STRING,False,:: category,in:REMEDIATION_PIPELINE,Detector,
+model,source_reference_register,source_id,1,STRING,False,PK,id,regex:^S\d{2}$,Source ID
+model,source_reference_register,source_name,2,STRING,False,:: text,:: Source / reference,,
+model,source_reference_register,source_type,3,STRING,False,:: category,in:SYNTHETIC_GENERATOR|REGULATORY_GUIDELINE|INDUSTRY_STANDARD|LEGISLATION|ASSUMPTION|GENERAL_KNOWLEDGE,Kind of source,
+model,source_reference_register,source_period,4,STRING,True,:: text,:: Period the source covers,,
+model,source_reference_register,source_url,5,STRING,True,:: text,:: Publisher domain (no deep links asserted),,
+model,source_reference_register,fields_used,6,STRING,False,:: text,:: Fields or parameters informed by the source,,
+model,source_reference_register,limitations,7,STRING,False,:: text,:: Limitations,,
+model,source_reference_register,retrieval_date,8,DATE,True,:: date,:: NULL = not retrieved programmatically,,
+model,source_reference_register,verification_note,9,STRING,False,:: text,:: What must be verified before citing,,
