@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "reference_roi_pct": 8.75,
+    "min_fulfilment_ratio": 0.6,
+    "routing_policy": "lowest_roi"
+  },
+  "common": {
+    "require_valid_pan": true,
+    "ntc_spread_pct": 2.25,
+    "self_employed_roi_premium_pct": 0.5
+  },
+  "ltv_slabs": [
+    {
+      "max_loan": 3000000,
+      "max_ltv": 0.9
+    },
+    {
+      "max_loan": 7500000,
+      "max_ltv": 0.8
+    },
+    {
+      "max_loan": null,
+      "max_ltv": 0.75
+    }
+  ],
+  "foir_slabs": [
+    {
+      "max_income": 50000,
+      "max_foir": 0.5
+    },
+    {
+      "max_income": 100000,
+      "max_foir": 0.55
+    },
+    {
+      "max_income": null,
+      "max_foir": 0.6
+    }
+  ],
+  "cibil_roi_spread_pct": [
+    {
+      "min_score": 800,
+      "spread": 0.35
+    },
+    {
+      "min_score": 750,
+      "spread": 0.6
+    },
+    {
+      "min_score": 700,
+      "spread": 0.9
+    },
+    {
+      "min_score": 650,
+      "spread": 1.25
+    },
+    {
+      "min_score": 300,
+      "spread": 1.75
+    }
+  ],
+  "lenders": [
+    {
+      "lender_id": "L001",
+      "name": "Aarohan Bank",
+      "type": "Bank",
+      "housing": {
+        "min_cibil": 700,
+        "allow_ntc": false,
+        "min_household_income": 30000,
+        "max_age_at_maturity": 70,
+        "max_tenure_months": 360,
+        "base_roi": 8.4,
+        "ltv_delta": 0.0,
+        "foir_delta": 0.0,
+        "co_income_weight": 1.0,
+        "se_income_haircut": 0.85,
+        "processing_fee_pct": 0.5
+      },
+      "cf": {
+        "enabled": true,
+        "min_cibil": 700,
+        "allow_ntc": false,
+        "rera_allowed": [
+          "Registered"
+        ],
+        "approvals_allowed": [
+          "Approved"
+        ],
+        "min_dscr": 1.25,
+        "min_promoter_equity_pct": 0.25,
+        "min_collateral_cover": 1.25,
+        "max_ticket_cr": 25,
+        "max_ltc": 0.7,
+        "max_tenure_months": 180,
+        "base_roi": 10.25
+      }
+    },
+    {
+      "lender_id": "L002",
+      "name": "Bharat Urban Finance",
+      "type": "NBFC",
+      "housing": {
+        "min_cibil": 680,
+        "allow_ntc": true,
+        "min_household_income": 25000,
+        "max_age_at_maturity": 70,
+        "max_tenure_months": 300,
+        "base_roi": 9.1,
+        "ltv_delta": -0.02,
+        "foir_delta": 0.02,
+        "co_income_weight": 0.9,
+        "se_income_haircut": 0.8,
+        "processing_fee_pct": 0.75
+      },
+      "cf": {
+        "enabled": true,
+        "min_cibil": 680,
+        "allow_ntc": true,
+        "rera_allowed": [
+          "Registered",
+          "Not Required"
+        ],
+        "approvals_allowed": [
+          "Approved"
+        ],
+        "min_dscr": 1.2,
+        "min_promoter_equity_pct": 0.2,
+        "min_collateral_cover": 1.2,
+        "max_ticket_cr": 30,
+        "max_ltc": 0.72,
+        "max_tenure_months": 180,
+        "base_roi": 10.75
+      }
+    },
+    {
+      "lender_id": "L003",
+      "name": "Crestline Housing Finance",
+      "type": "HFC",
+      "housing": {
+        "min_cibil": 720,
+        "allow_ntc": false,
+        "min_household_income": 35000,
+        "max_age_at_maturity": 68,
+        "max_tenure_months": 360,
+        "base_roi": 8.25,
+        "ltv_delta": 0.02,
+        "foir_delta": -0.02,
+        "co_income_weight": 1.0,
+        "se_income_haircut": 0.85,
+        "processing_fee_pct": 0.5
+      },
+      "cf": {
+        "enabled": false
+      }
+    },
+    {
+      "lender_id": "L004",
+      "name": "Dakshin Capital",
+      "type": "NBFC",
+      "housing": {
+        "min_cibil": 650,
+        "allow_ntc": true,
+        "min_household_income": 22000,
+        "max_age_at_maturity": 70,
+        "max_tenure_months": 300,
+        "base_roi": 9.5,
+        "ltv_delta": -0.03,
+        "foir_delta": 0.03,
+        "co_income_weight": 0.8,
+        "se_income_haircut": 0.75,
+        "processing_fee_pct": 1.0
+      },
+      "cf": {
+        "enabled": true,
+        "min_cibil": 650,
+        "allow_ntc": true,
+        "rera_allowed": [
+          "Registered",
+          "Not Required"
+        ],
+        "approvals_allowed": [
+          "Approved",
+          "In Progress"
+        ],
+        "min_dscr": 1.15,
+        "min_promoter_equity_pct": 0.2,
+        "min_collateral_cover": 1.1,
+        "max_ticket_cr": 20,
+        "max_ltc": 0.75,
+        "max_tenure_months": 144,
+        "base_roi": 11.25
+      }
+    },
+    {
+      "lender_id": "L005",
+      "name": "Evergreen Commercial Credit",
+      "type": "Bank",
+      "housing": {
+        "min_cibil": 740,
+        "allow_ntc": false,
+        "min_household_income": 40000,
+        "max_age_at_maturity": 65,
+        "max_tenure_months": 240,
+        "base_roi": 8.15,
+        "ltv_delta": 0.0,
+        "foir_delta": -0.03,
+        "co_income_weight": 1.0,
+        "se_income_haircut": 0.9,
+        "processing_fee_pct": 0.4
+      },
+      "cf": {
+        "enabled": true,
+        "min_cibil": 740,
+        "allow_ntc": false,
+        "rera_allowed": [
+          "Registered"
+        ],
+        "approvals_allowed": [
+          "Approved"
+        ],
+        "min_dscr": 1.35,
+        "min_promoter_equity_pct": 0.3,
+        "min_collateral_cover": 1.35,
+        "max_ticket_cr": 15,
+        "max_ltc": 0.65,
+        "max_tenure_months": 120,
+        "base_roi": 9.9
+      }
+    },
+    {
+      "lender_id": "L006",
+      "name": "Finbridge Lending",
+      "type": "NBFC",
+      "housing": {
+        "min_cibil": 630,
+        "allow_ntc": true,
+        "min_household_income": 20000,
+        "max_age_at_maturity": 70,
+        "max_tenure_months": 300,
+        "base_roi": 10.1,
+        "ltv_delta": -0.04,
+        "foir_delta": 0.04,
+        "co_income_weight": 0.75,
+        "se_income_haircut": 0.75,
+        "processing_fee_pct": 1.25
+      },
+      "cf": {
+        "enabled": true,
+        "min_cibil": 630,
+        "allow_ntc": true,
+        "rera_allowed": [
+          "Registered",
+          "Not Required",
+          "Not Applicable"
+        ],
+        "approvals_allowed": [
+          "Approved",
+          "In Progress",
+          "Not Required"
+        ],
+        "min_dscr": 1.1,
+        "min_promoter_equity_pct": 0.15,
+        "min_collateral_cover": 1.0,
+        "max_ticket_cr": 35,
+        "max_ltc": 0.78,
+        "max_tenure_months": 180,
+        "base_roi": 11.75
+      }
+    }
+  ]
+}
