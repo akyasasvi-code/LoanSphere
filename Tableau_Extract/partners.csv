@@ -1,0 +1,21 @@
+partner_id,partner_name,partner_type,city_base,tier,onboarding_date,commission_pct_housing,commission_pct_cf,status
+P001,Sai Loan Associates,DSA,Pune,Gold,2024-03-12,0.75,0.6,Active
+P002,Metro Advisors,Aggregator,Nagpur,Bronze,2022-05-19,0.45,0.36,Active
+P003,Trust Mortgage Desk,Aggregator,Mumbai,Bronze,2023-01-29,0.45,0.36,Active
+P004,Shree Loan Associates,DSA,Ahmedabad,Silver,2024-05-21,0.6,0.48,Active
+P005,Capital Credit Solutions,DSA,Chennai,Bronze,2024-09-28,0.45,0.36,Active
+P006,Nova Mortgage Desk,Fintech,Bengaluru,Bronze,2022-11-09,0.45,0.36,Active
+P007,Trust Loan Associates,DSA,Bengaluru,Silver,2023-12-08,0.6,0.48,Active
+P008,Metro Loan Associates,DSA,Delhi NCR,Bronze,2023-09-22,0.45,0.36,Active
+P009,Capital Mortgage Desk,DSA,Chennai,Bronze,2023-04-03,0.45,0.36,Active
+P010,Urban Home Finance Hub,DSA,Bengaluru,Bronze,2023-04-05,0.45,0.36,Active
+P011,Apex Home Finance Hub,DSA,Bengaluru,Gold,2022-05-01,0.75,0.6,Active
+P012,Nova Finserv,DSA,Pune,Bronze,2022-01-26,0.45,0.36,Active
+P013,Capital Finserv,DSA,Delhi NCR,Silver,2024-01-14,0.6,0.48,Active
+P014,Om Finserv,Fintech,Jaipur,Gold,2022-04-16,0.75,0.6,Active
+P015,Sai Financial Services,Fintech,Delhi NCR,Silver,2023-07-14,0.6,0.48,Active
+P016,Apex Mortgage Desk,DSA,Jaipur,Bronze,2024-02-18,0.45,0.36,Active
+P017,Sai Credit Solutions,DSA,Delhi NCR,Silver,2024-05-24,0.6,0.48,Active
+P018,Elite Advisors,DSA,Bengaluru,Gold,2022-07-10,0.75,0.6,Active
+P019,Apex Financial Services,DSA,Delhi NCR,Silver,2022-04-24,0.6,0.48,Active
+P020,Shree Financial Services,Fintech,Hyderabad,Silver,2023-05-29,0.6,0.48,Active

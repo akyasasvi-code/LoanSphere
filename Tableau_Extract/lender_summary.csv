@@ -1,0 +1,12 @@
+product_type,lender_id,lender_name,lender_type,apps_evaluated,eligible_apps,eligibility_rate_pct,avg_roi_pct,avg_offer_amount_lakh,avg_fulfilment_pct,routed_apps,routed_share_pct,sanctioned,disbursed,top_reject_reason
+Construction Finance,L001,Aarohan Bank,Bank,1501,67,4.5,10.95,1442.6,100.0,56,3.7,31,26,CIBIL_BELOW_MIN
+Construction Finance,L002,Bharat Urban Finance,NBFC,1501,135,9.0,11.5,1646.0,100.0,68,4.5,34,30,RERA_NOT_ELIGIBLE
+Construction Finance,L004,Dakshin Capital,NBFC,1501,133,8.9,12.04,1282.8,100.0,36,2.4,16,14,RERA_NOT_ELIGIBLE
+Construction Finance,L005,Evergreen Commercial Credit,Bank,1501,11,0.7,10.49,938.9,100.0,11,0.7,7,6,CIBIL_BELOW_MIN
+Construction Finance,L006,Finbridge Lending,NBFC,1501,331,22.1,12.62,1826.7,100.0,160,10.7,62,47,RERA_NOT_ELIGIBLE
+Housing Loan,L001,Aarohan Bank,Bank,3501,1742,49.8,9.26,48.2,93.5,337,9.6,164,146,CIBIL_BELOW_MIN
+Housing Loan,L002,Bharat Urban Finance,NBFC,3501,2003,57.2,10.03,47.2,92.3,291,8.3,129,109,CIBIL_BELOW_MIN
+Housing Loan,L003,Crestline Housing Finance,HFC,3501,1401,40.0,9.06,48.3,93.0,334,9.5,163,143,CIBIL_BELOW_MIN
+Housing Loan,L004,Dakshin Capital,NBFC,3501,2271,64.9,10.49,45.4,91.3,321,9.2,168,153,CIBIL_BELOW_MIN
+Housing Loan,L005,Evergreen Commercial Credit,Bank,3501,1071,30.6,8.9,48.5,92.7,1071,30.6,557,491,CIBIL_BELOW_MIN
+Housing Loan,L006,Finbridge Lending,NBFC,3501,2411,68.9,11.15,44.8,90.3,152,4.3,67,58,BUREAU_DATA_INVALID
