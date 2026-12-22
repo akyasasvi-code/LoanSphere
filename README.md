@@ -59,4 +59,4 @@ Do not commit credentials, personal information, private source files, or large 
 
 ## Status
 
-Parts 01–07 have been developed. Power BI dashboard development and final validation are in progress.
+Parts 01–07 have been developed. Power BI dashboard development.
